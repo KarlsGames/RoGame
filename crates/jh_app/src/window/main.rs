@@ -25,7 +25,7 @@ mod shrine;
 use std::cell::RefCell;
 use std::collections::HashSet;
 use std::mem;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
 use std::time::{Duration, Instant};
 
@@ -793,10 +793,14 @@ struct Args {
     art_sheets: Option<PathBuf>,
 }
 
-/// Compile-time default so the binary runs from any cwd during development.
+/// A downloaded build keeps `assets` beside the exe; cargo builds use the
+/// repository's, from any cwd.
 fn default_asset_dir(name: &str) -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../assets")
+    std::env::current_exe()
+        .ok()
+        .and_then(|exe| Some(exe.parent()?.join("assets")))
+        .filter(|dir| dir.is_dir())
+        .unwrap_or_else(|| Path::new(env!("CARGO_MANIFEST_DIR")).join("../../assets"))
         .join(name)
 }
 
