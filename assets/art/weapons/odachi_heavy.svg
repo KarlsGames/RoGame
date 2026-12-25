@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="120" viewBox="-140 -60 400 120" stroke-linejoin="round" stroke-linecap="round">
+<!-- 大太刀・崩山；握把在 (0,0)，刀尖朝 +x -->
+<g id="odachi_heavy">
+<g id="hilt">
+<g transform="translate(0 0)">
+<g transform="translate(-58 0) scale(1 1)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+<g id="cord">
+<g transform="translate(-54 0) scale(1.0128 1.25)">
+<path d="M0 -4H78V4H0Z" fill="#6c4e36" stroke="#17121a" stroke-width="1.5"/>
+<path d="M0 -4l4 8h2l-4 -8ZM6 -4l4 8h2l-4 -8ZM12 -4l4 8h2l-4 -8ZM18 -4l4 8h2l-4 -8ZM24 -4l4 8h2l-4 -8ZM30 -4l4 8h2l-4 -8ZM36 -4l4 8h2l-4 -8ZM42 -4l4 8h2l-4 -8ZM48 -4l4 8h2l-4 -8ZM54 -4l4 8h2l-4 -8ZM60 -4l4 8h2l-4 -8ZM66 -4l4 8h2l-4 -8ZM72 -4l4 8h2l-4 -8Z" fill="#ad8861"/>
+<path d="M1 0l2 -2.7 2 2.7 -2 2.7ZM7 0l2 -2.7 2 2.7 -2 2.7ZM13 0l2 -2.7 2 2.7 -2 2.7ZM19 0l2 -2.7 2 2.7 -2 2.7ZM25 0l2 -2.7 2 2.7 -2 2.7ZM31 0l2 -2.7 2 2.7 -2 2.7ZM37 0l2 -2.7 2 2.7 -2 2.7ZM43 0l2 -2.7 2 2.7 -2 2.7ZM49 0l2 -2.7 2 2.7 -2 2.7ZM55 0l2 -2.7 2 2.7 -2 2.7ZM61 0l2 -2.7 2 2.7 -2 2.7ZM67 0l2 -2.7 2 2.7 -2 2.7ZM73 0l2 -2.7 2 2.7 -2 2.7Z" fill="#c6aa7f" stroke="#17121a" stroke-width="0.65"/>
+<path d="M2 -3.5l-1.4 2M3 3.5l1 -1.5M8 -3.5l-1.4 2M9 3.5l1 -1.5M14 -3.5l-1.4 2M15 3.5l1 -1.5M20 -3.5l-1.4 2M21 3.5l1 -1.5M26 -3.5l-1.4 2M27 3.5l1 -1.5M32 -3.5l-1.4 2M33 3.5l1 -1.5M38 -3.5l-1.4 2M39 3.5l1 -1.5M44 -3.5l-1.4 2M45 3.5l1 -1.5M50 -3.5l-1.4 2M51 3.5l1 -1.5M56 -3.5l-1.4 2M57 3.5l1 -1.5M62 -3.5l-1.4 2M63 3.5l1 -1.5M68 -3.5l-1.4 2M69 3.5l1 -1.5M74 -3.5l-1.4 2M75 3.5l1 -1.5" fill="none" stroke="#b19574" stroke-width="0.5"/>
+</g>
+<path d="M-53 3Q-59 8 -56 14L-60 24L-54 22L-49 25Q-48 14 -50 5Z" fill="#8f3a2b" stroke="#17121a" stroke-width="1.3"/>
+<path d="M-55 13H-50V15.5H-55.6Z" fill="#ecc16c"/>
+<path d="M-55 17L-57 22M-52 17L-52 22" fill="none" stroke="#dc7952" stroke-width="1"/>
+</g>
+</g>
+</g>
+<g id="blade">
+<path d="M30 -6.6Q108 -3 180 -15Q178 -5 165 -.6Q100 12 30 7Z" fill="#cbd0d0" stroke="#17121a" stroke-width="2.5"/>
+<path d="M31 -5.4Q108 -1.8 177 -13.6L165 -6.4Q100 2.6 31 .6Z" fill="#353a43"/>
+<path d="M40 -3.6Q104 -.6 156 -8L155 -6.7Q104 .8 40 -2.4ZM40 -1.2Q100 1.8 148 -5L146 -3.8Q100 2.8 40 -.1Z" fill="#89939c"/>
+<path d="M32 5.8L41 3L49 6L60 2L70 6L82 1.6L92 5.6L104 1L114 4.4L126 -.6L136 1.8L147 -3L164 -2Q100 10.4 32 5.8Z" fill="#fffbea"/>
+<path d="M165 -9.8L178 -14.2Q176 -6 165.6 -2Z" fill="#ffffff"/>
+<path d="M163.5 -11L165.4 -1.4M57 -4.6L53 -1M112 -5L107 -1M116 -5L113 -2.8" fill="none" stroke="#17121a" stroke-width="0.9"/>
+<path d="M36 -5.4Q106 -2 164 -11.6" fill="none" stroke="#c0d0d8" stroke-width="1"/>
+</g>
+<g id="guard">
+<path d="M27 -7.6H34V7.6H27Z" fill="#d3a04f" stroke="#17121a" stroke-width="1.2"/>
+<path d="M28 -6.6H33.3V-5.0H28Z" fill="#ffe9ac"/>
+<path d="M28 2.66H33.3V6.90H28Z" fill="#7a4a2c"/>
+<g transform="translate(26 0)">
+<path d="M-3 -12Q0 -14 3.4 -11Q5.6 -7 3.2 -5.4Q5.4 0 3.2 5.4Q5.6 7 3.4 11Q0 14 -3 12Q-5.4 7 -3.4 5.2Q-5.4 0 -3.4 -5.2Q-5.4 -7 -3 -12Z" fill="#8c5730" stroke="#17121a" stroke-width="1.7"/>
+<path d="M-2 -11Q1 -13 2.4 -10Q3 -7 1 -6L1.6 -1Q-1 -5 -3 -2Q-3 -7 -2 -11Z" fill="#f3c66c"/>
+<path d="M-2.4 8L0 2L1 4.4L2.4 3L3 8Z" fill="#3c2830"/>
+<path d="M-1.4 -9V-7M1.4 -9V-7" fill="none" stroke="#17121a" stroke-width="1"/>
+</g>
+</g>
+</g>
+</svg>

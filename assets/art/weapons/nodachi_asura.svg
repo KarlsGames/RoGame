@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="120" viewBox="-140 -60 400 120" stroke-linejoin="round" stroke-linecap="round">
+<!-- 修羅妖刀；握把在 (0,0)，刀尖朝 +x -->
+<g id="nodachi_asura">
+<g id="hilt">
+<g transform="translate(0 0)">
+<g transform="translate(-30 0) scale(1 0.8)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+<g transform="translate(-26 0) scale(1.0476 0.9)">
+<path d="M0 -4H42V4H0Z" fill="#241621" stroke="#17121a" stroke-width="1.5"/>
+<path d="M0 -4l4 8h2l-4 -8ZM6 -4l4 8h2l-4 -8ZM12 -4l4 8h2l-4 -8ZM18 -4l4 8h2l-4 -8ZM24 -4l4 8h2l-4 -8ZM30 -4l4 8h2l-4 -8ZM36 -4l4 8h2l-4 -8Z" fill="#a32f31"/>
+<path d="M1 0l2 -2.7 2 2.7 -2 2.7ZM7 0l2 -2.7 2 2.7 -2 2.7ZM13 0l2 -2.7 2 2.7 -2 2.7ZM19 0l2 -2.7 2 2.7 -2 2.7ZM25 0l2 -2.7 2 2.7 -2 2.7ZM31 0l2 -2.7 2 2.7 -2 2.7ZM37 0l2 -2.7 2 2.7 -2 2.7Z" fill="#c6aa7f" stroke="#17121a" stroke-width="0.65"/>
+<path d="M2 -3.5l-1.4 2M3 3.5l1 -1.5M8 -3.5l-1.4 2M9 3.5l1 -1.5M14 -3.5l-1.4 2M15 3.5l1 -1.5M20 -3.5l-1.4 2M21 3.5l1 -1.5M26 -3.5l-1.4 2M27 3.5l1 -1.5M32 -3.5l-1.4 2M33 3.5l1 -1.5M38 -3.5l-1.4 2M39 3.5l1 -1.5" fill="none" stroke="#b19574" stroke-width="0.5"/>
+</g>
+</g>
+<path d="M-28 2Q-33 7 -30 12L-34 20L-28 18L-24 21Q-23 12 -25 4Z" fill="#8e2430" stroke="#17121a" stroke-width="1.2"/>
+<path d="M-29 9H-25M-29 11L-31 18M-27 11V17" fill="none" stroke="#e76b57" stroke-width="0.9"/>
+</g>
+<g id="blade">
+<g opacity="0.17">
+<path d="M26 3Q94 7 162 -10" fill="none" stroke="#d6243a" stroke-width="11"/>
+</g>
+<path d="M36 -4L31 -11L46 -4.4ZM52 -4L48 -10.5L61 -4.4ZM67 -4.4L64 -10L75 -4.8Z" fill="#4b1c29" stroke="#17121a" stroke-width="1.5"/>
+<path d="M23 -5.4Q95 -1.6 166 -15Q163 -5 151 -1Q92 9.5 23 5.6Z" fill="#dccbc6" stroke="#17121a" stroke-width="2.3"/>
+<path d="M24 -4.2Q95 -.4 163 -13.4L151 -6Q92 3.6 24 1.4Z" fill="#2a1520"/>
+<path d="M31 -2.2Q92 1 144 -7.4L142 -5.6Q92 2.2 31 -.2Z" fill="#c32b38"/>
+<path d="M25 4.6L36 1.8L34 3.8L51 2.4L48 4.4L67 2.2L63 4.6L83 1.6L79 4L99 .6L95 2.8L114 -1.2L110 1.4L130 -3.8L126 -1L151 -5L150 -2Q92 8 25 4.6Z" fill="#ffe4d3"/>
+<path d="M152 -9.6L164 -14Q161 -6 152 -2.4Z" fill="#fff6ee"/>
+<path d="M35 -4Q95 -1.4 152 -11.6" fill="none" stroke="#e08a86" stroke-width="0.8"/>
+<path d="M44 -1L48 1M72 -.4L76 1.2M101 -1.4L105 .2M128 -4.6L131 -2.6" fill="none" stroke="#ff8b72" stroke-width="1"/>
+</g>
+<g id="guard">
+<path d="M20 -6.2H27V6.2H20Z" fill="#8e4a35" stroke="#17121a" stroke-width="1.2"/>
+<path d="M21 -5.2H26.3V-3.6H21Z" fill="#ffe9ac"/>
+<path d="M21 2.17H26.3V5.50H21Z" fill="#7a4a2c"/>
+<g transform="translate(19 0)">
+<path d="M-3 -9L-8 -15Q-1 -15 1 -10L4 -9Q6 0 4 9L1 10Q-1 15 -8 15L-3 9Q-5 0 -3 -9Z" fill="#571e28" stroke="#17121a" stroke-width="1.7"/>
+<path d="M-6 -14Q-1 -13 0 -9L2 -7L-2 -4L-2 -9ZM-6 14L-2 10L0 12Z" fill="#d15444"/>
+<path d="M-1.6 -4L3.4 -2.4L-1 -.6ZM-1.6 4L3.4 2.4L-1 .6Z" fill="#ffcf62"/>
+<path d="M-1 7H3M0 6V8M2 6V8" fill="none" stroke="#f3dfc9" stroke-width="0.8"/>
+</g>
+</g>
+</g>
+</svg>

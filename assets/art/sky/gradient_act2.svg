@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2140" height="820" viewBox="0 0 2140 820" stroke-linejoin="round" stroke-linecap="round">
+<!-- 城下町夜空：深紫到火橘 -->
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f1730"/><stop offset="0.22" stop-color="#3a2342"/><stop offset="0.42" stop-color="#5c3744"/><stop offset="0.56" stop-color="#844637"/><stop offset="0.66" stop-color="#a75e3d"/><stop offset="1" stop-color="#5a2c2a"/></linearGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.003 0.02" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.56 0 0 0 0.72 0.56 0 0 0 0.72 0.56 0 0 0 0.72 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<rect id="sky" width="2140" height="820" fill="url(#g)"/>
+<g id="sc_inferno_sky">
+<defs><radialGradient id="sc_inferno"><stop stop-color="#ffc06a" stop-opacity=".78"/><stop offset=".35" stop-color="#e5733c" stop-opacity=".46"/><stop offset="1" stop-color="#8c2f3c" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc_soot" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0c0916" stop-opacity=".72"/><stop offset="1" stop-color="#0c0916" stop-opacity="0"/></linearGradient></defs>
+<ellipse cx="1110" cy="500" rx="860" ry="330" fill="url(#sc_inferno)"/>
+<rect width="2140" height="290" fill="url(#sc_soot)"/>
+<path fill="#1d1424" opacity=".62" d="M0 120C90 82 150 118 220 90C300 58 366 96 430 78C520 52 584 92 660 74C606 118 540 104 486 134C420 170 356 138 292 170C210 210 120 168 0 214ZM2140 96C2050 74 1994 112 1916 92C1830 70 1770 110 1694 88C1620 68 1560 94 1480 82C1540 124 1610 112 1668 142C1740 178 1810 146 1880 176C1964 210 2050 174 2140 204Z"/>
+<path fill="#c25a3c" opacity=".5" d="M0 218C120 170 210 212 292 174C356 142 420 174 486 138C520 120 560 118 600 108C550 146 500 142 448 170C380 206 330 176 262 206C180 242 100 204 0 238ZM2140 208C2050 178 1964 214 1880 180C1810 150 1740 182 1668 146C1636 130 1606 128 1570 118C1620 156 1668 152 1720 180C1788 212 1836 186 1902 212C1984 244 2050 210 2140 230Z"/>
+<path fill="#f0a058" opacity=".34" d="M560 330C700 306 820 326 960 312C1100 298 1260 322 1420 308C1530 300 1610 314 1700 306C1590 332 1470 326 1340 336C1200 348 1080 330 940 342C800 354 680 344 560 330Z"/>
+</g>
+<g id="streaks">
+<path d="M1159 180Q1256 164 1338 175T1484 180Q1354 195 1289 189T1159 180Z" fill="#1c1328" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M994 127Q1150 111 1279 122T1513 127Q1305 142 1202 136T994 127Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1037 379Q1162 363 1267 374T1455 379Q1288 394 1204 388T1037 379Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M-41 207Q50 191 126 202T262 207Q141 222 80 216T-41 207Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M882 59Q970 43 1044 54T1176 59Q1059 74 1000 68T882 59Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M636 198Q726 182 800 193T935 198Q815 213 756 207T636 198Z" fill="#1c1328" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1644 244Q1771 228 1876 239T2066 244Q1897 259 1813 253T1644 244Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1590 53Q1682 37 1758 48T1896 53Q1774 68 1712 62T1590 53Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1696 362Q1872 346 2019 357T2284 362Q2049 377 1931 371T1696 362Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1089 417Q1218 401 1325 412T1519 417Q1347 432 1261 426T1089 417Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1168 440Q1330 424 1465 435T1708 440Q1492 455 1384 449T1168 440Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M264 253Q372 237 462 248T623 253Q479 268 408 262T264 253Z" fill="#241830" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1576 441Q1753 425 1900 436T2165 441Q1930 456 1812 450T1576 441Z" fill="#1c1328" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1815 41Q1989 25 2134 36T2395 41Q2163 56 2047 50T1815 41Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M73 119Q185 103 279 114T448 119Q298 134 223 128T73 119Z" fill="#e08a3e" stroke="none" stroke-width="0" opacity=".32"/>
+<path d="M1783 184Q1885 168 1970 179T2122 184Q1987 199 1919 193T1783 184Z" fill="#1c1328" stroke="none" stroke-width="0" opacity=".32"/>
+</g>
+</svg>

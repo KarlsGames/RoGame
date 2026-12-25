@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 魂火 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#4fd1c5" stop-opacity="0.55"/><stop offset="1" stop-color="#4fd1c5" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="soulfire">
+<g transform="translate(-2 -6) scale(.34 .43)">
+<path d="M78 115C40 104 45 81 52 62Q54 76 64 78C54 50 86 47 75 25Q99 39 87 63Q102 56 98 45C139 98 95 113 78 115Z" fill="#177a7a" stroke="#14121a" stroke-width="3"/>
+<path d="M72 109Q46 94 60 82L67 92Q67 66 84 55L80 83Q98 79 103 67Q109 103 72 109" fill="#55dbc4"/>
+<path d="M78 110Q61 103 80 78Q77 95 91 86Q93 103 78 110M54 56Q47 47 57 41L54 56M104 49L108 33L111 41Z" fill="#fff7de"/>
+</g>
+<path d="M10 29Q4 25 9 19L9 24L13 23ZM37 18L35 10L39 15Z" fill="#adfff3"/>
+</g>
+</svg>

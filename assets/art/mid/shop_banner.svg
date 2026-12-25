@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302" height="334" viewBox="0 0 302 334" stroke-linejoin="round" stroke-linecap="round">
+<!-- 暖簾與斷招牌（紋樣，非文字） -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.04" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.78 0 0 0 0.58 0.78 0 0 0 0.58 0.78 0 0 0 0.58 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="banner" filter="url(#paint)">
+<rect x="26.0" y="14.0" width="14.0" height="310.0" fill="#3a271e" stroke="#14100c" stroke-width="2.4"/>
+<rect x="262.0" y="14.0" width="14.0" height="310.0" fill="#3a271e" stroke="#14100c" stroke-width="2.4"/>
+<rect x="6.0" y="26.0" width="290.0" height="14.0" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<g id="noren">
+<path d="M44 42h50q4 60 -2 122l-10 -9l-8 12l-10 -14l-8 9l-12 -11Q42 100 44 42Z" fill="#28405e" stroke="#14100c" stroke-width="2.6"/>
+<path d="M54 50q4 40 0 74M78 50q2 40 -2 66" fill="none" stroke="#16243a" stroke-width="1.6"/>
+<path d="M98 42h50q4 60 -2 96l-10 -9l-8 12l-10 -14l-8 9l-12 -11Q96 100 98 42Z" fill="#28405e" stroke="#14100c" stroke-width="2.6"/>
+<path d="M108 50q4 40 0 74M132 50q2 40 -2 66" fill="none" stroke="#16243a" stroke-width="1.6"/>
+<path d="M152 42h50q4 60 -2 106l-10 -9l-8 12l-10 -14l-8 9l-12 -11Q150 100 152 42Z" fill="#22364f" stroke="#14100c" stroke-width="2.6"/>
+<path d="M162 50q4 40 0 74M186 50q2 40 -2 66" fill="none" stroke="#16243a" stroke-width="1.6"/>
+<path d="M206 42h50q4 60 -2 126l-10 -9l-8 12l-10 -14l-8 9l-12 -11Q204 100 206 42Z" fill="#28405e" stroke="#14100c" stroke-width="2.6"/>
+<path d="M216 50q4 40 0 74M240 50q2 40 -2 66" fill="none" stroke="#16243a" stroke-width="1.6"/>
+</g>
+<g id="sc_noren_folds">
+<path fill="#152238" d="M45 44L56 44L52 104L56 152L46 150ZM70 44L78 44L72 98L74 154L66 146ZM99 44L110 44L106 94L110 126L100 124ZM126 44L134 44L128 90L130 130L121 118ZM153 44L164 44L160 98L163 136L154 134ZM182 44L189 44L184 96L186 140L177 128ZM207 44L218 44L214 104L218 154L208 152ZM236 44L243 44L238 100L240 158L231 148Z"/>
+<path fill="#55749a" d="M60 44L66 44L62 118ZM86 44L93 44L90 138ZM114 44L120 44L116 106ZM140 44L147 44L145 122ZM168 44L174 44L170 112ZM194 44L201 44L199 132ZM222 44L228 44L224 120ZM248 44L255 44L253 150Z"/>
+</g>
+<g id="crest" fill="none" stroke="#e6dcc0" stroke-width="5"><circle cx="152" cy="92" r="24"/><path d="M152 72V112M135 82L169 102M169 82L135 102"/></g>
+<g id="broken_sign">
+<g transform="rotate(14 60 210)">
+<path d="M48 204H214L222 214L208 224L226 236L210 252H48Z" fill="#8a6038" stroke="#14100c" stroke-width="3"/>
+<path d="M56 214H200M58 242H204M64 228h120" fill="none" stroke="#5a3c22" stroke-width="2"/>
+<path d="M80 216v22M96 214q10 12 -2 26M122 218h22M132 214v26M160 216q14 10 0 24" fill="none" stroke="#2a1810" stroke-width="4.6"/>
+</g>
+<path d="M66 188V40M206 222V178" fill="none" stroke="#c9ab70" stroke-width="2.6"/>
+</g>
+<path d="M200 146q10 14 -2 26q14 -4 14 -18q6 6 4 14q12 -20 -16 -36Z" fill="#ff8a2c" stroke="#7a1c10" stroke-width="1.4"/>
+</g>
+<g id="sc_burnt_cloth">
+<path fill="#2b2c3a" stroke="#110f14" stroke-width="2.6" d="M0 28L20 6H282L302 28L296 34H6Z"/>
+<path fill="none" stroke="#565b70" stroke-width="2.2" d="M30 9L16 27M56 9L46 27M82 9L76 27M108 9L105 27M134 9L133 27M160 9L161 27M186 9L189 27M212 9L218 27M238 9L247 27M264 9L276 27"/>
+<path fill="#e18b48" d="M6 29H296L286 32H16ZM273 44L276 200L270 120ZM37 44L40 180L34 110Z"/>
+<path fill="#120d13" d="M56 116L66 108L76 116L74 130L62 136L54 128ZM222 66L234 60L240 72L232 82L222 78ZM210 118L220 114L226 124L216 132Z"/>
+<path fill="none" stroke="#f08a3c" stroke-width="2.6" d="M56 116L66 108L76 116L74 130L62 136M222 66L234 60L240 72L232 82M210 118L220 114L226 124"/>
+<path fill="none" stroke="#f3a24c" stroke-width="3" d="M46 152L58 163L66 154L76 168L84 156L92 165M208 156L220 167L228 158L238 172L246 160L254 169"/>
+<path fill="#ffcf78" d="M58 160l5 -9l3 7ZM238 168l3 -13l5 9ZM250 166l4 -9l2 8ZM88 160l3 -9l3 8Z"/>
+<path fill="#c79460" d="M52 209L200 246L214 252L60 216ZM232 270l8 -3l-7 9Z"/>
+</g>
+</svg>

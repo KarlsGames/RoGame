@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="110" viewBox="0 0 240 110" stroke-linejoin="round" stroke-linecap="round">
+<!-- 金墨龍影（朝右）：雲 cloud／身 body／鬃 mane／頭 head -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffd24a" stop-opacity=".5"/><stop offset="1" stop-color="#ffd24a" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<ellipse id="glow" cx="140" cy="55" rx="100" ry="54" fill="url(#gl)"/>
+<g id="cloud">
+<path d="M4 80Q36 57 60 81Q86 64 107 91Q88 78 78 88Q69 96 65 83Q58 91 37 77Q28 72 4 80M21 25Q38 4 54 17Q68 4 90 28Q67 17 61 27Q38 15 21 25" fill="#f0c370" stroke="#55312a" stroke-width="1.5"/>
+</g>
+<g id="dragon">
+<g id="body">
+<path d="M5 66Q28 8 78 43Q108 66 139 37L164 33L173 61Q117 98 76 63Q40 29 5 66Z" fill="#c88b38" stroke="#14121a" stroke-width="3"/>
+<path d="M7 63Q27 21 64 39L55 29L78 42L75 32L93 48L104 40L102 49L131 34L124 45Q104 63 73 46Q34 21 7 63" fill="#77402a"/>
+<path d="M20 54Q48 31 77 57Q115 85 166 46L166 58Q114 89 76 61Q45 35 20 54" fill="#ffe6a1"/>
+<path d="M38 40q3 6 7 0q5 8 9 2q3 7 8 4q1 6 7 4q0 6 7 5M89 53q3 7 9 4q3 7 8 1q3 6 9 0q5 4 8 -2q6 4 7 -3M80 62l3 -4M88 67l3 -5M99 71l2 -5M112 72v-5M126 70l-2 -5M137 67l-3 -6" fill="none" stroke="#673624" stroke-width="1.5"/>
+<path d="M44 36q4 5 8 0q2 5 6 2q4 5 7 2M79 46q2 6 7 4q2 6 6 4M106 52q5 4 10 0q4 4 8 -2" fill="none" stroke="#72411f" stroke-width="1.2"/>
+<path d="M12 59Q35 21 66 41Q38 26 12 59M62 44L74 51L67 49M95 56L118 55L109 58Z" fill="#ffe697"/>
+</g>
+<g id="mane">
+<path d="M166 30Q134 25 121 9L135 29L110 25L139 42L116 48L149 52L122 79L155 68L143 93L187 65Z" fill="#9a4523" stroke="#14121a" stroke-width="2.5"/>
+<path d="M172 37L133 21L157 40L129 34L157 47L134 48L161 54L135 72L166 61L151 84L183 59Z" fill="#f7b040"/>
+</g>
+<g id="head">
+<path d="M159 34L145 16L171 27L185 23L201 32L216 35L222 31L234 37L230 50L216 48L202 54L225 62L220 71L195 69L199 80L181 69L172 88L169 68L151 74L162 57L143 57L157 49L145 38Z" fill="#e5ac49" stroke="#14121a" stroke-width="3"/>
+<path d="M163 34L153 24L181 39L164 37L174 50L153 43L173 59L158 67L181 60L176 76L184 64L196 73L192 63L219 67L198 57L181 56L171 45L186 48Z" fill="#783823"/>
+<path d="M170 28L142 9L163 16L155 3L178 23L187 24L174 5L191 14L197 28L215 38L193 34Z" fill="#ffe6a1" stroke="#14121a" stroke-width="2"/>
+<path d="M175 32L207 40L190 46L183 40ZM220 40L228 38L227 43ZM185 52L219 47L199 58Z" fill="#14121a"/>
+<path d="M185 37L198 41L190 43ZM196 51L200 60L204 50L210 55L215 49L218 59L223 48L227 50L225 54L226 57L216 61L204 60Z" fill="#fff7de" stroke="#14121a" stroke-width="1"/>
+<circle cx="191" cy="41" r="2" fill="#c92a2a" stroke="#14121a" stroke-width="0"/>
+<path d="M222 36Q241 11 210 17Q193 19 202 6M219 50C244 49 244 90 208 81Q193 78 198 91" fill="none" stroke="#773c25" stroke-width="1.7"/>
+<path d="M220 36Q241 13 212 18Q234 16 220 36M219 51Q248 55 225 79Q244 58 219 51" fill="#ffe6a1"/>
+<path d="M147 37L173 42L165 46ZM156 64L181 55L173 61ZM174 76L181 63L181 71ZM197 33L215 36L201 37Z" fill="#fff3a8"/>
+<path d="M206 42L211 44L215 41M215 45L218 47M169 34L179 36" fill="none" stroke="#a56828" stroke-width="1.1"/>
+<circle cx="192" cy="40" r="1.3" fill="#fff" stroke="#14121a" stroke-width="0"/>
+</g>
+</g>
+</svg>

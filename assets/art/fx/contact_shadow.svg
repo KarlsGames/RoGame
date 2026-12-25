@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="50" viewBox="0 0 160 50" stroke-linejoin="round" stroke-linecap="round">
+<!-- 接觸陰影 -->
+<defs>
+<radialGradient id="g"><stop offset="0" stop-color="#05060c" stop-opacity="0.8"/><stop offset="0.55" stop-color="#05060c" stop-opacity="0.5"/><stop offset="1" stop-color="#05060c" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse id="shadow" cx="80" cy="25" rx="80" ry="25" fill="url(#g)"/>
+</svg>

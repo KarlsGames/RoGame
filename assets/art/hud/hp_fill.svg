@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346" height="34" viewBox="0 0 346 34" stroke-linejoin="round" stroke-linecap="round">
+<!-- 血條：朱漆刷痕 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.01 0.12" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.8 0 0 0 0.62 0.8 0 0 0 0.62 0.8 0 0 0 0.62 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0533c"/><stop offset="0.5" stop-color="#c92a2a"/><stop offset="1" stop-color="#7a1616"/></linearGradient>
+</defs>
+<g id="stroke">
+<path d="M3 6L343 2L346 28L4 32Z" fill="url(#g)"/>
+<path d="M8 11L300 7" fill="none" stroke="#d8644e" stroke-width="2.4" opacity=".7"/>
+</g>
+<path d="M4 10L144 8L90 12L5 14ZM3 24L241 24L160 26L344 20L345 28L4 32Z" fill="#861a24"/>
+<path d="M5 8L232 4L83 9ZM226 11L317 4L277 10ZM165 28L337 23L287 27Z" fill="#ff784d"/>
+<path d="M12 8L117 6L78 8ZM271 6L338 3L309 6Z" fill="#ffcd91"/>
+<path d="M4 12L146 10L134 25L4 28Z" fill="#751323" opacity="0.42"/>
+</svg>

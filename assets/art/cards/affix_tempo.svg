@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" stroke-linejoin="round" stroke-linecap="round">
+<!-- 疾風：殘影 trails／踏步 sandal／旋風 swirl -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#7ad0c0" stop-opacity=".6"/><stop offset="1" stop-color="#7ad0c0" stop-opacity="0"/></radialGradient>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="90" cy="90" r="90" fill="url(#gl)"/>
+<g id="mark">
+<g id="swirl">
+<g transform="translate(-28 -28) scale(1.42)">
+<path d="M35 68C63 51 107 80 103 49C100 37 84 44 91 54C70 44 105 22 113 47C124 87 62 60 35 68ZM30 85C53 60 100 86 121 66C107 96 54 72 30 85ZM40 96C64 78 112 87 98 109C87 124 70 107 84 102C88 118 105 94 81 94Z" fill="#6cc6ac" stroke="#14121a" stroke-width="2"/>
+<path d="M44 65Q112 70 109 47Q114 71 44 65M45 79Q98 80 110 75Q92 83 45 79M50 93Q91 82 97 99Q87 86 50 93" fill="#f6ffdc"/>
+</g>
+</g>
+<g id="trails">
+<path d="M7 129L101 110L80 121ZM34 150L69 135L59 145Z" fill="#c0ecd6"/>
+<path d="M28 57Q36 35 61 40Q55 56 28 57M54 101Q65 93 76 102Q65 113 54 101" fill="#749947" stroke="#14121a" stroke-width="1.8"/>
+<path d="M32 55L56 42L43 52M56 102L69 101L64 104" fill="#eff0a4"/>
+</g>
+<g id="sandal">
+<g transform="rotate(-28 111 123)">
+<path d="M53 124Q58 110 94 109Q165 95 168 121Q171 143 110 141Q44 148 53 124Z" fill="#ae7541" stroke="#14121a" stroke-width="4"/>
+<path d="M55 127Q86 141 165 122Q165 140 91 140Q54 144 55 127" fill="#59372b"/>
+<g transform="translate(0 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(9 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(18 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(27 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(36 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(45 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(54 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(63 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(72 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(81 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<g transform="translate(90 0)">
+<path d="M64 121l4 10M65 135l3 4" fill="none" stroke="#f8d47f" stroke-width="3"/>
+</g>
+<path d="M88 111L118 121L145 108M117 122L92 138" fill="none" stroke="#14121a" stroke-width="10"/>
+<path d="M88 111L118 121L145 108M117 122L92 138" fill="none" stroke="#b33224" stroke-width="6"/>
+<path d="M91 110L117 119L139 110M114 124L96 135" fill="none" stroke="#ffe6a1" stroke-width="1.6"/>
+</g>
+</g>
+</g>
+</svg>

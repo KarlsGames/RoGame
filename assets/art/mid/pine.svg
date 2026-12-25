@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="275" viewBox="0 0 250 275" stroke-linejoin="round" stroke-linecap="round">
+<!-- 庭院松 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.04" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.76 0 0 0 0.6 0.76 0 0 0 0.6 0.76 0 0 0 0.6 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+<g id="tuft" >
+<path fill="#20282b" stroke="#13131a" stroke-width="2" d="M-49 0L-40 -7Q-45 -12 -31 -13Q-34 -19 -21 -17Q-18 -27 -9 -21Q1 -34 12 -22L22 -23L21 -18Q35 -21 33 -12L42 -10L39 -6L52 -2L34 -3L27 2L18 -2L11 3L3 0L-11 4L-19 0L-32 3L-36 -1Z"/>
+<path fill="#3d4941" d="M-42 -6L-30 -11L-31 -14L-15 -14L-17 -20L-8 -17L0 -25L10 -19L18 -21L18 -16L29 -15L32 -9L40 -7L25 -6L19 -10L17 -6L8 -14L1 -9L-3 -14L-12 -8L-17 -10L-32 -5Z"/>
+<path fill="#666454" d="M-9 -17L2 -25L12 -18L1 -21ZM15 -14L25 -16L32 -9Z"/>
+</g>
+</defs>
+<g id="pine" filter="url(#paint)">
+<path fill="#483332" stroke="#171720" stroke-width="3" d="M81 272Q119 237 103 209L58 167L47 119L60 139L87 147L47 93L80 123L112 131L127 115L103 77L69 57L107 70L139 104L166 70L162 46L151 26L173 45L178 80L142 126L163 125L210 91L187 126L215 117L174 138L128 137L93 157L117 185L148 173L185 147L172 177L222 161L189 186L127 202Q151 238 132 253L167 271L113 263Z"/>
+<path fill="#241e26" d="M99 268Q142 220 96 196L72 169L114 199L106 188L131 205L123 208L132 233L118 252L138 264L113 258ZM88 143L119 133L139 114L164 87L146 122L137 125L148 130L120 134L85 159Z"/>
+<path fill="#a27657" d="M113 250Q130 220 105 205L71 165L116 205L124 224ZM149 125L173 111L163 124Z"/>
+<use xlink:href="#tuft" transform="translate(52 96) scale(0.88)"/>
+<use xlink:href="#tuft" transform="translate(95 76) scale(0.8)"/>
+<use xlink:href="#tuft" transform="translate(161 53) scale(1.1)"/>
+<use xlink:href="#tuft" transform="translate(179 35) scale(0.87)"/>
+<use xlink:href="#tuft" transform="translate(210 99) scale(0.76)"/>
+<use xlink:href="#tuft" transform="translate(78 123) scale(0.63)"/>
+<use xlink:href="#tuft" transform="translate(47 142) scale(0.86)"/>
+<use xlink:href="#tuft" transform="translate(196 153) scale(0.8)"/>
+<use xlink:href="#tuft" transform="translate(218 170) scale(0.59)"/>
+<use xlink:href="#tuft" transform="translate(149 173) scale(0.53)"/>
+<use xlink:href="#tuft" transform="translate(128 96) scale(0.49)"/>
+</g>
+
+</svg>

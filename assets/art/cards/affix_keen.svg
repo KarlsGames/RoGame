@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" stroke-linejoin="round" stroke-linecap="round">
+<!-- 鋒利：刀 blade／鍔 guard／寒光 glint -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#cfe4f5" stop-opacity=".6"/><stop offset="1" stop-color="#cfe4f5" stop-opacity="0"/></radialGradient>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="90" cy="90" r="90" fill="url(#gl)"/>
+<g id="mark">
+<g id="blade">
+<path d="M44 126Q105 82 148 15Q150 42 134 59Q114 88 57 139Z" fill="#a3a9b5" stroke="#14121a" stroke-width="3.5"/>
+<path d="M47 126Q113 76 144 24Q115 77 52 132Z" fill="#475268"/>
+<path d="M54 134Q118 81 138 47L135 54Q109 96 57 137ZM134 45L146 22L142 39Z" fill="#fff9e9"/>
+<path d="M73 118L91 96L79 113M85 107L99 90L92 100M119 73L129 53L125 65" fill="#414859"/>
+<path d="M72 104L84 99M97 83L115 72M102 82L112 76" fill="none" stroke="#fff" stroke-width="1.4"/>
+</g>
+<g id="guard">
+<path d="M48 127L58 137L26 168Q18 168 16 158Z" fill="#252331" stroke="#14121a" stroke-width="3"/>
+<g transform="translate(0 0)">
+<path d="M24 155l7 1l1 6l-6 -2Z" fill="#cfad78" stroke="#14121a" stroke-width="1"/>
+</g>
+<g transform="translate(6 -6)">
+<path d="M24 155l7 1l1 6l-6 -2Z" fill="#cfad78" stroke="#14121a" stroke-width="1"/>
+</g>
+<g transform="translate(12 -12)">
+<path d="M24 155l7 1l1 6l-6 -2Z" fill="#cfad78" stroke="#14121a" stroke-width="1"/>
+</g>
+<g transform="translate(18 -18)">
+<path d="M24 155l7 1l1 6l-6 -2Z" fill="#cfad78" stroke="#14121a" stroke-width="1"/>
+</g>
+<path d="M17 156L28 166L23 170L13 160ZM36 118Q35 111 41 114L72 145Q75 152 67 150Z" fill="#d49a48" stroke="#14121a" stroke-width="3"/>
+<path d="M40 120L69 146L65 145Z" fill="#55312a"/>
+<path d="M42 117L60 135M17 159L23 165" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+<path d="M32 144L39 153M38 138L45 147M44 132L51 142M47 126L53 120L65 132L61 136" fill="none" stroke="#d69e61" stroke-width="0.95"/>
+<path d="M47 123L53 118L63 128L60 134Z" fill="#eab25d" stroke="#14121a" stroke-width="1.6"/>
+<path d="M50 123L54 121L59 127" fill="none" stroke="#fff7de" stroke-width="1.2"/>
+</g>
+<g id="glint">
+<path d="M127 18L132 40L164 42L134 45L132 65L129 46L110 43L129 40Z" fill="#fff"/>
+<circle cx="122" cy="30" r="2" fill="#ffe6a1" stroke="#14121a" stroke-width="0"/>
+</g>
+</g>
+</svg>

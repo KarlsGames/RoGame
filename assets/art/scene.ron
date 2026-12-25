@@ -1,0 +1,62 @@
+// 場景分層（由遠到近）。畫布 1920×1080；`at` 是該 SVG 左上角的位置。
+// parallax：鏡頭移動時這層跟著動多少（1.0 = 跟地面一樣）。
+// anim：Still 靜止｜Boil(n) 換 n 格雜訊讓火煙跳動｜Flicker 亮度呼吸。drift：每秒水平飄移像素。
+[
+    (name: "0 天幕", parallax: (0.05, 0.02), props: [
+        (svg: "sky/gradient", at: (-110, -40)),
+        (svg: "sky/cloud_moon", at: (1325, 171)),
+        (svg: "sky/moon", at: (1056, -62)),
+        (svg: "sky/cloud_left", at: (250, -50), drift: 4),
+        (svg: "sky/cloud_right", at: (1320, -120), drift: 6),
+    ]),
+    (name: "1 遠山天守", parallax: (0.18, 0.06), props: [
+        (svg: "far/mountain_back", at: (-190, 170)),
+        (svg: "far/mountain_front", at: (1090, 120)),
+        (svg: "far/smoke", at: (610, -205), anim: Boil(3)),
+        (svg: "far/smoke", at: (255, -35), scale: 0.7, anim: Boil(3)),
+        (svg: "far/castle", at: (427, 75)),
+        (svg: "far/castle_fire", at: (337, 72), anim: Boil(5)),
+        (svg: "far/turret", at: (850, 290)),
+        (svg: "far/town_fire", at: (210, 300), anim: Boil(4)),
+        (svg: "far/town_fire", at: (768, 319), scale: 0.8, anim: Boil(4)),
+    ]),
+    (name: "2 中景建築", parallax: (0.48, 0.15), props: [
+        (svg: "mid/pine", at: (1330, 357), scale: 0.55),
+        (svg: "mid/teahouse", at: (1100, 382), scale: 0.50),
+        (svg: "mid/pine", at: (746, 382), scale: 0.44),
+        (svg: "mid/pine", at: (1055, 372), scale: 0.46),
+        (svg: "mid/castle_wall", at: (-240, 440)),
+        (svg: "mid/ground", at: (-290, 490)),
+        (svg: "mid/sakura", at: (150, 270)),
+        (svg: "mid/sakura", at: (1530, 330), scale: 0.9),
+        (svg: "mid/pine", at: (513, 344), scale: 1.05),
+        (svg: "mid/pine", at: (945, 380), scale: 0.85),
+        (svg: "mid/fog", at: (-190, 470)),
+        (svg: "mid/torii", at: (300, 285)),
+        (svg: "mid/torii", at: (1490, 330), scale: 0.85),
+        (svg: "mid/teahouse", at: (-110, 235)),
+        (svg: "mid/hall_right", at: (1690, 330)),
+        (svg: "mid/stone_lantern", at: (262, 470)),
+        (svg: "mid/stone_lantern", at: (1770, 480)),
+        (svg: "mid/fog", at: (-190, 560)),
+    ]),
+    (name: "3 戰鬥橋面", parallax: (1.0, 1.0), props: [
+        (svg: "deck/railing", at: (-420, 538)),
+        (svg: "deck/planks", at: (-420, 697)),
+        (svg: "deck/puddles", at: (-420, 697)),
+        (svg: "deck/wet_sheen", at: (-420, 697)),
+        (svg: "deck/lantern_pole", at: (376, 302)),
+        (svg: "deck/lantern_pole", at: (1580, 302)),
+        (svg: "deck/lantern_glow", at: (212, 206), anim: Flicker),
+        (svg: "deck/lantern_glow", at: (1416, 206), anim: Flicker),
+        (svg: "deck/lantern_reflection", at: (342, 725), anim: Flicker),
+        (svg: "deck/lantern_reflection", at: (1546, 725), anim: Flicker),
+    ]),
+    // 角色、掉落物、刀光畫在這裡
+    (name: "4 前景", parallax: (1.32, 1.15), in_front: true, blur: 0.0, props: [
+        (svg: "fore/pine_trunk", at: (-200, -10)),
+        (svg: "fore/pine_branch", at: (-38, -38)),
+        (svg: "fore/dead_trunk", at: (-64, 725)),
+        (svg: "fore/broken_rail", at: (1150, 773)),
+    ]),
+]

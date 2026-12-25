@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 元素印記 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ff6a4a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff6a4a" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="seal">
+<g transform="rotate(-9 24 24)">
+<path d="M8 7H36L40 11V41H12L8 38Z" fill="#742024" stroke="#14121a" stroke-width="2.4"/>
+<path d="M9 8H35V37H9Z" fill="#c52d20"/>
+<path d="M12 21V11H32V34H12V24" fill="none" stroke="#ffdc9c" stroke-width="1.6"/>
+<path d="M15 15L29 14L27 18L24 17L23 21L30 20L30 23L25 24L31 30L24 27L23 33L20 32L21 26L14 30L19 24L14 25L15 21L21 22V18L15 19Z" fill="#fff7de"/>
+<path d="M37 12V34M14 39H30" fill="none" stroke="#d49a48" stroke-width="1"/>
+</g>
+</g>
+</svg>

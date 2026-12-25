@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="220" viewBox="0 0 60 220" stroke-linejoin="round" stroke-linecap="round">
+<!-- 落雷劍（尖端在底部中央）：電 bolt／刃 blade／柄 hilt -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#b06aff" stop-opacity=".6"/><stop offset="1" stop-color="#b06aff" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<ellipse id="glow" cx="30" cy="120" rx="30" ry="98" fill="url(#gl)"/>
+<g id="blade">
+<path d="M20 58H40L38 190L30 217L21 190Z" fill="#9fa5bb" stroke="#14121a" stroke-width="3"/>
+<path d="M22 62L30 70V209L23 187Z" fill="#353957"/>
+<path d="M35 64H38L36 190L30 211ZM24 121L36 93L32 111ZM23 159L33 139L26 160Z" fill="#fff6ee"/>
+</g>
+<g id="hilt">
+<path d="M23 5H37V55H23Z" fill="#32203c" stroke="#14121a" stroke-width="3"/>
+<g transform="translate(0 0)">
+<path d="M24 9L35 14L35 18L24 13Z" fill="#bd4438"/>
+</g>
+<g transform="translate(0 9)">
+<path d="M24 9L35 14L35 18L24 13Z" fill="#bd4438"/>
+</g>
+<g transform="translate(0 18)">
+<path d="M24 9L35 14L35 18L24 13Z" fill="#bd4438"/>
+</g>
+<g transform="translate(0 27)">
+<path d="M24 9L35 14L35 18L24 13Z" fill="#bd4438"/>
+</g>
+<g transform="translate(0 36)">
+<path d="M24 9L35 14L35 18L24 13Z" fill="#bd4438"/>
+</g>
+<path d="M9 47L22 53H38L51 47L48 60L30 66L12 60ZM22 5H38V10H22Z" fill="#d49a48" stroke="#14121a" stroke-width="2"/>
+<path d="M14 53L30 59L46 53" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+</g>
+<g id="bolt">
+<path d="M4 62L17 96L7 105L19 148M55 87L43 116L53 131L39 172" fill="none" stroke="#a566f2" stroke-width="5"/>
+<path d="M4 62L17 96L7 105L19 148M55 87L43 116L53 131L39 172M49 143L54 146L57 154M11 86L5 81" fill="none" stroke="#fff5fa" stroke-width="1.8"/>
+</g>
+</svg>

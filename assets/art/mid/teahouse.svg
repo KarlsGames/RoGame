@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="430" viewBox="0 0 380 430" stroke-linejoin="round" stroke-linecap="round">
+<!-- 茶屋：roof／walls／lit_window／veranda -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.04" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.78 0 0 0 0.58 0.78 0 0 0 0.58 0.78 0 0 0 0.58 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+<radialGradient id="coal" cy=".72" r=".79"><stop stop-color="#ffe7a0"/><stop offset=".48" stop-color="#e69848"/><stop offset="1" stop-color="#70301e"/></radialGradient><g id="lattice" >
+<path fill="url(#coal)" stroke="#19151c" stroke-width="4" d="M0 0H128V78H0Z"/>
+<path fill="#6b3526" d="M0 0H128V32L109 15L92 18L74 8L30 19L0 17Z"/>
+<path fill="#ffce72" d="M9 78Q44 72 37 44L46 60L52 43L58 59Q84 46 73 27Q100 44 82 63L107 47L103 72L126 78Z"/>
+<path fill="#301e1c" d="M10 0l-1 76h4L13 0Z"/>
+<path fill="#301e1c" d="M22 0l-3 76h4L25 0Z"/>
+<path fill="#301e1c" d="M34 0l2 76h4L37 0Z"/>
+<path fill="#301e1c" d="M46 0l0 76h4L49 0Z"/>
+<path fill="#301e1c" d="M58 0l-2 76h4L61 0Z"/>
+<path fill="#301e1c" d="M70 0l-4 76h4L73 0Z"/>
+<path fill="#301e1c" d="M82 0l1 76h4L85 0Z"/>
+<path fill="#301e1c" d="M94 0l-1 76h4L97 0Z"/>
+<path fill="#301e1c" d="M106 0l-3 76h4L109 0Z"/>
+<path fill="#301e1c" d="M118 0l2 76h4L121 0Z"/>
+<path fill="#2b1e1e" d="M0 19L128 22V25L0 23ZM0 48L128 44V49L0 51ZM0 66L128 65L128 68L0 70ZM60 0H68V78H61Z"/>
+<path fill="#f6b969" d="M2 77L126 74L128 77ZM69 23L71 62L70 28Z"/>
+</g>
+</defs>
+<g id="house" filter="url(#paint)">
+<g id="walls">
+<rect x="0" y="158" width="310" height="258" fill="#675a53" stroke="#14100c" stroke-width="2.4"/>
+<rect x="0" y="158" width="310" height="46" fill="#2a2430" opacity=".6"/>
+<rect x="0" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="62" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="124" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="186" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="248" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="310" y="162" width="13" height="258" fill="#4a3228" stroke="#14100c" stroke-width="1.8"/>
+<rect x="0" y="208" width="312" height="11" fill="#553a2c" stroke="#14100c" stroke-width="1.8"/>
+<rect x="0" y="346" width="312" height="11" fill="#553a2c" stroke="#14100c" stroke-width="1.8"/>
+<rect x="14" y="220" width="48" height="198" fill="#1b1620"/>
+<g id="lit_window">
+<rect x="140" y="224" width="42" height="56" rx="16" fill="#e8a44c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M147 226v52M154 226v52M161 226v52M168 226v52M175 226v52" fill="none" stroke="#3a2418" stroke-width="2"/>
+</g>
+<g id="joinery" >
+<path fill="#221d28" d="M0 187H310v32l-36 -17l-11 11l-38 -16L86 208L0 222Z"/>
+<path fill="#281c21" d="M2 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M10 220v94l-2 -56Z"/>
+<path fill="#281c21" d="M64 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M72 220v94l-2 -56Z"/>
+<path fill="#281c21" d="M126 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M134 220v94l-2 -56Z"/>
+<path fill="#281c21" d="M188 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M196 220v94l-2 -56Z"/>
+<path fill="#281c21" d="M250 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M258 220v94l-2 -56Z"/>
+<path fill="#281c21" d="M312 220l1 89l4 -54l1 29l2 -65Z"/>
+<path fill="#a97654" d="M320 220v94l-2 -56Z"/>
+<use xlink:href="#lattice" transform="translate(201 226) scale(.36 .80)"/>
+<use xlink:href="#lattice" transform="translate(78 227) scale(.33 .77)"/>
+<use xlink:href="#lattice" transform="translate(262 226) scale(.35 .80)"/>
+<path fill="#332329" stroke="#17151a" stroke-width="3" d="M140 330V302Q160 275 183 302V330Z"/>
+<path fill="#795344" d="M145 328V302L150 296V328ZM158 328V292L164 293V328ZM172 328V296L177 304V328Z"/>
+</g>
+<g id="veranda">
+<rect x="-4" y="396" width="360" height="14" fill="#6a4a36" stroke="#14100c" stroke-width="2"/>
+<path d="M6 396v-24M36 396v-24M66 396v-24M96 396v-24M126 396v-24M156 396v-24M186 396v-24M216 396v-24M246 396v-24M276 396v-24M306 396v-24M336 396v-24M0 372H352" fill="none" stroke="#553a2c" stroke-width="5"/>
+</g>
+</g>
+<g id="roof">
+<path d="M-6 14H230Q280 106.6 380 158L374 176Q190 164 -6 172Z" fill="#39425a" stroke="#14100c" stroke-width="2.8"/>
+<path d="M0 166Q20 94.6 0 22M8.8 166Q26.4 94.6 5.4 22M17.5 166Q32.8 94.6 10.9 22M26.3 166Q39.2 94.6 16.3 22M35.1 166Q45.6 94.6 21.8 22M43.8 166Q52 94.6 27.2 22M52.6 166Q58.4 94.6 32.7 22M61.3 166Q64.8 94.6 38.1 22M70.1 166.1Q71.2 94.6 43.6 22M78.9 166.1Q77.6 94.6 49 22M87.6 166.1Q83.9 94.6 54.5 22M96.4 166.1Q90.3 94.6 59.9 22M105.2 166.2Q96.7 94.6 65.4 22M113.9 166.2Q103.1 94.6 70.8 22M122.7 166.3Q109.5 94.6 76.3 22M131.4 166.4Q115.9 94.6 81.7 22M140.2 166.4Q122.3 94.6 87.2 22M149 166.5Q128.7 94.6 92.6 22M157.7 166.6Q135.1 94.6 98.1 22M166.5 166.7Q141.5 94.6 103.5 22M175.3 166.9Q147.9 94.6 108.9 22M184 167Q154.3 94.6 114.4 22M192.8 167.1Q160.7 94.6 119.8 22M201.6 167.3Q167.1 94.6 125.3 22M210.3 167.5Q173.5 94.6 130.7 22M219.1 167.7Q179.9 94.6 136.2 22M227.8 167.9Q186.3 94.6 141.6 22M236.6 168.1Q192.7 94.6 147.1 22M245.4 168.3Q199.1 94.6 152.5 22M254.1 168.6Q205.4 94.6 158 22M262.9 168.9Q211.8 94.6 163.4 22M271.7 169.2Q218.2 94.6 168.9 22M280.4 169.5Q224.6 94.6 174.3 22M289.2 169.8Q231 94.6 179.8 22M297.9 170.2Q237.4 94.6 185.2 22M306.7 170.6Q243.8 94.6 190.7 22M315.5 171Q250.2 94.6 196.1 22M324.2 171.4Q256.6 94.6 201.6 22M333 171.8Q263 94.6 207 22M341.8 172.3Q269.4 94.6 212.4 22M350.5 172.8Q275.8 94.6 217.9 22M359.3 173.3Q282.2 94.6 223.3 22" fill="none" stroke="#1f2538" stroke-width="2.2"/>
+<path d="M-6 14H234l10 -8" fill="none" stroke="#59647e" stroke-width="9"/>
+<path d="M-6 172Q190 164 372 175" fill="none" stroke="#7b6a60" stroke-width="3.4"/>
+</g>
+</g>
+<defs><g id="tile" >
+<path fill="#42404a" stroke="#171620" stroke-width="1.7" d="M-6 0Q0 13 6 0L6 -4H-6Z"/>
+<path fill="#aaa196" d="M-4 0Q0 -6 4 1L0 -1Z"/>
+<path fill="#604739" stroke="#221d23" stroke-width="1.4" d="M-4 7V12H3V7Z"/>
+</g>
+</defs>
+<g id="eaves" >
+<path fill="#211d26" d="M0 163H370l-9 23H0Z"/>
+<use xlink:href="#tile" transform="translate(6 168) "/>
+<use xlink:href="#tile" transform="translate(18 168) "/>
+<use xlink:href="#tile" transform="translate(30 168) "/>
+<use xlink:href="#tile" transform="translate(42 168) "/>
+<use xlink:href="#tile" transform="translate(54 168) "/>
+<use xlink:href="#tile" transform="translate(66 168) "/>
+<use xlink:href="#tile" transform="translate(78 168) "/>
+<use xlink:href="#tile" transform="translate(90 168) "/>
+<use xlink:href="#tile" transform="translate(102 168) "/>
+<use xlink:href="#tile" transform="translate(114 168) "/>
+<use xlink:href="#tile" transform="translate(126 168) "/>
+<use xlink:href="#tile" transform="translate(138 168) "/>
+<use xlink:href="#tile" transform="translate(150 168) "/>
+<use xlink:href="#tile" transform="translate(162 168) "/>
+<use xlink:href="#tile" transform="translate(174 168) "/>
+<use xlink:href="#tile" transform="translate(186 168) "/>
+<use xlink:href="#tile" transform="translate(198 168) "/>
+<use xlink:href="#tile" transform="translate(210 168) "/>
+<use xlink:href="#tile" transform="translate(222 168) "/>
+<use xlink:href="#tile" transform="translate(234 168) "/>
+<use xlink:href="#tile" transform="translate(246 168) "/>
+<use xlink:href="#tile" transform="translate(258 168) "/>
+<use xlink:href="#tile" transform="translate(270 168) "/>
+<use xlink:href="#tile" transform="translate(282 168) "/>
+<use xlink:href="#tile" transform="translate(294 168) "/>
+<use xlink:href="#tile" transform="translate(306 168) "/>
+<use xlink:href="#tile" transform="translate(318 168) "/>
+<use xlink:href="#tile" transform="translate(330 168) "/>
+<use xlink:href="#tile" transform="translate(342 168) "/>
+<use xlink:href="#tile" transform="translate(354 168) "/>
+<path fill="#96857b" d="M0 158L370 161L0 160Z"/>
+</g>
+<path fill="#322730" d="M0 187h286l-19 11L0 192Z"/>
+<path fill="#382832" d="M106 188v82l4 -74Z"/>
+<path fill="#382832" d="M119 188v82l4 -74Z"/>
+<path fill="#382832" d="M132 188v82l4 -74Z"/>
+<path fill="#382832" d="M145 188v82l4 -74Z"/>
+<path fill="#382832" d="M158 188v82l4 -74Z"/>
+<path fill="#382832" d="M171 188v82l4 -74Z"/>
+<path fill="#382832" d="M184 188v82l4 -74Z"/>
+<path fill="#382832" d="M197 188v82l4 -74Z"/>
+<path fill="#382832" d="M210 188v82l4 -74Z"/>
+<path fill="#382832" d="M223 188v82l4 -74Z"/>
+<path fill="#382832" d="M236 188v82l4 -74Z"/>
+
+</svg>

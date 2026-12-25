@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="230" viewBox="0 -16 760 230" stroke-linejoin="round" stroke-linecap="round">
+<!-- 前景焦黑倒樑；裂縫透火光 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05 0.02" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.86 0 0 0 0.54 0.86 0 0 0 0.54 0.86 0 0 0 0.54 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="beam" filter="url(#paint)">
+<path d="M30 150L74 128L60 112L112 116L104 92L170 104L760 44V150L150 206L120 188L96 200L88 174L48 178Z" fill="#1c1310" stroke="#080504" stroke-width="4"/>
+<path d="M170 104L760 44V66L176 128Z" fill="#3a2820" stroke="none" stroke-width="0"/>
+<path d="M190 150l46 -18l26 16l52 -22l30 14l60 -26M430 150l40 -20l34 14l56 -24l44 10l60 -20M230 186l50 -18l40 8M520 100l20 22l-6 20M330 118l14 24M650 84l16 26l-8 20" fill="none" stroke="#d6401c" stroke-width="7"/>
+<path d="M190 150l46 -18l26 16l52 -22l30 14l60 -26M430 150l40 -20l34 14l56 -24l44 10l60 -20M230 186l50 -18l40 8M520 100l20 22l-6 20M330 118l14 24M650 84l16 26l-8 20" fill="none" stroke="#ffc45a" stroke-width="2.6"/>
+<path d="M180 140h41M216 113h28M252 148h45M288 120h24M324 139h24M360 103h46M396 106h31M432 102h32M468 132h53M504 130h37M540 79h38M576 92h43M612 100h54M648 88h22M684 92h54M720 65h41" fill="none" stroke="#0a0605" stroke-width="2"/>
+<path d="M560 60L600 -10L622 -6L618 20L640 14L604 62ZM300 96L292 40L312 50L324 30L330 94Z" fill="#1c1310" stroke="#080504" stroke-width="3.6"/>
+<path d="M606 0L584 48M306 52L310 88" fill="none" stroke="#a04a28" stroke-width="2.6"/>
+</g>
+<path fill="#0d0b10" d="M83 147L193 111L167 127L379 97L332 114L501 99L372 119L394 129L239 134L240 126L164 151L205 125ZM243 182L367 142L324 162L601 126L442 155Z"/>
+<path fill="#613526" d="M118 112L169 114L136 125L245 106L159 114L264 97ZM273 150L413 138L324 149Z"/>
+
+<g id="sc_charcoal">
+<path fill="#3b2b2b" d="M196 118L250 109L262 126L212 134ZM270 107L330 98L344 112L282 122ZM352 95L410 87L424 102L362 110ZM436 84L494 76L506 90L446 98ZM622 66L676 58L688 72L634 80ZM696 56L752 49V64L706 70Z"/>
+<path fill="#65483e" d="M196 118L250 109L254 113L206 121ZM270 107L330 98L334 102L278 111ZM352 95L410 87L414 91L360 99ZM436 84L494 76L498 80L444 88ZM622 66L676 58L680 62L630 70ZM696 56L752 49V53L704 60Z"/>
+<path fill="#dc8147" d="M170 103L300 88L292 92ZM334 85L470 71L400 81ZM492 70L560 61L520 69ZM610 56L760 43L690 53ZM598 -8L618 -6L606 -3L582 34ZM293 42L309 49L300 50L304 82Z"/>
+<path fill="#24201f" stroke="#090709" stroke-width="2.4" d="M548 66L578 62L588 144L558 148Z"/>
+<path fill="#8c7f78" d="M552 68L560 67L568 143L562 144ZM566 80a4 4 0 1 0 .1 0M574 126a4 4 0 1 0 .1 0"/>
+<path fill="#77707a" opacity=".65" d="M120 114Q140 102 166 104L190 101Q170 112 146 113ZM400 86Q424 74 448 80L470 72Q456 86 430 87ZM650 58Q676 46 700 52L716 47Q700 60 676 60Z"/>
+</g>
+</svg>

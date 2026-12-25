@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 緋紅魂玉 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ff4a6a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff4a6a" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="soul_orb">
+<circle cx="24" cy="24" r="17" fill="#62192f" stroke="#14121a" stroke-width="2.5"/>
+<circle cx="25" cy="22" r="14" fill="#b82039" stroke="#14121a" stroke-width="0"/>
+<path d="M15 28Q12 10 28 10L35 16Q24 12 22 24L28 21Q32 31 23 34Q25 29 21 29Q15 34 15 28" fill="#fa6960"/>
+<path d="M16 37Q32 41 39 23Q38 41 16 37M30 12L35 15L36 20Z" fill="#ffbe8a"/>
+<path d="M15 20Q17 11 25 13L20 19ZM30 29L32 25L33 28Z" fill="#fff7de"/>
+</g>
+</svg>

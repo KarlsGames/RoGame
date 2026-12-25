@@ -1,0 +1,11 @@
+[package]
+name = "jh_audio"
+description = "kira audio thread: low-latency hit SFX with +/-6% pitch jitter and seamless BGM looping."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rand.workspace = true
+kira.workspace = true
+tracing.workspace = true

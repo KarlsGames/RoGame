@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="44" viewBox="0 0 1000 44" stroke-linejoin="round" stroke-linecap="round">
+<!-- 底部操作提示底條 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.008 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.8 0 0 0 0.6 0.8 0 0 0 0.6 0.8 0 0 0 0.6 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="stroke">
+<path d="M3 28L31 21L7 16L64 9L40 6L249 5L863 3L819 6L976 7L951 11L997 16L978 23L995 26L950 32L974 34L747 39L135 40L158 37L30 38L46 33Z" fill="#151725"/>
+<path d="M521 15l30 1l-3 1ZM434 16l19 2l-3 1ZM766 28l18 1l-3 1ZM727 28l5 2l-3 1ZM513 9l77 -1l-3 1ZM368 14l71 1l-3 1ZM791 30l144 1l-3 1ZM204 12l49 2l-3 1ZM682 12l10 -2l-3 1ZM47 27l151 -1l-3 1ZM123 24l85 1l-3 1ZM115 12l43 0l-3 1ZM758 11l70 -1l-3 1ZM633 21l116 -1l-3 1ZM57 15l119 2l-3 1ZM227 15l34 2l-3 1ZM108 30l137 2l-3 1ZM707 21l101 0l-3 1ZM475 18l29 1l-3 1ZM165 27l101 1l-3 1ZM123 15l16 -2l-3 1ZM367 25l33 0l-3 1ZM303 16l13 0l-3 1ZM345 9l144 -2l-3 1ZM108 12l142 2l-3 1ZM88 19l131 -2l-3 1ZM795 17l113 -2l-3 1ZM150 12l103 2l-3 1ZM276 32l99 2l-3 1ZM515 13l19 2l-3 1ZM466 10l40 -2l-3 1ZM358 11l69 1l-3 1ZM185 19l108 1l-3 1ZM679 30l127 0l-3 1ZM273 27l49 1l-3 1ZM754 25l116 2l-3 1ZM154 28l134 -1l-3 1ZM508 32l32 -1l-3 1ZM268 31l43 -1l-3 1ZM226 31l148 2l-3 1ZM300 9l95 1l-3 1ZM328 15l134 -2l-3 1ZM235 32l131 -2l-3 1ZM421 23l95 0l-3 1ZM650 14l139 -2l-3 1ZM735 14l41 1l-3 1ZM604 12l110 -2l-3 1ZM420 22l27 -1l-3 1ZM102 32l38 0l-3 1Z" fill="#060812" opacity="0.18"/>
+<path d="M734 19l14 1l-3 1ZM65 17l12 2l-3 1ZM63 13l101 -1l-3 1ZM283 31l124 1l-3 1ZM381 10l65 2l-3 1ZM349 11l13 1l-3 1ZM678 18l70 -2l-3 1ZM61 21l116 0l-3 1ZM481 25l43 2l-3 1ZM589 9l144 1l-3 1ZM678 16l96 -1l-3 1ZM425 25l94 -1l-3 1ZM277 14l47 -2l-3 1ZM37 13l129 -2l-3 1ZM252 14l19 1l-3 1ZM185 14l100 -2l-3 1ZM321 22l51 -1l-3 1ZM70 16l118 1l-3 1ZM599 14l34 2l-3 1ZM704 28l37 0l-3 1ZM359 33l26 2l-3 1ZM644 11l64 0l-3 1ZM237 24l86 -1l-3 1ZM582 22l73 -1l-3 1ZM293 29l149 -1l-3 1ZM553 31l20 -2l-3 1ZM726 26l35 -1l-3 1ZM712 17l136 -1l-3 1ZM777 30l98 2l-3 1ZM67 29l45 -2l-3 1ZM382 17l46 -2l-3 1ZM213 15l25 1l-3 1ZM472 13l38 -1l-3 1ZM126 12l128 2l-3 1ZM79 17l113 2l-3 1ZM713 15l131 -1l-3 1ZM158 25l87 -2l-3 1ZM586 24l140 -1l-3 1ZM680 10l131 -2l-3 1ZM186 14l148 -2l-3 1ZM350 28l84 1l-3 1ZM195 19l106 -1l-3 1ZM547 18l5 -1l-3 1ZM285 19l21 -2l-3 1ZM715 11l20 2l-3 1ZM181 23l57 2l-3 1ZM516 12l14 1l-3 1ZM228 25l102 1l-3 1ZM593 25l96 2l-3 1Z" fill="#fff3c8" opacity="0.105"/>
+<path d="M25 17L114 8L41 11M34 33L209 38L98 33M785 7L981 9L910 12M925 32L990 25L956 32" fill="#a67a44"/>
+</g>
+</svg>

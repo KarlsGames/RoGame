@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="220" viewBox="0 0 300 220" stroke-linejoin="round" stroke-linecap="round">
+<!-- 連段品階墨漬 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.03" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.9 0 0 0 0.5 0.9 0 0 0 0.5 0.9 0 0 0 0.5 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="splash">
+<path d="M46 110Q40 50 110 36Q190 14 246 62Q286 110 236 168Q170 212 96 188Q50 166 46 110Z" fill="#12101a" opacity=".88"/>
+<circle cx="26" cy="70" r="7" fill="#12101a"/>
+<circle cx="18" cy="130" r="4" fill="#12101a"/>
+<circle cx="282" cy="60" r="6" fill="#12101a"/>
+<circle cx="276" cy="178" r="8" fill="#12101a"/>
+<circle cx="60" cy="204" r="5" fill="#12101a"/>
+<circle cx="150" cy="8" r="5" fill="#12101a"/>
+<circle cx="250" cy="200" r="4" fill="#12101a"/>
+<circle cx="290" cy="120" r="4" fill="#12101a"/>
+<path d="M62 74Q120 26 214 56" fill="none" stroke="#c92a2a" stroke-width="8" opacity=".9"/>
+<path d="M70 172Q150 214 232 160" fill="none" stroke="#c92a2a" stroke-width="6" opacity=".7"/>
+<path d="M27 33Q55 64 92 44L121 31L112 38Q208 12 258 14L232 27L269 16Q255 44 279 39L246 67Q268 69 279 54Q242 106 271 118L244 119L286 142Q258 133 229 156L217 184L167 191L174 197L112 189Q91 183 24 213L65 182L13 193Q56 160 28 151L44 132L12 150Q57 101 28 94L58 89Z" fill="#12101a"/>
+<path d="M23 164Q53 60 143 40L106 43L241 17Q154 48 133 47Q49 72 23 164M64 192Q201 205 273 102L254 146L263 142Q188 209 64 192" fill="#b72b24"/>
+<path d="M56 86L83 49L72 70ZM178 192L246 161L216 181Z" fill="#ef713c"/>
+</g>
+<path d="M20 47L67 70L35 48ZM15 186L74 153L45 174ZM209 202L246 178L231 194ZM258 79L299 47L280 70ZM72 41L141 12L93 37Z" fill="#14121a"/>
+<circle cx="57" cy="29" r="3" fill="#14121a" stroke="#14121a" stroke-width="0"/>
+<circle cx="65" cy="26" r="2" fill="#14121a" stroke="#14121a" stroke-width="0"/>
+<circle cx="267" cy="167" r="3" fill="#14121a" stroke="#14121a" stroke-width="0"/>
+</svg>

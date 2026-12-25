@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" stroke-linejoin="round" stroke-linecap="round">
+<!-- 焰印：印章 stamp／焰紋 glyph -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ff7a2a" stop-opacity=".6"/><stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/></radialGradient>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="90" cy="90" r="90" fill="url(#gl)"/>
+<g id="mark">
+<g transform="rotate(-5 90 90)">
+<g id="stamp">
+<path d="M28 32L144 26L154 35L152 147L141 155L31 153L26 144Z" fill="#5b2020" stroke="#14121a" stroke-width="4"/>
+<path d="M29 32L144 27L146 141L30 145Z" fill="#ae3420" stroke="#14121a" stroke-width="2"/>
+<path d="M31 40L45 55L41 129L117 139L31 143ZM142 31L141 135L134 94Z" fill="#5b2020"/>
+<path d="M76 98l13 -1l-3 1ZM87 128l2 0l-3 1ZM35 55l16 -1l-3 1ZM93 116l9 -1l-3 1ZM44 110l2 1l-3 1ZM53 76l14 -2l-3 1ZM84 60l11 -2l-3 1ZM70 84l14 2l-3 1ZM35 100l7 1l-3 1ZM95 46l6 -1l-3 1ZM92 123l8 0l-3 1ZM87 61l13 0l-3 1ZM69 73l4 -1l-3 1ZM93 99l9 1l-3 1ZM87 49l13 -2l-3 1ZM116 91l11 1l-3 1ZM56 105l10 2l-3 1ZM117 124l15 0l-3 1ZM104 74l4 0l-3 1ZM43 77l6 0l-3 1ZM112 108l7 2l-3 1ZM106 100l10 -1l-3 1ZM96 132l11 -2l-3 1ZM105 123l5 0l-3 1ZM44 128l4 2l-3 1ZM119 120l16 -2l-3 1ZM82 107l11 -2l-3 1ZM38 78l6 -1l-3 1ZM119 92l15 -1l-3 1ZM54 60l11 1l-3 1ZM73 47l5 1l-3 1ZM90 114l11 -1l-3 1ZM38 91l9 0l-3 1ZM68 87l13 1l-3 1ZM67 126l14 -1l-3 1ZM43 99l8 2l-3 1ZM49 131l5 1l-3 1ZM88 94l17 -2l-3 1ZM110 68l5 0l-3 1ZM67 65l5 -1l-3 1ZM50 92l5 2l-3 1ZM107 81l17 -2l-3 1ZM58 98l3 -2l-3 1ZM88 129l12 -2l-3 1ZM102 91l10 1l-3 1Z" fill="#060812" opacity="0.18"/>
+<path d="M46 48l7 1l-3 1ZM110 88l8 -2l-3 1ZM105 49l9 -1l-3 1ZM57 125l13 0l-3 1ZM54 69l4 0l-3 1ZM46 67l6 -2l-3 1ZM50 72l9 0l-3 1ZM81 85l2 -2l-3 1ZM105 86l7 2l-3 1ZM109 116l5 -2l-3 1ZM36 83l9 -1l-3 1ZM79 57l12 2l-3 1ZM85 67l16 1l-3 1ZM80 56l11 2l-3 1ZM70 87l3 1l-3 1ZM86 94l17 -1l-3 1ZM43 44l12 1l-3 1ZM108 48l7 -2l-3 1ZM54 38l16 2l-3 1ZM119 99l2 0l-3 1ZM84 53l9 -2l-3 1ZM71 44l7 1l-3 1ZM84 103l8 -2l-3 1ZM71 36l7 0l-3 1ZM46 61l11 -2l-3 1ZM59 94l3 -2l-3 1ZM103 113l13 -2l-3 1ZM62 78l13 1l-3 1ZM36 70l3 1l-3 1ZM78 36l2 2l-3 1ZM106 56l16 -1l-3 1ZM84 77l15 -1l-3 1ZM44 105l7 -2l-3 1ZM69 67l10 -2l-3 1ZM40 117l11 -1l-3 1ZM87 74l17 2l-3 1ZM111 112l16 1l-3 1ZM105 45l11 0l-3 1ZM44 99l9 0l-3 1ZM53 96l14 -1l-3 1ZM114 70l14 1l-3 1ZM90 89l15 -2l-3 1ZM82 96l2 -1l-3 1ZM44 54l8 1l-3 1ZM116 126l4 0l-3 1Z" fill="#fff3c8" opacity="0.105"/>
+<path d="M38 67V41H72M82 40L136 38V109M136 117V133L41 136V77" fill="none" stroke="#ffd794" stroke-width="2.6"/>
+<g transform="translate(0 0)">
+<g transform="translate(0 0)">
+<path d="M39 40h11l-11 12Z" fill="#d49a48" stroke="#14121a" stroke-width="1"/>
+</g>
+<g transform="translate(86 0)">
+<path d="M39 40h11l-11 12Z" fill="#d49a48" stroke="#14121a" stroke-width="1"/>
+</g>
+</g>
+<g transform="translate(87 0)">
+<g transform="translate(0 0)">
+<path d="M39 40h11l-11 12Z" fill="#d49a48" stroke="#14121a" stroke-width="1"/>
+</g>
+<g transform="translate(86 0)">
+<path d="M39 40h11l-11 12Z" fill="#d49a48" stroke="#14121a" stroke-width="1"/>
+</g>
+</g>
+<path d="M30 33L118 29L59 34ZM149 40L151 109L148 98Z" fill="#ffe6a1"/>
+</g>
+<g id="glyph">
+<g transform="translate(17 23) scale(.92)">
+<path d="M78 115C40 104 45 81 52 62Q54 76 64 78C54 50 86 47 75 25Q99 39 87 63Q102 56 98 45C139 98 95 113 78 115Z" fill="#df501f" stroke="#14121a" stroke-width="3"/>
+<path d="M72 109Q46 94 60 82L67 92Q67 66 84 55L80 83Q98 79 103 67Q109 103 72 109" fill="#ffb134"/>
+<path d="M78 110Q61 103 80 78Q77 95 91 86Q93 103 78 110M54 56Q47 47 57 41L54 56M104 49L108 33L111 41Z" fill="#fff7de"/>
+</g>
+<path d="M58 103L50 92L53 107ZM116 77L128 64L123 77ZM69 72L61 58L65 70Z" fill="#ffb652"/>
+</g>
+</g>
+</g>
+</svg>

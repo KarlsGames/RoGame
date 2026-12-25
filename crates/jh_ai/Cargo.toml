@@ -1,0 +1,11 @@
+[package]
+name = "jh_ai"
+description = "Enemy/yokai state machines and the attack-token siege quota."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+jh_core.workspace = true
+glam.workspace = true
+rand.workspace = true

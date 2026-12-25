@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="410" viewBox="0 0 150 410" stroke-linejoin="round" stroke-linecap="round">
+<!-- 竹竿紙燈籠 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffd88a" stop-opacity="0.0"/><stop offset="1" stop-color="#f2a649" stop-opacity="0"/></radialGradient><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e98f36"/><stop offset="0.45" stop-color="#ffe9a8"/><stop offset="1" stop-color="#e08a34"/></linearGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.72 0.5 0 0 0 0.72 0.5 0 0 0 0.72 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="pole" filter="url(#paint)">
+<g id="bamboo">
+<path d="M117.5 404L118.5 8H129.5L130.5 404Z" fill="#66613a" stroke="#14100c" stroke-width="2.4"/>
+<path d="M121.4 400V12" fill="none" stroke="#b6a66a" stroke-width="2.6"/>
+<path d="M116 42q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 88q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 134q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 180q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 226q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 272q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 318q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+<path d="M116 364q7.5 5 16 0" fill="none" stroke="#4a4a1c" stroke-width="2.8"/>
+</g>
+<g id="crossbar">
+<path d="M18 26L142 14L143 26L20 38Z" fill="#66613a" stroke="#14100c" stroke-width="2.4"/>
+<path d="M84 32L120 74" fill="none" stroke="#504830" stroke-width="7"/>
+<path d="M112 14l24 22M136 12l-22 26" fill="none" stroke="#c9b27a" stroke-width="3.4"/>
+</g>
+<g id="lantern">
+<path d="M46 34V58" fill="none" stroke="#2a2018" stroke-width="2.6"/>
+<path d="M32 58H60V68H32ZM32 160H60V170H32Z" fill="#33241c" stroke="#14100c" stroke-width="2.2"/>
+<path d="M30 68H62Q84 84 82 114Q84 144 62 160H30Q8 144 10 114Q8 84 30 68Z" fill="url(#p)" stroke="#14100c" stroke-width="2.6"/>
+<path d="M22.5 79.8Q46 85.8 69.5 79.8M17.5 89.6Q46 95.6 74.5 89.6M14 99.3Q46 105.3 78 99.3M12.2 109.1Q46 115.1 79.8 109.1M12.2 118.9Q46 124.9 79.8 118.9M14 128.7Q46 134.7 78 128.7M17.5 138.4Q46 144.4 74.5 138.4M22.5 148.2Q46 154.2 69.5 148.2" fill="none" stroke="#b4662a" stroke-width="1.8"/>
+<path d="M46 70V160M30 76Q24 114 30 154M62 76Q68 114 62 154" fill="none" stroke="#c9803a" stroke-width="1.3"/>
+</g>
+</g>
+</svg>

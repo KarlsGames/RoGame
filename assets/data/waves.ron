@@ -1,0 +1,41 @@
+// waves.ron — three acts (spec §1): 外郭木橋 → 城下町焰巷 → 天守修羅壇.
+// Each act is a sequence of combat waves (rooms); a room clears when all
+// spawns are dead. Boss waves gate act progression.
+// Load + validate: jh_core::loader::load_content.
+
+[
+    (
+        id: "act1_outer_earthen_bridge",
+        name: "外郭木橋",
+        waves: [
+            (spawns: [(enemy_id: "ashigaru_spear", count: 3)]),
+            (spawns: [(enemy_id: "ashigaru_spear", count: 2), (enemy_id: "ashigaru_gunner", count: 2)]),
+            (spawns: [(enemy_id: "ashigaru_spear", count: 3), (enemy_id: "ashigaru_gunner", count: 2), (enemy_id: "chochin_spirit", count: 2)]),
+            // 赤鬼 mini-boss: guaranteed anvil ticket / element seal.
+            (spawns: [(enemy_id: "red_oni", count: 1), (enemy_id: "ashigaru_spear", count: 2)]),
+        ],
+    ),
+    (
+        id: "act2_castle_town_flame_alley",
+        name: "城下町焰巷",
+        waves: [
+            (spawns: [(enemy_id: "shinobi", count: 3), (enemy_id: "ashigaru_gunner", count: 2)]),
+            (spawns: [(enemy_id: "skeleton_samurai", count: 3), (enemy_id: "sohei_monk", count: 2)]),
+            (spawns: [(enemy_id: "crow_tengu", count: 1), (enemy_id: "ashigaru_spear", count: 3)]),
+            (spawns: [(enemy_id: "yuki_onna", count: 1), (enemy_id: "wanyudo", count: 1), (enemy_id: "chochin_spirit", count: 3)]),
+            (spawns: [(enemy_id: "red_oni", count: 2), (enemy_id: "sohei_monk", count: 2)]),
+        ],
+    ),
+    (
+        id: "act3_tenshu_asura_altar",
+        name: "天守修羅壇",
+        waves: [
+            (spawns: [(enemy_id: "sohei_monk", count: 3), (enemy_id: "skeleton_samurai", count: 3), (enemy_id: "shinobi", count: 2)]),
+            (spawns: [(enemy_id: "crow_tengu", count: 2), (enemy_id: "wanyudo", count: 2), (enemy_id: "yuki_onna", count: 2)]),
+            // 九尾狐 boss: massive soul + dragon-vein / demon-god scroll choice.
+            (spawns: [(enemy_id: "boss_kitsune", count: 1), (enemy_id: "ashigaru_gunner", count: 3)]),
+            // Final: 修羅大將・黑盔.
+            (spawns: [(enemy_id: "boss_warlord", count: 1), (enemy_id: "red_oni", count: 2)]),
+        ],
+    ),
+]

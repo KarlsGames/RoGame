@@ -1,0 +1,6 @@
+# Stable-rustfmt options only. `imports_granularity` / `group_imports` are
+# nightly-only; enabling them makes `cargo fmt --check` warn on stable. Re-add
+# when the project standardizes on a nightly fmt toolchain.
+edition = "2024"
+max_width = 100
+tab_spaces = 4

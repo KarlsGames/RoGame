@@ -1,0 +1,17 @@
+// player_weapons.ron — the pose set (a `poses.ron` key) the player uses with
+// each weapon of `assets/data/weapons.ron`; the windowed renderer's `--weapon`
+// reads it. Polearms swing overhead, the matchlock is held at the shoulder,
+// everything else is a sword.
+{
+    "yari_cross": "polearm",
+    "super_thunder_naginata": "polearm",
+    "ult_sunfire_halberd": "polearm",
+    "tanegashima_std": "gun",
+    "katana_iron": "sword",
+    "odachi_heavy": "sword",
+    "kusarigama_std": "sword",
+    "super_fire_fan_blade": "sword",
+    "super_jade_wakizashi": "sword",
+    "ult_golden_dragon": "sword",
+    "ult_void_kanabo": "sword",
+}

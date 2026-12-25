@@ -1,0 +1,239 @@
+// enemies.ron — 12 yokai (spec §7).
+// 上排 6 regular foot soldiers / minor yokai; 下排 6 elite / bosses.
+// `special` is the primary AI mechanic tag; `hover_z_px` > 0 marks floaters.
+// `attack_damage` is the per-enemy hit damage (melee swing / ranged ball);
+// a behavior that omits it loads the default 8.
+// Load + validate: jh_core::loader::load_content.
+
+[
+    // ------------------------------------------------------------------
+    // 常規兵種與小妖 Regular (6)
+    // ------------------------------------------------------------------
+    (
+        id: "ashigaru_spear",
+        name: "足輕槍兵",
+        category: regular,
+        hp: 70,
+        move_speed_px_s: 155.0,
+        mass: 1.0,
+        poise: 20.0,
+        weight: medium,
+        behavior: (
+            telegraph_frames: 26,   // 白光拉槍
+            attack_range_px: 140.0, // 維持 140 px 突刺
+            ranged: false,
+            attack_damage: 8,
+            special: Some("thrust"),
+        ),
+        drops: (koban: 4, soulfire: 1),
+    ),
+    (
+        id: "ashigaru_gunner",
+        name: "火繩槍足輕",
+        category: regular,
+        hp: 55,
+        move_speed_px_s: 130.0,
+        mass: 0.9,
+        poise: 10.0,
+        weight: medium,
+        behavior: (
+            telegraph_frames: 42,   // 紅線瞄準
+            attack_range_px: 420.0, // 拉距
+            ranged: true,
+            attack_damage: 10,
+            special: Some("aimed_shot"), // 可彈反
+        ),
+        drops: (koban: 6, soulfire: 2),
+    ),
+    (
+        id: "shinobi",
+        name: "影眾忍者",
+        category: regular,
+        hp: 85,
+        move_speed_px_s: 265.0,
+        mass: 0.7,
+        poise: 15.0,
+        weight: light,
+        behavior: (
+            telegraph_frames: 18,   // 閃光
+            attack_range_px: 180.0,
+            ranged: false,
+            attack_damage: 6,
+            special: Some("teleport_backstab"), // 瞬步繞背 + 三連散射
+        ),
+        drops: (koban: 7, soulfire: 2),
+    ),
+    (
+        id: "skeleton_samurai",
+        name: "骸骨武士",
+        category: regular,
+        hp: 105,
+        move_speed_px_s: 165.0,
+        mass: 1.1,
+        poise: 35.0,
+        weight: medium,
+        behavior: (
+            telegraph_frames: 28,   // 紅閃劈斬
+            attack_range_px: 150.0,
+            ranged: false,
+            attack_damage: 12,
+            special: Some("block_first"), // 格擋首擊，重擊破防
+        ),
+        drops: (koban: 8, soulfire: 0, special: [onigiri]), // 偶爾掉飯糰
+    ),
+    (
+        id: "sohei_monk",
+        name: "僧兵",
+        category: regular,
+        hp: 135,
+        move_speed_px_s: 145.0,
+        mass: 1.4,
+        poise: 50.0,
+        weight: heavy,
+        behavior: (
+            telegraph_frames: 32,   // 轉刀蓄力
+            attack_range_px: 170.0,
+            ranged: false,
+            attack_damage: 14,
+            special: Some("windmill_sweep"), // 180° 大風車橫掃
+        ),
+        drops: (koban: 10, soulfire: 3),
+    ),
+    (
+        id: "chochin_spirit",
+        name: "提燈小僧",
+        category: regular,
+        hp: 45,
+        move_speed_px_s: 190.0,
+        mass: 0.4,
+        poise: 5.0,
+        weight: light,
+        behavior: (
+            telegraph_frames: 35,   // 紅閃脹大
+            attack_range_px: 120.0,
+            ranged: false,
+            attack_damage: 18,
+            special: Some("self_destruct"),
+            hover_z_px: 90.0,       // 浮空
+        ),
+        drops: (koban: 0, soulfire: 4),
+    ),
+
+    // ------------------------------------------------------------------
+    // 菁英妖怪與頭目 Elite (6)
+    // ------------------------------------------------------------------
+    (
+        id: "crow_tengu",
+        name: "鴉天狗",
+        category: elite,
+        hp: 290,
+        move_speed_px_s: 240.0,
+        mass: 0.8,
+        poise: 40.0,
+        weight: light,
+        behavior: (
+            telegraph_frames: 24,
+            attack_range_px: 200.0,
+            ranged: false,
+            attack_damage: 14,
+            special: Some("dive_kick"), // 俯衝拔刀 + 羽刃風壓；可被拽落/彈反暈眩
+            hover_z_px: 110.0,          // 浮空
+        ),
+        drops: (koban: 15, soulfire: 5),
+    ),
+    (
+        id: "wanyudo",
+        name: "輪入道",
+        category: elite,
+        hp: 340,
+        move_speed_px_s: 320.0,
+        mass: 2.0,
+        poise: 60.0,
+        weight: heavy,
+        behavior: (
+            telegraph_frames: 24,
+            attack_range_px: 300.0,
+            ranged: false,
+            attack_damage: 14,
+            special: Some("rolling_charge_wall_bounce_x2"), // 撞牆真實反彈 2 次留火
+        ),
+        drops: (koban: 18, soulfire: 6),
+    ),
+    (
+        id: "yuki_onna",
+        name: "雪女",
+        category: elite,
+        hp: 260,
+        move_speed_px_s: 150.0,
+        mass: 0.8,
+        poise: 30.0,
+        weight: light,
+        behavior: (
+            telegraph_frames: 30,
+            attack_range_px: 350.0,
+            ranged: true,
+            attack_damage: 10,
+            special: Some("ice_zone_and_spikes"), // 冰霧減速帶 + 延遲冰錐；懼火 +40%
+        ),
+        drops: (koban: 16, soulfire: 5),
+    ),
+    (
+        id: "red_oni",
+        name: "赤鬼",
+        category: elite,
+        hp: 560,
+        move_speed_px_s: 120.0,
+        mass: 3.0,
+        poise: 120.0,
+        weight: heavy,
+        behavior: (
+            telegraph_frames: 30,
+            attack_range_px: 160.0,
+            ranged: false,
+            special: Some("shockwave"), // 全屏 X-Y 震波環；破韌跪地 3.0s
+        ),
+        // 必掉鍛造鐵砧券 / 元素印記
+        drops: (koban: 25, soulfire: 10, special: [anvil_ticket, element_seal(fire)]),
+    ),
+    (
+        id: "boss_kitsune",
+        name: "九尾狐・燼玉",
+        category: elite,
+        hp: 1650,
+        move_speed_px_s: 180.0,
+        mass: 2.5,
+        poise: 200.0,
+        weight: heavy,
+        behavior: (
+            telegraph_frames: 36,
+            attack_range_px: 500.0,
+            ranged: true,
+            attack_damage: 10,
+            special: Some("fox_fire_bullet_hell"), // P1 九道扇形狐火 + 幻影；P2 旋轉陣
+        ),
+        // 大量殘魂 + 【龍脈 / 鬼神殘卷】二選一
+        drops: (
+            koban: 60,
+            soulfire: 30,
+            special: [mythic_scroll(dragon_vein), mythic_scroll(demon_god)],
+        ),
+    ),
+    (
+        id: "boss_warlord",
+        name: "修羅大將・黑盔",
+        category: elite,
+        hp: 2800,
+        move_speed_px_s: 200.0,
+        mass: 3.5,
+        poise: 300.0,
+        weight: heavy,
+        behavior: (
+            telegraph_frames: 24,
+            attack_range_px: 220.0,
+            ranged: false,
+            special: Some("iai_summon_and_sword_rain"), // P1 雙居合召兵；P2 三連可彈反狂斬 + 落雷劍雨
+        ),
+        // 解鎖下一「修羅難度」與隱藏家紋
+        drops: (koban: 100, soulfire: 50, special: [mythic_scroll(sunfire)]),
+    ),
+]

@@ -1,0 +1,66 @@
+// upgrades.ron — 三選一鍛造神龕 card pool (spec §5.3) + evolution materials.
+// Seals (雷/焰/風印) drive super evolution; scrolls (殘卷) drive ultimate
+// evolution; affixes (質變詞綴) are quality mutators. Designer-tunable.
+// Load + validate: jh_core::loader::load_content.
+
+[
+    // --- Elemental imprint seals (超級進化材料) ---
+    (
+        id: "seal_thunder",
+        name: "雷印",
+        description: "雷紋刻印：解鎖雷鳴薙刀・轟天進化。",
+        kind: seal(thunder),
+    ),
+    (
+        id: "seal_fire",
+        name: "焰印",
+        description: "焰紋刻印：解鎖烈焰鐵扇・炎刃進化。",
+        kind: seal(fire),
+    ),
+    (
+        id: "seal_wind",
+        name: "風印",
+        description: "風紋刻印：解鎖翠嵐雙脇差・疾風進化。",
+        kind: seal(wind),
+    ),
+
+    // --- Mythic remnant scrolls (究極進化材料) ---
+    (
+        id: "scroll_dragon_vein",
+        name: "龍脈殘卷",
+        description: "龍脈殘卷：覺醒金墨龍神太刀。",
+        kind: scroll(dragon_vein),
+    ),
+    (
+        id: "scroll_demon_god",
+        name: "鬼神殘卷",
+        description: "鬼神殘卷：覺醒紫電虛空金碎棒。",
+        kind: scroll(demon_god),
+    ),
+    (
+        id: "scroll_sunfire",
+        name: "天照殘卷",
+        description: "天照殘卷：覺醒天照日輪戟。",
+        kind: scroll(sunfire),
+    ),
+
+    // --- Quality mutator affixes (質變詞綴) ---
+    (
+        id: "affix_keen",
+        name: "鋒利",
+        description: "詞綴：輕擊傷害 +15%。",
+        kind: affix,
+    ),
+    (
+        id: "affix_break",
+        name: "斬破",
+        description: "詞綴：削韌 +30%，更易破霸體。",
+        kind: affix,
+    ),
+    (
+        id: "affix_tempo",
+        name: "疾風",
+        description: "詞綴：連段後搖 -2 幀。",
+        kind: affix,
+    ),
+]

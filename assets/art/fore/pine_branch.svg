@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="440" viewBox="0 0 1180 440" stroke-linejoin="round" stroke-linecap="round">
+<!-- 前景枯松枝 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.76 0 0 0 0.6 0.76 0 0 0 0.6 0.76 0 0 0 0.6 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter><filter id="soft" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.2"/></filter>
+<g id="spray" >
+<path fill="#0c1016" d="M-47 -11L-12 -4L-42 -27L-21 -18L-33 -39L-9 -16L-16 -46L-6 -28L-4 -56L3 -12L19 -52L15 -23L37 -45L20 -13L46 -31L28 -8L54 -14L7 3L-26 5L-11 1Z"/>
+<path transform="rotate(-84)" d="M-3 0Q-5 -24 -5 -39L2 -3Z" fill="#192126"/><path transform="rotate(-76)" d="M-3 0Q-4 -24 -4 -52L2 -3Z" fill="#0a0d12"/><path transform="rotate(-68)" d="M-3 0Q-3 -24 -3 -40L2 -3Z" fill="#11151c"/><path transform="rotate(-60)" d="M-3 0Q-2 -24 -2 -53L2 -3Z" fill="#080b0f"/><path transform="rotate(-52)" d="M-3 0Q-1 -24 -1 -41L2 -3Z" fill="#192126"/><path transform="rotate(-44)" d="M-3 0Q0 -24 0 -54L2 -3Z" fill="#0a0d12"/><path transform="rotate(-36)" d="M-3 0Q1 -24 1 -42L2 -3Z" fill="#11151c"/><path transform="rotate(-28)" d="M-3 0Q-5 -24 2 -55L2 -3Z" fill="#080b0f"/><path transform="rotate(-20)" d="M-3 0Q-4 -24 -5 -43L2 -3Z" fill="#192126"/><path transform="rotate(-12)" d="M-3 0Q-3 -24 -4 -56L2 -3Z" fill="#0a0d12"/><path transform="rotate(-4)" d="M-3 0Q-2 -24 -3 -44L2 -3Z" fill="#11151c"/><path transform="rotate(4)" d="M-3 0Q-1 -24 -2 -57L2 -3Z" fill="#080b0f"/><path transform="rotate(12)" d="M-3 0Q0 -24 -1 -45L2 -3Z" fill="#192126"/><path transform="rotate(20)" d="M-3 0Q1 -24 0 -58L2 -3Z" fill="#0a0d12"/><path transform="rotate(28)" d="M-3 0Q-5 -24 1 -46L2 -3Z" fill="#11151c"/><path transform="rotate(36)" d="M-3 0Q-4 -24 2 -59L2 -3Z" fill="#080b0f"/><path transform="rotate(44)" d="M-3 0Q-3 -24 -5 -47L2 -3Z" fill="#192126"/><path transform="rotate(52)" d="M-3 0Q-2 -24 -4 -60L2 -3Z" fill="#0a0d12"/><path transform="rotate(60)" d="M-3 0Q-1 -24 -3 -48L2 -3Z" fill="#11151c"/><path transform="rotate(68)" d="M-3 0Q0 -24 -2 -61L2 -3Z" fill="#080b0f"/><path transform="rotate(76)" d="M-3 0Q1 -24 -1 -49L2 -3Z" fill="#192126"/><path transform="rotate(84)" d="M-3 0Q-5 -24 0 -62L2 -3Z" fill="#0a0d12"/></g>
+</defs>
+<g id="branch" filter="url(#paint)">
+<g id="bark" >
+<path fill="#0a090d" d="M-10 441L17 220L109 181L156 122L213 42L345 0H522L480 36L435 77L409 79L358 49Q292 37 232 111L200 171L250 211L316 182L373 117L328 188L411 169L351 194L312 198L281 222L364 217L423 243L501 210L436 250L470 272L406 250L359 230L262 242L225 229L176 205L100 253L68 311Z"/>
+<path fill="#08090e" d="M411 48L578 9L645 21L691 62L785 40L834 12L802 48L910 40L833 57L711 75L742 120L821 111L910 68L859 107L933 100L998 51L971 94L1081 78L968 108L884 126L931 157L977 159L1031 135L1013 159L1146 151L1042 171L1106 199L1024 181L932 176L886 201L904 174L830 126L729 147L705 133L670 76L616 41L567 32L443 84Z"/>
+</g>
+<g id="rim_light" >
+<path fill="#39292a" d="M0 324L48 250L43 235L111 202L80 227L166 170L161 146L193 91L182 141L214 76L290 27L232 81L192 165L209 187L178 176L138 213L118 210L49 279ZM337 29L409 67L447 52L423 67L529 32L436 75L404 72ZM632 39L676 59L722 121L740 135L800 120L733 142L708 130Z"/>
+<path fill="#704334" d="M4 272L66 227L44 253L114 202L57 250L67 243L32 283ZM160 169L175 161L190 112L181 162L194 174L174 169L133 205ZM388 56L425 66L457 57L430 71ZM694 102L726 134L759 130L732 139Z"/>
+</g>
+<g id="needles_dark" >
+<use xlink:href="#spray" transform="translate(308 186) rotate(-31) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(351 152) rotate(12) scale(1)"/>
+<use xlink:href="#spray" transform="translate(388 136) rotate(8) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(401 174) rotate(43) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(366 222) rotate(4) scale(1)"/>
+<use xlink:href="#spray" transform="translate(427 239) rotate(28) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(467 225) rotate(49) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(484 213) rotate(59) scale(1)"/>
+<use xlink:href="#spray" transform="translate(787 44) rotate(-18) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(835 46) rotate(28) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(882 44) rotate(45) scale(1)"/>
+<use xlink:href="#spray" transform="translate(907 85) rotate(45) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(949 102) rotate(3) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(986 78) rotate(39) scale(1)"/>
+<use xlink:href="#spray" transform="translate(1026 89) rotate(31) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(1060 88) rotate(70) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(1019 158) rotate(-21) scale(1)"/>
+<use xlink:href="#spray" transform="translate(1061 155) rotate(16) scale(0.73)"/>
+<use xlink:href="#spray" transform="translate(1102 156) rotate(49) scale(0.82)"/>
+<use xlink:href="#spray" transform="translate(1135 155) rotate(72) scale(1)"/>
+<use xlink:href="#spray" transform="translate(1080 187) rotate(89) scale(0.73)"/>
+</g>
+<g id="needles_light" opacity=".6">
+<use xlink:href="#spray" transform="translate(293 191) rotate(-71) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(336 157) rotate(-28) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(373 141) rotate(-32) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(386 179) rotate(3) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(351 227) rotate(-36) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(412 244) rotate(-12) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(452 230) rotate(9) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(469 218) rotate(19) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(772 49) rotate(-58) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(820 51) rotate(-12) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(867 49) rotate(5) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(892 90) rotate(5) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(934 107) rotate(-37) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(971 83) rotate(-1) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1011 94) rotate(-9) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1045 93) rotate(30) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1004 163) rotate(-61) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1046 160) rotate(-24) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1087 161) rotate(9) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1120 160) rotate(32) scale(.6)"/>
+<use xlink:href="#spray" transform="translate(1065 192) rotate(49) scale(.6)"/>
+</g>
+</g>
+
+</svg>

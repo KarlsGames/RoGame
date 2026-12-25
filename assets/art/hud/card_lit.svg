@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="600" viewBox="0 0 420 600" stroke-linejoin="round" stroke-linecap="round">
+<!-- 選中的卡片：暖光 halo／金框 frame／兩側鬼火 flames；墊在 card 後面，左上角各外擴 30 -->
+<defs>
+<radialGradient id="halo_g"><stop offset=".55" stop-color="#ffb347" stop-opacity=".75"/><stop offset="1" stop-color="#ff6a2a" stop-opacity="0"/></radialGradient>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<ellipse id="halo" cx="210" cy="305" rx="210" ry="295" fill="url(#halo_g)"/>
+<g id="frame"><path d="M48 66H372V544H48Z" fill="none" stroke="#14100c" stroke-width="16"/><path d="M48 66H372V544H48Z" fill="none" stroke="#f2c14a" stroke-width="9"/><g transform="translate(0 0)">
+<path d="M47 65L39 121L45 169L33 278L41 249L38 378L46 349L39 492L47 544L53 531L51 69Z" fill="#ed7a25"/>
+<path d="M47 69L43 106L47 181L41 272L48 226L43 435L49 538L52 68Z" fill="#ffed90"/>
+<path d="M26 106L31 90L30 105ZM23 242L30 222L29 236ZM28 431L36 403L34 424ZM31 514L35 508L33 524Z" fill="#ffe6a1"/>
+</g>
+<g transform="translate(420 0) scale(-1 1)">
+<path d="M47 65L39 121L45 169L33 278L41 249L38 378L46 349L39 492L47 544L53 531L51 69Z" fill="#ed7a25"/>
+<path d="M47 69L43 106L47 181L41 272L48 226L43 435L49 538L52 68Z" fill="#ffed90"/>
+<path d="M26 106L31 90L30 105ZM23 242L30 222L29 236ZM28 431L36 403L34 424ZM31 514L35 508L33 524Z" fill="#ffe6a1"/>
+</g>
+</g>
+</svg>

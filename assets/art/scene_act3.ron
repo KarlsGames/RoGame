@@ -1,0 +1,34 @@
+// 第三幕　天守修羅壇（室內）。欄位說明見 scene.ron。
+[
+    (name: "0 內壁", parallax: (0.05, 0.02), props: [
+        (svg: "sky/keep_wall_act3", at: (-110, -40)),
+    ]),
+    (name: "1 鬼面祭壇", parallax: (0.18, 0.06), props: [
+        (svg: "far/smoke", at: (330, -120), anim: Boil(3)),
+        (svg: "far/smoke", at: (1120, -120), anim: Boil(3)),
+        (svg: "far/altar", at: (490, 70)),
+        (svg: "far/town_fire", at: (180, 520), scale: 0.8, anim: Boil(4)),
+        (svg: "far/town_fire", at: (1340, 520), scale: 0.8, anim: Boil(4)),
+    ]),
+    (name: "2 朱柱戰旗", parallax: (0.48, 0.15), props: [
+        (svg: "mid/war_banner", at: (285, 70)),
+        (svg: "mid/war_banner", at: (1465, 70)),
+        (svg: "mid/keep_pillar", at: (425, 10), scale: 0.93),
+        (svg: "mid/keep_pillar", at: (1355, 10), scale: 0.93),
+        (svg: "mid/war_banner", at: (40, 50), scale: 1.1),
+        (svg: "mid/war_banner", at: (1693, 50), scale: 1.1),
+        (svg: "mid/keep_pillar", at: (175, -20)),
+        (svg: "mid/keep_pillar", at: (1595, -20)),
+        (svg: "mid/keep_pillar", at: (-85, -50), scale: 1.08),
+        (svg: "mid/keep_pillar", at: (1843, -50), scale: 1.08),
+    ]),
+    (name: "3 戰鬥地板", parallax: (1.0, 1.0), props: [
+        (svg: "deck/altar_rail", at: (-420, 572)),
+        (svg: "deck/lacquer_floor", at: (-420, 697)),
+    ]),
+    // 角色、掉落物、刀光畫在這裡
+    (name: "4 前景", parallax: (1.32, 1.15), in_front: true, blur: 0.0, props: [
+        (svg: "fore/torn_curtain", at: (-120, -30), scale: 0.8),
+        (svg: "fore/charred_beam", at: (1330, 910)),
+    ]),
+]

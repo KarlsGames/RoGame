@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="54" viewBox="0 0 300 54" stroke-linejoin="round" stroke-linecap="round">
+<!-- 魂火／小判底條 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.01 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.8 0 0 0 0.6 0.8 0 0 0 0.6 0.8 0 0 0 0.6 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="stroke">
+<path d="M2 26L14 11L59 6L44 4L269 6L293 13L279 17L299 23L289 29L296 39L259 48L83 47L91 50L15 46L9 41L19 38Z" fill="#161827" stroke="#14121a" stroke-width="2"/>
+<path d="M146 30l6 1l-3 1ZM111 31l40 0l-3 1ZM160 19l34 0l-3 1ZM67 33l3 -1l-3 1ZM74 30l10 -1l-3 1ZM155 22l35 2l-3 1ZM201 16l32 -2l-3 1ZM143 36l28 -1l-3 1ZM202 17l38 -2l-3 1ZM198 32l13 0l-3 1ZM215 29l31 -2l-3 1ZM222 37l31 1l-3 1ZM112 9l21 -1l-3 1ZM29 43l9 2l-3 1ZM182 9l30 2l-3 1ZM97 43l11 -1l-3 1ZM105 39l9 -1l-3 1ZM32 29l4 1l-3 1ZM221 29l18 -2l-3 1ZM199 26l14 0l-3 1Z" fill="#060812" opacity="0.18"/>
+<path d="M162 22l10 1l-3 1ZM185 9l27 2l-3 1ZM80 24l29 2l-3 1ZM145 16l33 0l-3 1ZM202 30l15 -1l-3 1ZM86 9l19 -1l-3 1ZM207 29l18 1l-3 1ZM75 33l5 -1l-3 1ZM187 28l34 -2l-3 1ZM73 34l28 -2l-3 1ZM108 27l35 1l-3 1ZM124 38l36 0l-3 1ZM218 39l13 0l-3 1ZM151 35l20 -1l-3 1ZM67 16l2 -2l-3 1ZM202 29l38 1l-3 1ZM27 31l15 -1l-3 1ZM131 15l17 2l-3 1ZM93 25l21 0l-3 1ZM59 40l10 -2l-3 1Z" fill="#fff3c8" opacity="0.105"/>
+<path d="M17 10L86 6L52 10ZM137 9L139 41L135 33ZM18 44L104 44L75 47ZM159 45L288 39L263 46Z" fill="#946b40"/>
+<path d="M133 27L137 20L141 27L137 34Z" fill="#d49a48"/>
+</g>
+</svg>

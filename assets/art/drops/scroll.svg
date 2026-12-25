@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 神話殘卷 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#63b3ed" stop-opacity="0.55"/><stop offset="1" stop-color="#63b3ed" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="scroll">
+<g transform="rotate(-9 24 24)">
+<path d="M12 9H36V39H12Z" fill="#eed699" stroke="#14121a" stroke-width="2"/>
+<path d="M13 12H35V16L17 14V33L35 31V37H13Z" fill="#b28153"/>
+<path d="M21 17V20M21 22V28M26 16V21M26 23V25M31 17V24" fill="none" stroke="#513331" stroke-width="1.6"/>
+<path d="M27 27H33V32H27Z" fill="#b6351c"/>
+<g transform="translate(0 0)">
+<path d="M5 6H43V13H5Z" fill="#2f4261" stroke="#14121a" stroke-width="2.4"/>
+<path d="M9 8H37" fill="none" stroke="#8fb6ce" stroke-width="1.6"/>
+<g transform="translate(0 0)">
+<path d="M4 6H11V13H4Z" fill="#d49a48" stroke="#14121a" stroke-width="1.5"/>
+<path d="M6 8H9" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+</g>
+<g transform="translate(32 0)">
+<path d="M4 6H11V13H4Z" fill="#d49a48" stroke="#14121a" stroke-width="1.5"/>
+<path d="M6 8H9" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(0 30)">
+<path d="M5 6H43V13H5Z" fill="#2f4261" stroke="#14121a" stroke-width="2.4"/>
+<path d="M9 8H37" fill="none" stroke="#8fb6ce" stroke-width="1.6"/>
+<g transform="translate(0 0)">
+<path d="M4 6H11V13H4Z" fill="#d49a48" stroke="#14121a" stroke-width="1.5"/>
+<path d="M6 8H9" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+</g>
+<g transform="translate(32 0)">
+<path d="M4 6H11V13H4Z" fill="#d49a48" stroke="#14121a" stroke-width="1.5"/>
+<path d="M6 8H9" fill="none" stroke="#ffe6a1" stroke-width="2"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

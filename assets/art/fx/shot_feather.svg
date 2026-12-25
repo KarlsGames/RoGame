@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" viewBox="0 0 70 30" stroke-linejoin="round" stroke-linecap="round">
+<!-- 鴉天狗羽刃（朝右）：羽 vane／軸 shaft／風 wind -->
+<defs>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="wind">
+<path d="M0 4Q8 6 23 5L10 8ZM4 27L33 23L21 27Z" fill="#a2b1d6"/>
+</g>
+<g id="vane">
+<path d="M8 13L22 5L24 9L25 4L39 2L35 8L43 3Q54 3 69 14L45 26L44 22L41 26L27 26L33 20L24 25L13 20L19 18Z" fill="#292441" stroke="#14121a" stroke-width="1.7"/>
+<path d="M14 13L21 8L25 14L25 7L36 4L32 9L38 14L43 5L54 7L45 9L51 14L57 10L66 14ZM21 20L33 16L23 23ZM36 24L43 16L41 23Z" fill="#716a93"/>
+<path d="M15 11L22 6L23 9ZM26 6L37 3L31 7M42 5Q54 3 66 14L54 9Z" fill="#c7c9e6"/>
+</g>
+<g id="shaft">
+<path d="M2 14L67 13L54 16L2 17Z" fill="#efe4fc" stroke="#14121a" stroke-width="0.8"/>
+</g>
+</svg>

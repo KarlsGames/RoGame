@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="150" viewBox="0 0 520 150" stroke-linejoin="round" stroke-linecap="round">
+<!-- 左上生命框：頭像 medallion／血條槽 hp_track／奧義槽 gauge_track -->
+<defs>
+<linearGradient id="cel_d9a37c" x1="0" y1=".75" x2="1" y2=".25"><stop offset=".33" stop-color="#72584c"/><stop offset=".36" stop-color="#d9a37c"/><stop offset=".84" stop-color="#d9a37c"/><stop offset=".87" stop-color="#e9ac73"/></linearGradient>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.01 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.8 0 0 0 0.6 0.8 0 0 0 0.6 0.8 0 0 0 0.6 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f44"/><stop offset="1" stop-color="#171a28"/></linearGradient>
+</defs>
+<g id="ink_stroke" filter="url(#paint)">
+<path d="M40 26Q200 8 470 22L512 30L480 40L506 52L470 66L496 80Q300 104 60 112Q20 100 24 66Q22 40 40 26Z" fill="url(#w)" opacity=".92"/>
+<path d="M470 24l40 4M482 44l30 2M474 70l34 6" fill="none" stroke="#171a28" stroke-width="4"/>
+</g>
+<g id="hp_track">
+<path d="M128 34L468 30L474 56L130 62Z" fill="#0c0b12" stroke="#8a6a3c" stroke-width="2.4"/>
+</g>
+<g id="gauge_track">
+<path d="M132 74L410 70L414 84L134 88Z" fill="#0c0b12" stroke="#6a5a3c" stroke-width="2"/>
+</g>
+<g id="medallion">
+<circle cx="74" cy="72" r="54" fill="#6b1f1c" stroke="#14100c" stroke-width="5"/><circle cx="74" cy="72" r="49" fill="#2c3552" stroke="#c79a4a" stroke-width="3"/>
+<clipPath id="disc"><circle cx="74" cy="72" r="47"/></clipPath>
+<g id="portrait" clip-path="url(#disc)">
+<g transform="translate(74 72) scale(1.42) translate(-177 -104)">
+<path d="M151 139L169 121 182 128 200 129 213 153H150Z" fill="#30364a" stroke="#14131b" stroke-width="2"/>
+<g id="portrait_hair">
+<path d="M177 97Q169 100 159 94L164 94 152 90 160 90 151 84Q162 89 166 86L161 81Q172 84 175 90L174 85Q180 90 177 97Z" fill="#18171c" stroke="#14131b" stroke-width="1.2"/>
+<path d="M151 88Q166 93 174 97Q163 89 151 88M154 84Q163 82 171 89Q167 83 154 84M156 97Q168 94 174 98Q168 96 156 97" fill="#14131b"/>
+<path d="M159 88Q169 88 174 95M161 92L169 95M167 85L172 89" fill="none" stroke="#58505a" stroke-width="0.85"/>
+</g>
+<path d="M173 130Q177 122 174 113Q172 94 189 96Q199 97 199 106L198.5 110 202.5 116 199 117 199 119 198 120Q199 125 195 126Q191 126 185 122L183 134Z" fill="#e8b589" stroke="#14131b" stroke-width="1.45"/>
+<path d="M174 128Q179 119 175 109L180 114Q181 120 188 123L185 123 181 131Z M185 108Q192 107 198 111L197 114 193 113Q189 114 185 108M184 115Q187 117 193 116L188 119Z" fill="#ad7154"/>
+<path d="M185 107Q189 106 193 108L199 110 197 111Q190 109 185 107M188 110Q193 110 198 112L196 114 192 114Z M192 119.5Q195 118.5 199 119L198 120 195 119.7Z M184 120Q190 124 195 126Q189 126 184 122Z" fill="#14131b"/>
+<path d="M190 111.5L197 112 195 113.2 192 112.8Z" fill="#fff4d3"/>
+<circle cx="195" cy="112.5" r="1.05" fill="#14131b" stroke="#14131b" stroke-width="0"/>
+<path d="M197 112L200 115M197 121L196 123M194 101L197 105" fill="none" stroke="#ffdbac" stroke-width="1.15"/>
+<path d="M195 116L198 116M194 121L196 121" fill="none" stroke="#774631" stroke-width="0.7"/>
+<path d="M168 120Q173 114 171 109Q168 95 183 93Q195 91 201 102Q192 98 189 102L183 111 181 107Q179 105 178 110L180 115 174 121 176 115Z" fill="#191820" stroke="#14131b" stroke-width="1.25"/>
+<path d="M176 96Q193 86 203 104Q192 89 176 96M192 97Q204 98 204 110Q202 101 192 97M182 105Q185 112 183 119Q183 112 181 110M176 109Q176 119 165 122Q174 118 176 109M173 102Q170 115 166 115Q169 111 173 102" fill="#14131b"/>
+<path d="M176 96Q190 90 198 100M175 98Q186 94 193 98M175 99Q183 98 186 102M174 101L177 106M172 102L173 112" fill="none" stroke="#514c51" stroke-width="0.85"/>
+<path d="M175 93L172 98M177 94L174 99" fill="none" stroke="#b38154" stroke-width="1.35"/>
+<path d="M189 94Q196 95 199 100M196 99L200 102" fill="none" stroke="#bd8958" stroke-width="0.85"/>
+<path d="M181 111Q177 105 178 111Q179 115 181 114M188 102L185 108M185 106L184 114" fill="none" stroke="#352328" stroke-width="0.9"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="150" viewBox="0 0 70 150" stroke-linejoin="round" stroke-linecap="round">
+<!-- 冰錐（尖端在底部中央）：寒氣 mist／冰 ice -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#a8dcff" stop-opacity=".6"/><stop offset="1" stop-color="#a8dcff" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="mist">
+<path d="M10 75L4 43L11 55ZM55 100L64 61L66 76ZM19 114L10 90L16 94Z" fill="#78caf8"/>
+</g>
+<g id="ice">
+<path d="M35 148L12 68L19 20L40 3L54 23L58 72Z" fill="#7cbfe4" stroke="#14121a" stroke-width="3"/>
+<path d="M35 144L14 68L30 78ZM20 23L39 7L28 66L14 65ZM45 60L53 26L56 70L36 138Z" fill="#375889"/>
+<path d="M30 78L40 9L45 60L35 139ZM15 66L28 57L30 77ZM47 65L55 72L40 123Z" fill="#cbfaff"/>
+<path d="M18 52L20 20L38 7L23 25ZM27 75L39 10L32 74L35 134ZM40 43L46 28L42 59ZM47 63L55 72L51 71Z" fill="#fff"/>
+</g>
+</svg>

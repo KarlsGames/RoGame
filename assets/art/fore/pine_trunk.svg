@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="700" viewBox="0 0 400 700" stroke-linejoin="round" stroke-linecap="round">
+<!-- 前景老松主幹；火光從右側打亮 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.06 0.015" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.86 0 0 0 0.54 0.86 0 0 0 0.54 0.86 0 0 0 0.54 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="trunk" filter="url(#paint)">
+<path d="M-20 700Q-6 600 -13 550Q-20 500 1 455Q22 410 14 365Q6 320 18 280Q30 240 18 200Q6 160 -9 110Q-24 60 -22 30L-20 0L170 0Q196 70 216 100Q236 130 232 175Q228 220 245 260Q262 300 249 350Q236 400 230 440Q224 480 227 535Q230 590 213 645L196 700Z" fill="#100e15" stroke="#0a0706" stroke-width="3.4"/>
+<path d="M226 180Q300 150 372 168Q318 172 262 214Q236 232 226 180Z" fill="#241914" stroke="#0a0706" stroke-width="2.8"/>
+<path d="M250 176Q300 156 350 166" fill="none" stroke="#513634" stroke-width="2.4"/>
+<path d="M196 70Q236 130 228 220Q262 300 236 400Q224 480 230 590L196 700L170 700Q206 590 200 480Q212 400 234 304Q204 220 210 136Q190 100 160 60Z" fill="#271d21" stroke="none" stroke-width="0"/>
+<path d="M112 177q2 21 3 41M3 63q-5 31 -3 63M96 677q-0 31 3 62M130 119q0 32 5 64M13 463q2 29 -2 59M177 40q4 23 7 46M189 491q6 21 0 42M180 637q-7 14 -4 28M89 657q-4 26 1 53M72 275q2 25 7 51M190 470q10 32 4 63M176 128q8 34 2 68M43 491q1 31 -2 62M175 62q-8 35 6 70M31 291q5 19 7 38M126 49q4 13 -2 26M201 601q10 24 -2 47M123 71q-6 13 -0 25M32 423q7 13 -2 26M184 653q-1 21 1 41M122 445q2 25 8 50M88 355q-5 29 -2 57M107 665q-10 25 -0 49M4 403q3 26 -6 52M96 434q-3 28 4 55M5 507q4 13 8 27M94 186q-4 26 -1 51M76 226q-4 26 -1 51M6 530q5 25 -2 50M165 167q-6 17 -0 35M21 481q-3 19 6 39M175 309q-3 16 3 32M92 604q-8 17 1 34M165 146q-6 31 -3 63M132 553q-3 31 -5 61M163 213q-3 18 -0 36M84 297q-7 33 -7 66M180 643q-1 35 8 69M46 632q7 29 4 58M59 363q-5 20 -6 40M59 409q-9 31 7 61M189 478q8 33 2 65M153 29q-4 16 4 32M85 366q2 34 -2 67M177 187q6 23 -1 46M110 150q-7 31 6 62" fill="none" stroke="#0f0a08" stroke-width="3" opacity=".85"/>
+<path d="M204 100q9 30.0 3 60M216 190q9 25.0 -5 50M240 270q7 30.0 4 60M228 350q3 35.0 -2 70M212 450q5 30.0 0 60M214 540q6 40.0 -0 80M190 620q8 25.0 -5 50M186 60q3 15.0 -4 30" fill="none" stroke="#b0683c" stroke-width="3.4" opacity=".75"/>
+<path d="M120 330Q150 300 176 330Q184 372 150 388Q116 376 120 330Z" fill="#120b08" stroke="#0a0706" stroke-width="3"/>
+<path d="M134 336Q150 318 164 338Q168 364 150 374" fill="none" stroke="#271d21" stroke-width="2.4"/>
+</g>
+</svg>

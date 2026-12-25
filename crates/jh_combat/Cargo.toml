@@ -1,0 +1,12 @@
+[package]
+name = "jh_combat"
+description = "Fighting-game frame data, input buffer, hitbox/hurtbox resolution, and hitstop."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+jh_core.workspace = true
+glam.workspace = true
+serde.workspace = true
+slotmap.workspace = true

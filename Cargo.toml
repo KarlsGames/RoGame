@@ -1,0 +1,76 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/jh_core",
+    "crates/jh_physics",
+    "crates/jh_combat",
+    "crates/jh_ai",
+    "crates/jh_sim",
+    "crates/jh_audio",
+    "crates/jh_app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "PolyForm-Noncommercial-1.0.0"
+
+# Shared dependency versions, resolved 2026-12-21 against crates.io.
+# gpui: standalone crates.io releases (split out of Zed, Dec 2026, Apache-2.0)
+# replace the planned pinned Zed git rev; the committed Cargo.lock pins exactly.
+[workspace.dependencies]
+# math / data
+glam = { version = "0.30", features = ["serde", "fast-math"] }
+serde = { version = "1.0", features = ["derive"] }
+ron = "0.12"
+slotmap = "1.1"
+
+# physics
+rapier2d = "0.36"
+
+# rng (matched pair: rand 0.9 <-> rand_chacha 0.9 <-> rand_core 0.9)
+rand = "0.9"
+rand_chacha = "0.9"
+
+# audio
+kira = "0.12"
+
+# UI / rendering — standalone gpui (Apache-2.0); used by jh_app's windowed bin
+gpui = "0.3"
+gpui_platform = "0.3"
+
+# concurrency / diagnostics
+crossbeam-channel = "0.5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2.0"
+anyhow = "1"
+
+# image preprocessing (atlas tooling)
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+# internal crates
+jh_core = { path = "crates/jh_core" }
+jh_physics = { path = "crates/jh_physics" }
+jh_combat = { path = "crates/jh_combat" }
+jh_ai = { path = "crates/jh_ai" }
+jh_sim = { path = "crates/jh_sim" }
+jh_audio = { path = "crates/jh_audio" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
+# Dev profile tuned for a stable 60 Hz sim: keep overflow checks off in the
+# hot path but keep debug assertions for logic crates during development.
+[profile.dev]
+opt-level = 1
+debug = true
+
+# SVG rasterising at startup is unusably slow unoptimised.
+[profile.dev.package.resvg]
+opt-level = 3
+[profile.dev.package.tiny-skia]
+opt-level = 3

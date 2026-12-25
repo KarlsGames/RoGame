@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 鍛造鐵砧券 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="anvil_ticket">
+<g transform="rotate(-9 24 24)">
+<path d="M7 10H41V21Q35 24 41 28V38H7V28Q13 24 7 20Z" fill="#b88548" stroke="#14121a" stroke-width="2.4"/>
+<path d="M8 12H40V19L36 23L38 33L13 36L12 22L8 18Z" fill="#ffe9ae"/>
+<path d="M11 14H37M13 32H36M14 16V20M35 25V31" fill="none" stroke="#ad3927" stroke-width="1"/>
+<path d="M12 17H35V22L29 24L27 28H33V31H16V28L21 27L20 24Q14 23 12 17" fill="#242537"/>
+<path d="M16 18H34V20H18L23 23Z" fill="#948fa2"/>
+</g>
+</g>
+</svg>

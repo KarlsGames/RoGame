@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="212" viewBox="0 0 328 212" stroke-linejoin="round" stroke-linecap="round">
+<!-- 章節總覽：未解鎖 lock -->
+<defs>
+<filter id="paint" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.73 0.5 0 0 0 0.73 0.5 0 0 0 0.73 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<path d="M0 0H328V212H0Z" fill="#0d0b12" opacity="0.72"/><g id="lock" filter="url(#paint)"><path d="M140 104V78Q140 50 164 50Q188 50 188 78V104" fill="none" stroke="#14121a" stroke-width="18"/><path d="M140 104V78Q140 50 164 50Q188 50 188 78V104" fill="none" stroke="#8b97a3" stroke-width="10"/><path d="M122 98H206V160H122Z" fill="#c08a34" stroke="#14121a" stroke-width="4"/><path d="M192 102H202V156H192Z" fill="#ffe08a" opacity="1"/><path d="M164 116a9 9 0 0 1 5 16l4 16h-18l4 -16a9 9 0 0 1 5 -16Z" fill="#14121a" opacity="1"/></g>
+</svg>

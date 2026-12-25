@@ -1,0 +1,231 @@
+// weapons.ron — 11 weapons (spec §6).
+// Common (5) use the exact spec tables. Super (3) / Ultimate (3) spec only
+// fixes damage + hitstop; startup/active/recovery/range/impulse are balanced
+// fills consistent with their tier and marked by comment. The manual gives
+// no weapon poise-damage numbers; every heavy `poise_damage` below
+// (odachi_heavy's 60.0 included) is ours.
+// Load + validate: jh_core::loader::load_content.
+
+[
+    // ------------------------------------------------------------------
+    // 普通武器 Common (5) — steel-forged baseline
+    // ------------------------------------------------------------------
+    (
+        id: "katana_iron",
+        name: "打刀・黑鐵",
+        tier: common,
+        light: (
+            startup_frames: 5, active_frames: 3, recovery_frames: 8,
+            damage: 18, range_px: 125.0, knockback_impulse: 280.0, hitstop_frames: 3,
+        ),
+        heavy: (
+            startup_frames: 11, active_frames: 4, recovery_frames: 15,
+            damage: 34, range_px: 125.0, knockback_impulse: 280.0, hitstop_frames: 6,
+            poise_damage: 20.0,
+        ),
+        traits: ["balanced", "parry_window_plus_2f", "third_light_pierces"],
+    ),
+    (
+        id: "odachi_heavy",
+        name: "大太刀・崩山",
+        tier: common,
+        light: (
+            startup_frames: 11, active_frames: 5, recovery_frames: 14,
+            damage: 32, range_px: 195.0, knockback_impulse: 540.0, hitstop_frames: 6,
+        ),
+        heavy: (
+            startup_frames: 20, active_frames: 6, recovery_frames: 24,
+            damage: 62, range_px: 195.0, knockback_impulse: 540.0, hitstop_frames: 9,
+            poise_damage: 60.0,
+        ),
+        traits: ["ultra_wide_arc", "high_poise_damage", "heavy_forces_wall_bounce", "breaks_super_armor"],
+    ),
+    (
+        id: "yari_cross",
+        name: "十文字槍・貫影",
+        tier: common,
+        light: (
+            startup_frames: 6, active_frames: 4, recovery_frames: 9,
+            damage: 21, range_px: 220.0, knockback_impulse: 360.0, hitstop_frames: 4,
+        ),
+        heavy: (
+            startup_frames: 13, active_frames: 5, recovery_frames: 16,
+            damage: 38, range_px: 220.0, knockback_impulse: 360.0, hitstop_frames: 7,
+            poise_damage: 25.0,
+            launch_z: 420.0,
+        ),
+        traits: ["tip_30pct_crit_plus_35", "heavy_launches"],
+    ),
+    (
+        id: "kusarigama_std",
+        name: "鎖鎌・渦蛇",
+        tier: common,
+        light: (
+            startup_frames: 4, active_frames: 4, recovery_frames: 7,
+            damage: 14, range_px: 180.0, knockback_impulse: 210.0, hitstop_frames: 3,
+        ),
+        heavy: (
+            startup_frames: 12, active_frames: 6, recovery_frames: 15,
+            damage: 30, range_px: 180.0, knockback_impulse: 210.0, hitstop_frames: 5,
+            poise_damage: 15.0,
+        ),
+        traits: ["chain_hammer_pulls", "drags_airborne_enemies"],
+    ),
+    (
+        id: "tanegashima_std",
+        name: "種子島・鐵筒",
+        tier: common,
+        light: (
+            startup_frames: 8, active_frames: 2, recovery_frames: 12,
+            damage: 26, range_px: 680.0, knockback_impulse: 310.0, hitstop_frames: 3,
+        ),
+        heavy: (
+            startup_frames: 18, active_frames: 3, recovery_frames: 22,
+            damage: 52, range_px: 680.0, knockback_impulse: 310.0, hitstop_frames: 7,
+            poise_damage: 25.0,
+        ),
+        traits: ["piercing_projectile_no_tunneling", "real_recoil", "parry_instant_reload"],
+    ),
+
+    // ------------------------------------------------------------------
+    // 超級武器 Super (3) — elemental evolution
+    // ------------------------------------------------------------------
+    (
+        id: "super_thunder_naginata",
+        name: "雷鳴薙刀・轟天",
+        tier: super,
+        element: Some(thunder),
+        // frames/range/impulse: tier-balanced fill (spec fixes damage+hitstop only)
+        light: (
+            startup_frames: 7, active_frames: 4, recovery_frames: 11,
+            damage: 30, range_px: 185.0, knockback_impulse: 340.0, hitstop_frames: 5,
+        ),
+        heavy: (
+            startup_frames: 15, active_frames: 5, recovery_frames: 19,
+            damage: 56, range_px: 205.0, knockback_impulse: 500.0, hitstop_frames: 8,
+            poise_damage: 40.0,
+            launch_z: 200.0,
+        ),
+        traits: ["chain_lightning_3_targets", "paralysis_18f"],
+        evolution: Some((
+            from_weapons: ["yari_cross", "katana_iron"],
+            from_level: 3,
+            material: seal(thunder),
+        )),
+    ),
+    (
+        id: "super_fire_fan_blade",
+        name: "烈焰鐵扇・炎刃",
+        tier: super,
+        element: Some(fire),
+        light: (
+            startup_frames: 8, active_frames: 4, recovery_frames: 12,
+            damage: 38, range_px: 160.0, knockback_impulse: 360.0, hitstop_frames: 6,
+        ),
+        heavy: (
+            startup_frames: 16, active_frames: 6, recovery_frames: 21,
+            damage: 74, range_px: 175.0, knockback_impulse: 520.0, hitstop_frames: 9,
+            poise_damage: 50.0,
+        ),
+        traits: ["heat_wave_wall_slam", "ignites_boards_3s", "detonate_burn"],
+        evolution: Some((
+            from_weapons: ["odachi_heavy", "tanegashima_std"],
+            from_level: 3,
+            material: seal(fire),
+        )),
+    ),
+    (
+        id: "super_jade_wakizashi",
+        name: "翠嵐雙脇差・疾風",
+        tier: super,
+        element: Some(wind),
+        // dual-wield: per-blade damage (spec lists 19x2 / 36x2)
+        light: (
+            startup_frames: 4, active_frames: 3, recovery_frames: 7,
+            damage: 19, range_px: 110.0, knockback_impulse: 200.0, hitstop_frames: 3,
+        ),
+        heavy: (
+            startup_frames: 9, active_frames: 4, recovery_frames: 12,
+            damage: 36, range_px: 120.0, knockback_impulse: 300.0, hitstop_frames: 6,
+            poise_damage: 25.0,
+        ),
+        traits: ["dual_wield", "micro_tornado_pull_140px"],
+        evolution: Some((
+            from_weapons: ["katana_iron", "kusarigama_std"],
+            from_level: 3,
+            material: seal(wind),
+        )),
+    ),
+
+    // ------------------------------------------------------------------
+    // 究極武器 Ultimate (3) — mythic awakening
+    // ------------------------------------------------------------------
+    (
+        id: "ult_golden_dragon",
+        name: "金墨龍神太刀",
+        tier: ultimate,
+        light: (
+            startup_frames: 6, active_frames: 4, recovery_frames: 10,
+            damage: 46, range_px: 150.0, knockback_impulse: 420.0, hitstop_frames: 7,
+        ),
+        heavy: (
+            startup_frames: 14, active_frames: 6, recovery_frames: 20,
+            damage: 108, range_px: 170.0, knockback_impulse: 640.0, hitstop_frames: 11,
+            poise_damage: 60.0,
+            launch_z: 260.0,
+        ),
+        traits: ["third_hit_golden_dragon_pierce", "ultimate_yellow_dragon_5hit_iai"],
+        evolution: Some((
+            from_weapons: ["super_jade_wakizashi", "super_thunder_naginata"],
+            from_level: 3,
+            material: scroll(dragon_vein),
+        )),
+    ),
+    (
+        id: "ult_void_kanabo",
+        name: "紫電虛空金碎棒",
+        tier: ultimate,
+        light: (
+            startup_frames: 9, active_frames: 4, recovery_frames: 13,
+            damage: 68, range_px: 175.0, knockback_impulse: 520.0, hitstop_frames: 8,
+        ),
+        heavy: (
+            startup_frames: 18, active_frames: 6, recovery_frames: 26,
+            damage: 145, range_px: 195.0, knockback_impulse: 720.0, hitstop_frames: 12,
+            poise_damage: 90.0,
+            launch_z: 480.0,
+        ),
+        traits: ["ground_slam_z_launch", "void_gravity_black_hole", "electrocute_1.6s"],
+        evolution: Some((
+            from_weapons: ["super_fire_fan_blade", "super_thunder_naginata"],
+            from_level: 3,
+            material: scroll(demon_god),
+        )),
+    ),
+    (
+        id: "ult_sunfire_halberd",
+        name: "天照日輪戟",
+        tier: ultimate,
+        light: (
+            startup_frames: 7, active_frames: 4, recovery_frames: 11,
+            damage: 54, range_px: 165.0, knockback_impulse: 440.0, hitstop_frames: 7,
+        ),
+        heavy: (
+            startup_frames: 15, active_frames: 6, recovery_frames: 22,
+            damage: 126, range_px: 185.0, knockback_impulse: 660.0, hitstop_frames: 12,
+            poise_damage: 70.0,
+            launch_z: 300.0,
+        ),
+        traits: ["six_talismans_block_barrage", "heavy_soul_to_golden_fire_heal"],
+        // 「任一超級」— any of the three super weapons.
+        evolution: Some((
+            from_weapons: [
+                "super_thunder_naginata",
+                "super_fire_fan_blade",
+                "super_jade_wakizashi",
+            ],
+            from_level: 3,
+            material: scroll(sunfire),
+        )),
+    ),
+]

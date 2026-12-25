@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="420" viewBox="0 0 420 420" stroke-linejoin="round" stroke-linecap="round">
+<!-- 燈籠暖光暈（emissive） -->
+<defs>
+<radialGradient id="g"><stop offset="0" stop-color="#ffe2a0" stop-opacity="0.75"/><stop offset="0.18" stop-color="#ffb950" stop-opacity="0.42"/><stop offset="0.5" stop-color="#f2a649" stop-opacity="0.14"/><stop offset="1" stop-color="#f2a649" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="210" cy="210" r="210" fill="url(#g)"/>
+</svg>

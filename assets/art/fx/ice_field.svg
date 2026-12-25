@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="140" viewBox="0 0 300 140" stroke-linejoin="round" stroke-linecap="round">
+<!-- 冰霧（貼地橢圓）：霧 fog／霜紋 frost -->
+<defs>
+<radialGradient id="gl"><stop offset=".2" stop-color="#cfeeff" stop-opacity=".6"/><stop offset="1" stop-color="#7ab8e6" stop-opacity="0"/></radialGradient>
+</defs>
+<g id="fog">
+<path d="M8 74L54 36L148 12L238 30L294 65L250 98L152 128L39 103Z" fill="#407bab" opacity="0.28"/>
+</g>
+<g id="frost">
+<g transform="translate(0 35) scale(1 .5)">
+<g transform="rotate(0.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+<g transform="rotate(60.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+<g transform="rotate(120.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+<g transform="rotate(180.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+<g transform="rotate(240.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+<g transform="rotate(300.0 150 70)">
+<path d="M150 68L122 26L142 34L133 -6L117 -13L107 -44L139 -20L150 -61L159 -22L195 -43L172 -7L162 -4L159 30L180 20L150 78Z" fill="#6ab3e6" stroke="#315078" stroke-width="2"/>
+<path d="M150 70L145 -10L116 -34L146 -20L150 -54L153 -13L182 -34L155 -5ZM150 45L173 26L154 52Z" fill="#e8fbff"/>
+</g>
+</g>
+<path d="M18 49L61 55L32 55ZM210 110L273 85L258 97ZM16 92L88 112L35 102Z" fill="#efffff"/>
+<path d="M138 69L148 66L150 58L153 66L166 69L153 72L150 82L147 72ZM59 95L77 90L67 96ZM206 43L223 37L222 41Z" fill="#f0ffff"/>
+</g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="120" viewBox="-140 -60 400 120" stroke-linejoin="round" stroke-linecap="round">
+<!-- 種子島・鐵筒；握把在 (0,0)，刀尖朝 +x -->
+<g id="tanegashima_std">
+<g id="ramrod">
+<path d="M29 5H128" fill="none" stroke="#17121a" stroke-width="3"/>
+<path d="M29 5H128" fill="none" stroke="#9c8872" stroke-width="1"/>
+</g>
+<g id="stock">
+<g transform="translate(-48 0)">
+<path d="M0 5Q19 -5 42 -4H49V5Q18 6 9 20Q0 20 0 5Z" fill="#8b3b2d" stroke="#17121a" stroke-width="1.8"/>
+<path d="M2 10L21 1L37 -1L20 3Z" fill="#db8c5b"/>
+<path d="M6 18L19 8L42 3L48 5Q24 6 10 19" fill="#42252a"/>
+<path d="M6 11Q23 2 33 2M10 11L16 8" fill="none" stroke="#37212a" stroke-width="0.8"/>
+<path d="M0 5L2 4Q3 14 10 18L8 20Q0 18 0 5" fill="#c29553" stroke="#17121a" stroke-width="1"/>
+<circle cx="12" cy="9" r="3" fill="#c29553" stroke="#17121a" stroke-width="0.7"/>
+<path d="M10 10l2 -3 2 3 -3 -1" fill="none" stroke="#64372a" stroke-width="0.8"/>
+</g>
+<path d="M-8 -4H122V5H-8" fill="#8d4431"/>
+<path d="M10 2L122 0V5H10" fill="#492a28"/>
+<path d="M0 5H122V-3" fill="none" stroke="#17121a" stroke-width="1.6"/>
+<path d="M25 0L116 -1M42 2L71 1" fill="none" stroke="#c39063" stroke-width="0.7"/>
+<path d="M-40 9Q-34 1 -27 4T-23 0Q-18 -3 -14 1M-31 4Q-30 8 -34 9" fill="none" stroke="#17121a" stroke-width="2.6"/>
+<path d="M-40 9Q-34 1 -27 4T-23 0Q-18 -3 -14 1M-31 4Q-30 8 -34 9" fill="none" stroke="#f4c665" stroke-width="1.2"/>
+<path d="M34 2Q39 -1 44 2T54 2T64 2T74 2T84 1.6T94 1.4" fill="none" stroke="#f0bd60" stroke-width="1.1"/>
+</g>
+<g id="barrel">
+<path d="M-7 -8H127V-2H-7Z" fill="#45424a" stroke="#17121a" stroke-width="1.7"/>
+<path d="M-5 -7H125L31 -5Z" fill="#b6b3ac"/>
+<path d="M40 -8V-11H44L47 -8Z" fill="#8a7c6f" stroke="#17121a" stroke-width="1"/>
+<g transform="translate(130 -5)">
+<path d="M-7 -5H-1Q1 0 -1 5H-7Z" fill="#584f4d" stroke="#17121a" stroke-width="1.6"/>
+<path d="M-6 -3H-2M-4 -2V2" fill="none" stroke="#d8c8a8" stroke-width="0.8"/>
+</g>
+<path d="M-4 -6.6H122" fill="none" stroke="#e6edf0" stroke-width="1.1"/>
+<path d="M-4 -3.2H122" fill="none" stroke="#22232d" stroke-width="1.1"/>
+<path d="M52 -8.4H57V-1.6H52ZM80 -8.4H85V-1.6H80Z" fill="#d3a04f" stroke="#17121a" stroke-width="1.1"/>
+<path d="M60 -5L64 -6.4L68 -4L72 -6.4L77 -5M88 -5L92 -6.4L96 -4L101 -5.6" fill="none" stroke="#ffd77c" stroke-width="1"/>
+<path d="M121 -11H129.5Q132 -5 129.5 1H121Z" fill="#ad793b" stroke="#17121a" stroke-width="1.5"/>
+<path d="M122.4 -9.6H128V-7H122.4Z" fill="#ffe9ac"/>
+<path d="M129.6 -8V-2" fill="none" stroke="#17121a" stroke-width="2"/>
+</g>
+<g id="bands">
+<g transform="translate(105 -1.5)">
+<g transform="translate(0 0) scale(1 1.4)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+</g>
+<g transform="translate(22 -1.5)">
+<g transform="translate(0 0) scale(1 1.4)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+</g>
+<path d="M106.4 -7V4M23.4 -7V4" fill="none" stroke="#fff0bd" stroke-width="1.1"/>
+</g>
+<g id="lock">
+<path d="M-2 -5Q-1 -9 5 -9L13 -5L21 -8" fill="none" stroke="#ba8654" stroke-width="1.4"/>
+<path d="M-26 5Q-19 -1 -10 -1L16 -5Q22 0 16 2L-9 3Z" fill="#c29553" stroke="#17121a" stroke-width="1.2"/>
+<path d="M-20 3L14 -2" fill="none" stroke="#f2d28f" stroke-width="1"/>
+<circle cx="-8" cy="1" r="3" fill="#896440" stroke="#17121a" stroke-width="0.7"/>
+<circle cx="11" cy="-3" r="2.4" fill="#c29553" stroke="#17121a" stroke-width="0.7"/>
+<circle cx="11" cy="-3" r="0.8" fill="#43252a" stroke="#17121a" stroke-width="0.7"/>
+<path d="M-19 3L-13 2M-5 1L1 0L5 -2L7 0L10 -1M15 -2L17 -3" fill="none" stroke="#713e27" stroke-width="0.7"/>
+<path d="M-8 1C-1 2 -6 -15 4 -14Q8 -14 10 -9L16 -11" fill="none" stroke="#17121a" stroke-width="4.3"/>
+<path d="M-8 1C-1 2 -6 -15 4 -14Q8 -14 10 -9L16 -11" fill="none" stroke="#c29049" stroke-width="2"/>
+<path d="M-4 -6Q-1 -15 4 -14M8 -10L10 -8" fill="none" stroke="#fff5d9" stroke-width="0.8"/>
+<circle cx="-8" cy="1" r="1" fill="#fff5d9" stroke="#17121a" stroke-width="0.7"/>
+<g opacity="0.35">
+<circle cx="17" cy="-11.4" r="4.4" fill="#ff6a24" stroke="none" stroke-width="0"/>
+</g>
+<circle cx="17" cy="-11.4" r="1.8" fill="#ff8a35" stroke="#5b1c18" stroke-width="0.6"/>
+<circle cx="17.3" cy="-11.8" r="0.8" fill="#fff2b0" stroke="none" stroke-width="0"/>
+<path d="M-17 2.4Q-12 -1 -9 1M0 0Q5 -4 8 -1" fill="none" stroke="#fff0b5" stroke-width="1"/>
+</g>
+<g id="guard">
+<path d="M-16 8C-9 4 9 19 11 5M1 5Q4 8 -2 9" fill="none" stroke="#17121a" stroke-width="3"/>
+<path d="M-16 8C-9 4 9 19 11 5M1 5Q4 8 -2 9" fill="none" stroke="#c29553" stroke-width="1.4"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+# Clippy configuration for the workspace.
+#
+# Acceptance gate: `cargo clippy --workspace --all-targets -- -D warnings`
+# (default lint set). Spec §8.1's no-unwrap/expect rule for hot-path crates
+# (jh_sim / jh_physics / jh_combat) is followed by convention in source; a
+# crate-wide deny is not used because it would also reject legitimate test
+# usage inside the same crate.
+msrv = "1.85"
+avoid-breaking-exported-api = false

@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2760" height="132" viewBox="0 0 2760 132" stroke-linejoin="round" stroke-linecap="round">
+<!-- 巷弄矮木柵（部分燒斷） -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.04" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.78 0 0 0 0.58 0.78 0 0 0 0.58 0.78 0 0 0 0.58 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="fence" filter="url(#paint)">
+<path d="M10 128V66l11 -11l7 14V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M28 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M40 128V60l10 -10l6 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M58 74V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M70 128V52l6 -7l6 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M88 66V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M100 128V47l7 -14l7 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M118 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M130 128V61l7 -11l8 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M148 75V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M160 128V66l10 -9l7 12V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M178 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M190 128V65l11 -11l8 12V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M208 79V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M220 128V64l10 -13l7 14V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M238 78V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M250 128V68l9 -6l9 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M268 82V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M280 128V48l10 -13l6 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M298 62V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M310 128V44l8 -8l6 11V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M328 58V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M340 128V46l8 -6l8 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M358 60V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M370 128V94l11 -6l7 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M388 108V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M400 128V46l9 -7l9 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M418 60V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M430 128V50l11 -9l10 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M448 64V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M460 128V51l10 -9l8 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M478 65V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M490 128V47l10 -13l7 11V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M508 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M520 128V50l8 -13l7 12V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M538 64V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M550 128V97l8 -13l7 11V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M568 111V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M580 128V67l6 -7l6 14V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M598 81V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M610 128V103l10 -6l10 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M628 117V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M640 128V47l9 -10l8 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M658 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M670 128V56l8 -10l7 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M688 70V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M730 128V48l7 -9l8 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M748 62V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M760 128V47l10 -10l6 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M778 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M790 128V55l12 -14l7 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M808 69V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M820 128V86l11 -13l6 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M838 100V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M850 128V65l11 -11l10 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M868 79V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M880 128V53l12 -8l9 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M898 67V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M910 128V49l11 -12l10 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M928 63V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M940 128V50l6 -9l10 8V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M958 64V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M970 128V53l7 -10l8 10V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M988 67V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1000 128V49l8 -9l7 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1018 63V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1030 128V89l10 -8l9 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1048 103V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1060 128V60l7 -7l8 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1078 74V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1090 128V93l11 -11l7 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1108 107V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1120 128V47l10 -14l7 8V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1138 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1150 128V56l10 -7l10 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1168 70V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1180 128V61l8 -11l10 8V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1198 75V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1210 128V46l11 -12l9 14V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1228 60V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1270 128V62l10 -13l6 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1288 76V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1300 128V45l8 -8l8 11V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1318 59V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1330 128V55l7 -7l6 9V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1348 69V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1360 128V66l10 -12l7 11V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1378 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1390 128V45l12 -7l7 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1408 59V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1420 128V68l12 -9l8 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1438 82V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1450 128V65l11 -13l9 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1468 79V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1510 128V97l11 -13l7 11V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1528 111V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1540 128V57l8 -8l8 11V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1558 71V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1570 128V46l12 -11l10 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1588 60V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1600 128V56l7 -13l8 13V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1618 70V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1630 128V59l10 -12l6 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1648 73V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1660 128V45l12 -6l9 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1678 59V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1720 128V102l12 -11l8 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1738 116V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1750 128V58l10 -9l8 14V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1768 72V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1780 128V68l8 -7l7 11V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1798 82V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1810 128V65l6 -10l9 14V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1828 79V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1840 128V58l8 -10l10 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1858 72V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1870 128V60l7 -8l9 9V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1888 74V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1900 128V47l8 -12l9 13V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1918 61V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1930 128V60l12 -13l9 8V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1948 74V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1960 128V58l11 -6l9 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M1978 72V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M1990 128V45l8 -12l8 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2008 59V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2020 128V51l7 -7l8 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2038 65V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2050 128V95l12 -6l7 8V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2068 109V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2080 128V49l10 -9l10 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2098 63V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2110 128V53l11 -11l7 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2128 67V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2140 128V66l8 -10l7 11V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2158 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2200 128V50l10 -13l8 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2218 64V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2260 128V50l9 -6l9 14V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2278 64V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2290 128V49l7 -14l9 8V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2308 63V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2350 128V103l8 -6l9 10V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2368 117V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2380 128V66l8 -9l6 12V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2398 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2410 128V103l10 -11l7 8V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2428 117V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2470 128V61l10 -7l9 13V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2488 75V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2500 128V100l10 -11l8 9V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2518 114V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2530 128V67l11 -11l9 9V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2548 81V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2560 128V65l12 -8l9 12V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2578 79V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2590 128V46l7 -8l9 12V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2608 60V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2620 128V88l9 -10l8 10V128Z" fill="#4a3226" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2638 102V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2650 128V66l7 -12l8 11V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2668 80V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2680 128V58l7 -10l9 9V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2698 72V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2710 128V57l10 -7l10 12V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2728 71V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2740 128V103l8 -10l9 8V128Z" fill="#543a2c" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2758 117V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<path d="M2770 128V48l7 -7l10 10V128Z" fill="#3f2a20" stroke="#14100c" stroke-width="2.4"/>
+<path d="M2788 62V122" fill="none" stroke="#c9743c" stroke-width="1.8" opacity=".5"/>
+<rect x="-20.0" y="66.0" width="2800.0" height="11.0" fill="#3a271e" stroke="#14100c" stroke-width="2.6"/>
+<rect x="-20.0" y="102.0" width="2800.0" height="11.0" fill="#3a271e" stroke="#14100c" stroke-width="2.6"/>
+<rect x="140.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M134 22L153 6L172 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M160 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="500.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M494 22L513 6L532 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M520 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="860.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M854 22L873 6L892 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M880 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="1220.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M1214 22L1233 6L1252 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M1240 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="1580.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M1574 22L1593 6L1612 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M1600 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="1940.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M1934 22L1953 6L1972 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M1960 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="2300.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M2294 22L2313 6L2332 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M2320 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+<rect x="2660.0" y="20.0" width="26.0" height="110.0" fill="#2a1a14" stroke="#14100c" stroke-width="3"/>
+<path d="M2654 22L2673 6L2692 22Z" fill="#3f4a63" stroke="#14100c" stroke-width="2.6"/>
+<path d="M2680 30V120" fill="none" stroke="#c9743c" stroke-width="2.2" opacity=".6"/>
+</g>
+</svg>

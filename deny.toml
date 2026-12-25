@@ -1,0 +1,53 @@
+# cargo-deny configuration. Audit target: `cargo deny check licenses`.
+# Policy (spec §3): depend only on gpui + permissively-licensed crates.
+# The Zed editor ships GPL-3.0 components, but the standalone `gpui` crate is
+# Apache-2.0, so its git source is allowed below and we audit licenses, not the
+# editor. Schema matches `cargo deny init` for cargo-deny 0.22.3.
+
+[licenses]
+# Explicitly allowed licenses (SPDX 3.11 short identifiers). Everything not
+# listed here — copyleft (GPL/AGPL/LGPL) or unclear — is therefore rejected.
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "0BSD",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+    "CC0-1.0",
+    "MPL-2.0",
+    "BSL-1.0",
+    "CDLA-Permissive-2.0",
+]
+# Confidence (0.0..=1.0) required to match a crate's license text against the
+# canonical SPDX text. 0.8 is cargo-deny's recommended default.
+confidence-threshold = 0.8
+# Per-crate license overrides, should a single dep ever need one.
+exceptions = []
+
+[licenses.private]
+# Our `jh_*` workspace crates are unpublished path deps (PolyForm Noncommercial); skip
+# their license resolution so the audit focuses on the external graph.
+ignore = true
+registries = []
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+highlight = "all"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+# gpui (added later) is vendored from the Zed repo; allow that one git source.
+allow-git = ["https://github.com/zed-industries/zed"]
+
+[advisories]
+# RustSec advisory DB (the default). Only consulted by `cargo deny check
+# advisories`; listed here so the section is present and valid.
+ignore = []

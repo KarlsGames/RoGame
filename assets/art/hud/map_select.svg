@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" stroke-linejoin="round" stroke-linecap="round">
+<!-- 章節總覽：選中的幕 frame -->
+<defs>
+<filter id="paint" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.73 0.5 0 0 0 0.73 0.5 0 0 0 0.73 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="frame" filter="url(#paint)"><path d="M6 6H346V230H6ZM16 16V220H336V16Z" fill="#ffcf5a" stroke="#14121a" stroke-width="2.4" fill-rule="evenodd"/><path d="M18 2L34 18L18 34L2 18Z" fill="#a83a28" stroke="#14121a" stroke-width="2.4"/><path d="M18 202L34 218L18 234L2 218Z" fill="#a83a28" stroke="#14121a" stroke-width="2.4"/><path d="M334 2L350 18L334 34L318 18Z" fill="#a83a28" stroke="#14121a" stroke-width="2.4"/><path d="M334 202L350 218L334 234L318 218Z" fill="#a83a28" stroke="#14121a" stroke-width="2.4"/></g>
+</svg>

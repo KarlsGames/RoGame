@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="164" viewBox="-140 -60 400 164" stroke-linejoin="round" stroke-linecap="round">
+<!-- 鎖鎌・渦蛇；握把在 (0,0)，刀尖朝 +x -->
+<g id="kusarigama_std">
+<g id="handle">
+<g transform="translate(-21 0) scale(0.79 1)">
+<path d="M0 -3H100V3H0Z" fill="#795141" stroke="#17121a" stroke-width="1.55"/>
+<path d="M0 .5Q24 2 46 .8L99 0V2.7H0" fill="#43272a"/>
+<path d="M2 -2L46 -1.6L9 -.7M55 -1Q73 -2.8 96 -2L80 -1.2" fill="#d69865"/>
+<path d="M15 0Q33 -1 40 0T64 0M70 1L90 .4" fill="none" stroke="#301d23" stroke-width="0.43"/>
+</g>
+<g transform="translate(44 0) scale(1 1)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+<g transform="translate(50 0) scale(1 1)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+</g>
+<g id="wrap">
+<g transform="translate(-19 0) scale(0.9167 1)">
+<path d="M0 -4H36V4H0Z" fill="#365247" stroke="#17121a" stroke-width="1.5"/>
+<path d="M0 -4l4 8h2l-4 -8ZM6 -4l4 8h2l-4 -8ZM12 -4l4 8h2l-4 -8ZM18 -4l4 8h2l-4 -8ZM24 -4l4 8h2l-4 -8ZM30 -4l4 8h2l-4 -8Z" fill="#6f9a72"/>
+<path d="M1 0l2 -2.7 2 2.7 -2 2.7ZM7 0l2 -2.7 2 2.7 -2 2.7ZM13 0l2 -2.7 2 2.7 -2 2.7ZM19 0l2 -2.7 2 2.7 -2 2.7ZM25 0l2 -2.7 2 2.7 -2 2.7ZM31 0l2 -2.7 2 2.7 -2 2.7Z" fill="#c6aa7f" stroke="#17121a" stroke-width="0.65"/>
+<path d="M2 -3.5l-1.4 2M3 3.5l1 -1.5M8 -3.5l-1.4 2M9 3.5l1 -1.5M14 -3.5l-1.4 2M15 3.5l1 -1.5M20 -3.5l-1.4 2M21 3.5l1 -1.5M26 -3.5l-1.4 2M27 3.5l1 -1.5M32 -3.5l-1.4 2M33 3.5l1 -1.5" fill="none" stroke="#b19574" stroke-width="0.5"/>
+</g>
+<path d="M-18 -2Q-14 -5 -10 0T-2 0T6 0T14 -2" fill="none" stroke="#1a2925" stroke-width="2.8"/>
+<path d="M-18 -2Q-14 -5 -10 0T-2 0T6 0T14 -2" fill="none" stroke="#cfdf8e" stroke-width="1.2"/>
+</g>
+<g id="ring">
+<circle cx="-22" cy="0" r="3" fill="none" stroke="#14100c" stroke-width="3.6"/>
+<circle cx="-22" cy="0" r="3" fill="none" stroke="#b2b9c1" stroke-width="1.6"/>
+</g>
+<g id="blade">
+<path d="M50 -7C74 -44 122 -35 127 15C111 -8 84 -10 59 6H51Z" fill="#d6dcd8" stroke="#17121a" stroke-width="2.2"/>
+<path d="M52 -6C76 -40 116 -31 123 5Q102 -22 58 1Z" fill="#46505a"/>
+<path d="M57 -9Q79 -34 105 -20Q88 -23 76 -16Z" fill="#a3b1b8"/>
+<path d="M60 3Q71 -7 80 -6T98 -8T113 -2T126 12Q110 -10 84 -9Q70 -6 60 3Z" fill="#fffdf0"/>
+<path d="M75 -14Q77 -23 86 -21T87 -14T81 -16M91 -16Q99 -20 103 -14M108 -13L113 -7" fill="none" stroke="#1d2a30" stroke-width="1.2"/>
+<path d="M50 -8H57V8H50Z" fill="#b27d3e" stroke="#17121a" stroke-width="1.4"/>
+<path d="M51 -7H56V-4H51Z" fill="#ffe9ac"/>
+<path d="M53.5 -2V6" fill="none" stroke="#513126" stroke-width="1"/>
+</g>
+<g id="chain">
+<ellipse cx="-22" cy="0" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-22" cy="0" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-18.6" cy="5.6" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-18.6" cy="5.6" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+<ellipse cx="-16" cy="11.3" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-16" cy="11.3" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-14.9" cy="16.9" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-14.9" cy="16.9" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+<ellipse cx="-15.3" cy="22.5" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-15.3" cy="22.5" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-17" cy="28.2" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-17" cy="28.2" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+<ellipse cx="-19" cy="33.8" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-19" cy="33.8" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-20.7" cy="39.5" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-20.7" cy="39.5" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+<ellipse cx="-21.1" cy="45.1" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-21.1" cy="45.1" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-20" cy="50.7" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-20" cy="50.7" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+<ellipse cx="-17.4" cy="56.4" rx="5" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-17.4" cy="56.4" rx="5" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="1"/>
+<ellipse cx="-14" cy="62" rx="1.8" ry="3.2" fill="none" stroke="#14100c" stroke-width="2.7"/>
+<ellipse cx="-14" cy="62" rx="1.8" ry="3.2" fill="none" stroke="#bbb8b0" stroke-width="0.9"/>
+</g>
+<g id="weight">
+<circle cx="-14" cy="67" r="3" fill="none" stroke="#827a70" stroke-width="2"/>
+<circle cx="-14" cy="79" r="8.5" fill="#41414b" stroke="#17121a" stroke-width="2"/>
+<path d="M-21 78Q-19 69 -11 71L-15 81Z" fill="#878586"/>
+<path d="M-22 75Q-14 70 -6 75V79Q-14 74 -22 79Z" fill="#a69d8d" stroke="#17121a" stroke-width="1.2"/>
+<path d="M-20 75l6 -1M-19 81l3 3" fill="none" stroke="#fff5d9" stroke-width="0.9"/>
+<path d="M-22 77L-25 72L-19 74L-14 70L-9 74L-3 72L-6 77Q-4 84 -9 88L-14 92L-19 88Q-24 84 -22 77Z" fill="#4f625c" stroke="#17121a" stroke-width="1.8"/>
+<path d="M-20 77L-14 72L-13 81L-17 86Q-21 82 -20 77Z" fill="#a9bca6"/>
+<path d="M-19 79L-15.4 81L-18.6 82ZM-9 79L-12.6 81L-9.4 82Z" fill="#ffcf52" stroke="#17121a" stroke-width="0.6"/>
+<path d="M-17 87L-14 88L-11 87M-14 91V95L-16 97M-14 95L-12 97" fill="none" stroke="#d64b3c" stroke-width="1"/>
+</g>
+</g>
+</svg>

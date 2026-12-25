@@ -1,0 +1,12 @@
+[package]
+name = "jh_physics"
+description = "rapier2d wrapper: X-Y ground rigid bodies, Z-axis kinematics, collision bitmasks, swept hit tests."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+jh_core.workspace = true
+glam.workspace = true
+rapier2d.workspace = true
+thiserror.workspace = true

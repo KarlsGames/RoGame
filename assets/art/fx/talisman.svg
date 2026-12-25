@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="60" viewBox="0 0 36 60" stroke-linejoin="round" stroke-linecap="round">
+<!-- 護身符：紙 paper／朱印 seal／光 glow -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffb347" stop-opacity=".6"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<ellipse id="glow" cx="18" cy="30" rx="18" ry="30" fill="url(#gl)"/>
+<g id="paper">
+<path d="M5 4L29 6L31 33L28 56L18 53L14 56L5 54L8 26Z" fill="#f9e1a8" stroke="#14121a" stroke-width="2.5"/>
+<path d="M6 6L10 23L9 50L28 54L15 54L6 53L9 25ZM23 7L28 8L29 22Z" fill="#c28f5d"/>
+<path d="M10 9L25 10L27 33L25 50L10 49L12 22Z" fill="none" stroke="#98502b" stroke-width="0.8"/>
+</g>
+<g id="seal">
+<path d="M12 13L23 12L24 17L20 15L18 23L25 19L19 27L23 29L16 37L21 35L19 46L16 41L12 45L15 34L13 32L19 30L14 28L16 24L11 25L17 19L16 15L12 17Z" fill="#992721"/>
+<path d="M21 41H24V47H21ZM14 18L13 21" fill="none" stroke="#c92a2a" stroke-width="1"/>
+</g>
+</svg>

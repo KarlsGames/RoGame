@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2500" height="240" viewBox="0 0 2500 240" stroke-linejoin="round" stroke-linecap="round">
+<!-- 庭院地面 -->
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e5a72"/><stop offset="0.4" stop-color="#4a4759"/><stop offset="1" stop-color="#33313f"/></linearGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.006 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.85 0 0 0 0.55 0.85 0 0 0 0.55 0.85 0 0 0 0.55 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+<g id="rock" >
+<path fill="#373740" stroke="#22212a" stroke-width="2" d="M-61 6L-48 -24L-17 -31L-10 -57L26 -67L44 -40L41 -20L63 0Z"/>
+<path fill="#605e61" d="M-49 -22L-13 -30L-6 -55L26 -63L3 -41L15 -32L-12 -31L-23 -17Z"/>
+<path fill="#262834" d="M21 -55L14 -27L28 -36L37 -19L28 -24L35 -8L-5 -1Z"/>
+<path fill="#444840" stroke="#292b31" stroke-width="2" d="M-38 -34Q-47 -39 -33 -42Q-26 -58 -13 -50Q-15 -70 3 -64Q17 -77 26 -68Q47 -74 45 -56Q64 -52 47 -39L34 -45L32 -38L15 -48L1 -41L-6 -44L-21 -32Z"/>
+<path fill="#70715b" d="M-29 -47L-14 -50L-10 -60L0 -56L8 -66L14 -61L22 -69L38 -64L15 -56L7 -58L-6 -47Z"/>
+</g>
+<g id="stairs" >
+<path fill="#393741" stroke="#22212a" stroke-width="3" d="M-95 0H95L252 130H-253Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-88 0h176l9 7h-194Z"/>
+<path fill="#a69584" d="M-94 6l108 -2l79 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-103 13h206l9 7h-224Z"/>
+<path fill="#a69584" d="M-109 19l123 -2l94 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-118 26h236l9 7h-254Z"/>
+<path fill="#a69584" d="M-124 32l138 -2l109 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-133 39h266l9 7h-284Z"/>
+<path fill="#a69584" d="M-139 45l153 -2l124 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-148 52h296l9 7h-314Z"/>
+<path fill="#a69584" d="M-154 58l168 -2l139 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-163 65h326l9 7h-344Z"/>
+<path fill="#a69584" d="M-169 71l183 -2l154 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-178 78h356l9 7h-374Z"/>
+<path fill="#a69584" d="M-184 84l198 -2l169 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-193 91h386l9 7h-404Z"/>
+<path fill="#a69584" d="M-199 97l213 -2l184 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-208 104h416l9 7h-434Z"/>
+<path fill="#a69584" d="M-214 110l228 -2l199 2Z"/>
+<path fill="#787374" stroke="#252631" stroke-width="1.6" d="M-223 117h446l9 7h-464Z"/>
+<path fill="#a69584" d="M-229 123l243 -2l214 2Z"/>
+<g transform="scale(1 1)"><path fill="#544139" stroke="#211e26" stroke-width="3" d="M94 0V-50H101V-4L243 103V48H255V133Z"/>
+<path fill="#735546" stroke="#211f2a" stroke-width="2" d="M94 -48L251 54V62L94 -41ZM99 -26L250 79V87L99 -18Z"/>
+<path fill="#b58a67" d="M98 -47L246 52L148 -11Z"/>
+</g><g transform="scale(-1 1)"><path fill="#544139" stroke="#211e26" stroke-width="3" d="M94 0V-50H101V-4L243 103V48H255V133Z"/>
+<path fill="#735546" stroke="#211f2a" stroke-width="2" d="M94 -48L251 54V62L94 -41ZM99 -26L250 79V87L99 -18Z"/>
+<path fill="#b58a67" d="M98 -47L246 52L148 -11Z"/>
+</g></g>
+</defs>
+<g id="ground">
+<path fill="#494751" d="M0 95L360 89L650 81L1140 99L1390 90L1850 78L2500 95V240H0Z"/>
+<use xlink:href="#rock" transform="translate(872 132) scale(1.3)"/>
+<use xlink:href="#rock" transform="translate(975 146) scale(1.1)"/>
+<use xlink:href="#rock" transform="translate(1074 144) scale(0.8)"/>
+<use xlink:href="#rock" transform="translate(1160 124) scale(0.66)"/>
+<use xlink:href="#rock" transform="translate(1284 142) scale(1.4)"/>
+<use xlink:href="#rock" transform="translate(1390 131) scale(1.13)"/>
+<use xlink:href="#rock" transform="translate(1463 141) scale(0.6)"/>
+<use xlink:href="#rock" transform="translate(1750 128) scale(1.1)"/>
+<use xlink:href="#rock" transform="translate(1875 127) scale(1.38)"/>
+<use xlink:href="#rock" transform="translate(2000 123) scale(0.9)"/>
+<use xlink:href="#stairs" transform="translate(712 73) "/>
+<use xlink:href="#stairs" transform="translate(1640 88) scale(.76)"/>
+</g>
+
+</svg>

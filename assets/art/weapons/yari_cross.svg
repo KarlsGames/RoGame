@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="120" viewBox="-140 -60 400 120" stroke-linejoin="round" stroke-linecap="round">
+<!-- 十文字槍・貫影；握把在 (0,0)，刀尖朝 +x -->
+<g id="yari_cross">
+<g id="shaft">
+<g transform="translate(-94 0) scale(2.12 1)">
+<path d="M0 -3H100V3H0Z" fill="#2f3852" stroke="#17121a" stroke-width="1.55"/>
+<path d="M0 .5Q24 2 46 .8L99 0V2.7H0" fill="#191d30"/>
+<path d="M2 -2L46 -1.6L9 -.7M55 -1Q73 -2.8 96 -2L80 -1.2" fill="#7789ad"/>
+<path d="M15 0Q33 -1 40 0T64 0M70 1L90 .4" fill="none" stroke="#301d23" stroke-width="0.43"/>
+</g>
+<path d="M-72 -4H-68V4H-72ZM-44 -4H-40V4H-44ZM30 -4H34V4H30ZM68 -4H72V4H68Z" fill="#d3a04f" stroke="#17121a" stroke-width="1.2"/>
+<path d="M-71 -2.6H-69M-43 -2.6H-41M31 -2.6H33M69 -2.6H71" fill="none" stroke="#ffe9ac" stroke-width="1.1"/>
+<path d="M-64 0L-60 -1.6L-56 0L-52 -1.6L-48 0M42 0L46 -1.6L50 0L54 -1.6L58 0L62 -1.6" fill="none" stroke="#c7a564" stroke-width="0.8"/>
+</g>
+<g id="butt">
+<g transform="translate(-104 0)">
+<path d="M0 0L8 -4H13V4H8Z" fill="#55525a" stroke="#17121a" stroke-width="1.4"/>
+<path d="M1 0L8 -3H12L8 0" fill="#fff5d9"/>
+</g>
+</g>
+<g id="binding">
+<g transform="translate(89 0) scale(1.0000 1)">
+<path d="M0 -4H24V4H0Z" fill="#232b45" stroke="#17121a" stroke-width="1.5"/>
+<path d="M0 -4l4 8h2l-4 -8ZM6 -4l4 8h2l-4 -8ZM12 -4l4 8h2l-4 -8ZM18 -4l4 8h2l-4 -8Z" fill="#5a6b91"/>
+<path d="M1 0l2 -2.7 2 2.7 -2 2.7ZM7 0l2 -2.7 2 2.7 -2 2.7ZM13 0l2 -2.7 2 2.7 -2 2.7ZM19 0l2 -2.7 2 2.7 -2 2.7Z" fill="#c6aa7f" stroke="#17121a" stroke-width="0.65"/>
+<path d="M2 -3.5l-1.4 2M3 3.5l1 -1.5M8 -3.5l-1.4 2M9 3.5l1 -1.5M14 -3.5l-1.4 2M15 3.5l1 -1.5M20 -3.5l-1.4 2M21 3.5l1 -1.5" fill="none" stroke="#b19574" stroke-width="0.5"/>
+</g>
+<g transform="translate(112 0) scale(1 1)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+</g>
+<g id="cross_blades">
+<path d="M115 0Q119 -8 117 -15Q117 -25 135 -31Q127 -22 128 -12Q129 -6 134 -4V0Z" fill="#c5d0d9" stroke="#17121a" stroke-width="1.8"/>
+<path d="M118 -1Q122 -8 120 -15Q121 -23 130 -27Q123 -19 125 -11Q125 -5 129 -2Z" fill="#36415a"/>
+<path d="M118.4 -15Q119 -24 132 -29Q122 -23 121 -14Z" fill="#ffffff"/>
+<path d="M127 -21Q125.6 -15 127 -9" fill="none" stroke="#f3fbff" stroke-width="1"/>
+<g transform="scale(1 -1)">
+<path d="M115 0Q119 -8 117 -15Q117 -25 135 -31Q127 -22 128 -12Q129 -6 134 -4V0Z" fill="#c5d0d9" stroke="#17121a" stroke-width="1.8"/>
+<path d="M118 -1Q122 -8 120 -15Q121 -23 130 -27Q123 -19 125 -11Q125 -5 129 -2Z" fill="#36415a"/>
+<path d="M118.4 -15Q119 -24 132 -29Q122 -23 121 -14Z" fill="#ffffff"/>
+<path d="M127 -21Q125.6 -15 127 -9" fill="none" stroke="#f3fbff" stroke-width="1"/>
+</g>
+</g>
+<g id="head">
+<path d="M118 -4.6L128 -4.8L158 -6.6L171 0L158 6.6L128 4.8L118 4.6Z" fill="#c9d5dd" stroke="#17121a" stroke-width="1.9"/>
+<path d="M119 .4H169L157 5.2L128 3.5L119 3.4Z" fill="#354059"/>
+<path d="M121 -3.2L157 -5.2L168 -.6L122 -.8Z" fill="#ffffff"/>
+<path d="M122 0H166M151 -4L147 -1.4M141 1.4L137 3.4" fill="none" stroke="#242c43" stroke-width="0.9"/>
+<circle cx="121.5" cy="0" r="3.6" fill="#d3a04f" stroke="#17121a" stroke-width="1.2"/>
+<path d="M120 -1.2L122 -2.2" fill="none" stroke="#ffe9ac" stroke-width="1"/>
+</g>
+</g>
+</svg>

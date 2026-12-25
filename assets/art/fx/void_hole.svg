@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220" stroke-linejoin="round" stroke-linecap="round">
+<!-- 虛空黑洞（貼地橢圓）：暈 halo／渦 swirl／核 core -->
+<defs>
+<radialGradient id="gl"><stop offset=".3" stop-color="#7a3ad0" stop-opacity=".8"/><stop offset="1" stop-color="#3a1a78" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="halo">
+<path d="M10 109Q230 -75 450 109Q250 293 10 109" fill="#69328f" opacity="0.23"/>
+</g>
+<g id="swirl">
+<g transform="rotate(0.0 230 110)">
+<path d="M20 109C24 12 282 -18 386 78C267 12 111 78 119 110Q54 117 44 173L54 133L14 153Z" fill="#251638"/>
+<path d="M30 120Q61 9 266 37L218 38Q307 36 360 66Q218 26 99 92L127 69Z" fill="#704598"/>
+<path d="M40 111Q100 29 229 42Q115 44 40 111M70 136Q126 40 294 56Q137 54 70 136" fill="#d69cff"/>
+<path d="M49 115L69 83L88 81L107 57L158 46L113 61L94 86L73 88Z" fill="#fff2ff"/>
+<path d="M44 53L66 26L78 41ZM298 30L330 28L348 44ZM110 31L116 12L132 23Z" fill="#352346"/>
+</g>
+<g transform="rotate(180.0 230 110)">
+<path d="M20 109C24 12 282 -18 386 78C267 12 111 78 119 110Q54 117 44 173L54 133L14 153Z" fill="#251638"/>
+<path d="M30 120Q61 9 266 37L218 38Q307 36 360 66Q218 26 99 92L127 69Z" fill="#704598"/>
+<path d="M40 111Q100 29 229 42Q115 44 40 111M70 136Q126 40 294 56Q137 54 70 136" fill="#d69cff"/>
+<path d="M49 115L69 83L88 81L107 57L158 46L113 61L94 86L73 88Z" fill="#fff2ff"/>
+<path d="M44 53L66 26L78 41ZM298 30L330 28L348 44ZM110 31L116 12L132 23Z" fill="#352346"/>
+</g>
+<g transform="rotate(0.0 230 110)">
+<path d="M10 112L64 55L56 75L92 52L65 83L58 74ZM345 51L401 67L379 69L427 101L385 79L371 79Z" fill="#b46fe0"/>
+<path d="M46 106L59 83L73 83L96 65L74 88L62 86Z" fill="#fff0ff"/>
+<path d="M161 15L182 12L177 20ZM397 35L414 44L398 50ZM391 109L404 101L400 120Z" fill="#4e315f"/>
+</g>
+<g transform="rotate(180.0 230 110)">
+<path d="M10 112L64 55L56 75L92 52L65 83L58 74ZM345 51L401 67L379 69L427 101L385 79L371 79Z" fill="#b46fe0"/>
+<path d="M46 106L59 83L73 83L96 65L74 88L62 86Z" fill="#fff0ff"/>
+<path d="M161 15L182 12L177 20ZM397 35L414 44L398 50ZM391 109L404 101L400 120Z" fill="#4e315f"/>
+</g>
+</g>
+<g id="core">
+<path d="M116 112C140 51 352 49 344 109C311 169 103 169 116 112" fill="#090614" stroke="#ac68e1" stroke-width="4"/>
+<path d="M116 118C117 64 290 53 332 88C271 62 146 80 116 118M342 106Q327 152 188 149Q307 145 342 106" fill="#fff1ff"/>
+</g>
+</svg>

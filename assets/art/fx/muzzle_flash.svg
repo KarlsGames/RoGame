@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="80" viewBox="0 0 120 80" stroke-linejoin="round" stroke-linecap="round">
+<!-- 槍口火光 -->
+<defs>
+<radialGradient id="g"><stop offset="0" stop-color="#fff3c0" stop-opacity="0.95"/><stop offset="0.4" stop-color="#ffb040" stop-opacity="0.6"/><stop offset="1" stop-color="#ff6a20" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse id="glow" cx="50" cy="40" rx="50" ry="38" fill="url(#g)"/>
+<path d="M7 37L37 31L19 12L49 25L47 4L70 28L110 21L88 32L119 41L76 48L91 61L58 51L36 74L40 53L12 57L27 44Z" fill="#d95120"/>
+<path d="M10 38L48 34L33 23L54 30L51 15L68 34L99 28L77 37L111 41L67 45L77 52L54 46L41 65L45 46L25 51L35 42Z" fill="#ffad29"/>
+<path d="M10 39L55 36L50 28L66 38L98 41L56 44L47 52L50 43Z" fill="#fff7de"/>
+</svg>

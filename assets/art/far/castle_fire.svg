@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="440" viewBox="-40 -20 640 440" stroke-linejoin="round" stroke-linecap="round">
+<!-- 火焰：seed="1" 會由程式逐格替換產生跳動 -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ff8a2c" stop-opacity="0.6"/><stop offset="1" stop-color="#ff5a1c" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+</filter>
+<g id="tongue" >
+<g id="outer" >
+<path fill="#bf4020" d="M-60 0Q-32 -5 -46 -32Q-32 -27 -31 -16Q-20 -30 -30 -54Q-7 -45 -19 -16C-14 -31 21 -45 4 -71Q-3 -79 8 -96C6 -73 32 -82 19 -52Q48 -78 38 -109C70 -68 8 -44 12 -28Q14 -38 32 -41Q49 -51 49 -65C66 -30 20 -28 37 -13Q41 -27 57 -30Q47 -23 58 -5L73 1L21 -1L-9 4Z"/>
+</g>
+<g id="middle" >
+<path fill="#fa7629" d="M-52 0Q-23 -4 -23 -36Q-12 -17 -27 -8C-3 -13 -16 -30 12 -42Q-5 -19 2 -16Q-4 -34 33 -63L28 -54L44 -71C39 -47 -3 -33 19 -11C14 -29 41 -36 43 -49Q42 -38 31 -27Q24 -12 34 -6L46 -19L45 -8L57 -1Z"/>
+</g>
+<g id="core" >
+<path fill="#ffc558" d="M-44 0L-21 -6Q-9 -8 -6 -23L-10 -8Q-1 -9 3 -27Q1 -14 11 -14Q5 -26 20 -40Q11 -24 22 -11L30 -5L33 -12L47 0Z"/>
+<path fill="#fff1aa" d="M-24 0L-9 -4L-3 -11L-3 -5L8 -10L11 -6L17 -15L16 -7L29 0Z"/>
+</g>
+</g>
+</defs>
+<g id="glow" >
+<ellipse cx="143" cy="184" rx="97" ry="72" fill="url(#gl)"/><ellipse cx="211" cy="224" rx="59" ry="44" fill="url(#gl)"/><ellipse cx="314" cy="209" rx="98" ry="73" fill="url(#gl)"/><ellipse cx="391" cy="155" rx="160" ry="119" fill="url(#gl)"/><ellipse cx="119" cy="290" rx="52" ry="39" fill="url(#gl)"/><ellipse cx="356" cy="140" rx="43" ry="32" fill="url(#gl)"/><ellipse cx="164" cy="178" rx="33" ry="25" fill="url(#gl)"/></g>
+<g id="fire" filter="url(#paint)">
+<use xlink:href="#tongue" transform="translate(143 220) skewX(9) scale(-0.6 0.72)"/>
+<use xlink:href="#tongue" transform="translate(211 246) skewX(-21) scale(0.37 0.44)"/>
+<use xlink:href="#tongue" transform="translate(314 245) skewX(2) scale(0.61 0.73)"/>
+<use xlink:href="#tongue" transform="translate(391 214) skewX(-8) scale(1.0 1.19)"/>
+<use xlink:href="#tongue" transform="translate(119 309) skewX(16) scale(0.33 0.39)"/>
+<use xlink:href="#tongue" transform="translate(356 156) skewX(8) scale(0.27 0.32)"/>
+<use xlink:href="#tongue" transform="translate(164 190) skewX(-13) scale(0.21 0.25)"/>
+<g id="sparks" >
+<path fill="#ff9c35" d="M111 202l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M140 196l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M169 189l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M111 183l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M140 176l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M169 170l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M111 163l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M140 157l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M169 150l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M111 144l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M140 137l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M186 235l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M215 231l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M244 227l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M186 223l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M215 219l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M244 215l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M186 211l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M215 207l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M244 203l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M186 199l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M215 195l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M296 227l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M325 220l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M354 214l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M296 207l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M325 201l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M354 194l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M296 188l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M325 181l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M354 174l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M296 168l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M325 161l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M380 185l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M409 174l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M438 164l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M380 153l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M409 142l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M438 131l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M380 121l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M409 110l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M438 99l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M380 89l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M409 78l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M115 299l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M144 296l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M173 292l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M115 289l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M144 285l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M173 282l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M115 278l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M144 275l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M173 271l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M115 268l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M144 264l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M359 148l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M388 145l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M330 142l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M359 139l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M388 136l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M330 133l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M359 131l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M388 128l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M330 125l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M359 122l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M388 119l3 -7l-1 8Z"/>
+<path fill="#ff9c35" d="M174 184l1 -3l-1 4Z"/>
+<path fill="#ffc661" d="M203 181l2 -4l-1 5Z"/>
+<path fill="#e25321" d="M145 179l3 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M174 177l4 -6l-1 7Z"/>
+<path fill="#ffc661" d="M203 175l1 -7l-1 8Z"/>
+<path fill="#e25321" d="M145 172l2 -8l-1 9Z"/>
+<path fill="#ff9c35" d="M174 170l3 -3l-1 4Z"/>
+<path fill="#ffc661" d="M203 168l4 -4l-1 5Z"/>
+<path fill="#e25321" d="M145 166l1 -5l-1 6Z"/>
+<path fill="#ff9c35" d="M174 163l2 -6l-1 7Z"/>
+<path fill="#ffc661" d="M203 161l3 -7l-1 8Z"/>
+</g>
+</g>
+</svg>

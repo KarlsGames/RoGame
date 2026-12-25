@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="250" viewBox="0 -6 900 250" stroke-linejoin="round" stroke-linecap="round">
+<!-- 前景破幕 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.01" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.78 0 0 0 0.58 0.78 0 0 0 0.58 0.78 0 0 0 0.58 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="curtain" filter="url(#paint)">
+<path d="M0 0H900V46Q860 70 830 40Q800 96 750 60L742 92L716 64Q690 110 640 74L628 118L604 84Q560 128 510 92L500 130L470 96Q430 150 380 112L372 168L340 130Q300 176 250 140L246 204L214 156Q170 200 120 164L108 232L78 178Q40 220 0 190Z" fill="#5a1418" stroke="#0a0506" stroke-width="4"/>
+<path d="M0 0H900V18Q600 40 0 60Z" fill="#2e0a0e" stroke="none" stroke-width="0"/>
+<path d="M80 0Q100 90 78 176M170 0Q200 90 176 170M260 0Q276 80 250 138M350 0Q372 70 342 126M440 0Q452 60 432 118M530 0Q548 50 512 90M620 0Q632 46 606 82M710 0Q722 40 714 62M800 0q8 24 0 46" fill="none" stroke="#2a080c" stroke-width="4"/>
+<path d="M120 0Q146 90 122 160M306 0Q326 70 302 146M486 0Q500 50 474 94M664 0q12 40 -14 70" fill="none" stroke="#a03428" stroke-width="5" opacity=".7"/>
+<path d="M0 178Q40 206 78 166L108 218M120 152Q170 188 214 144M250 128Q300 164 340 118M380 100Q430 138 470 84M510 80Q560 116 604 72M640 62Q690 98 716 52M750 48Q800 84 830 30" fill="none" stroke="#c99a3e" stroke-width="5"/>
+</g>
+</svg>

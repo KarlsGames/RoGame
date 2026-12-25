@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="240" viewBox="0 0 280 240" stroke-linejoin="round" stroke-linecap="round">
+<!-- 爆炸：煙 smoke／焰 flame／閃 flash -->
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ff9a3a" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="smoke">
+<path d="M43 193Q7 182 24 151Q-2 119 39 104Q21 64 71 62Q75 27 105 42Q146 1 175 39Q228 20 227 77Q272 72 256 118Q286 152 250 165Q246 211 191 194Q173 234 125 202Q60 226 43 193" fill="#28202c" stroke="#14121a" stroke-width="4"/>
+<path d="M19 129Q23 101 55 110Q31 76 70 69Q53 78 64 96Q96 91 88 133L42 151Q50 124 19 129M173 51Q204 25 218 67Q200 48 188 72M196 183Q240 194 237 160Q215 176 217 154Z" fill="#643332"/>
+</g>
+<g id="flame">
+<path d="M7 79L93 103Q53 72 58 18L115 78L138 5L158 83Q192 52 203 11L194 87L265 44L206 118L274 136L190 151L235 213L153 170L116 233L106 174L30 219L72 150L4 162L62 125Z" fill="#c93219" stroke="#622320" stroke-width="2"/>
+<path d="M42 99L102 112L84 78L119 93L137 28L144 106L190 52L173 103L238 75L181 123L247 138L167 145L204 189L149 159L121 206L114 155L65 190L94 141L37 150L81 125Z" fill="#ff8621"/>
+<path d="M51 88Q25 58 43 40Q35 58 59 69L49 65L71 94M218 107Q249 74 272 89Q252 84 247 103L247 94ZM62 169Q29 168 21 194L35 185L31 192ZM173 189Q207 193 206 225L190 204L190 214Z" fill="#fd9423"/>
+<path d="M41 55L62 82L46 71ZM223 104L247 90L236 101ZM31 180L54 172L46 180Z" fill="#ffd046"/>
+</g>
+<g id="flash">
+<path d="M54 108L117 118L108 86L129 107L137 60L147 117L200 87L165 129L212 141L151 144L170 167L133 151L123 185L117 144L88 160L105 130Z" fill="#ffde53"/>
+<path d="M85 117L125 125L135 83L140 124L175 107L147 132L185 142L142 138L124 167L125 138L86 145L117 132Z" fill="#fff7de"/>
+<path d="M8 45L35 66L18 60ZM213 40L229 16L224 32ZM247 181L269 192L261 192ZM73 218L91 201L83 216Z" fill="#ffd255"/>
+</g>
+</svg>

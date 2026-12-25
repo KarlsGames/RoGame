@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="120" viewBox="-140 -60 400 120" stroke-linejoin="round" stroke-linecap="round">
+<!-- 破刀；握把在 (0,0)，刀尖朝 +x -->
+<g id="katana_rusted">
+<g id="hilt">
+<g transform="translate(0 0)">
+<g transform="translate(-20 0) scale(1 0.8)">
+<path d="M0 -5Q2 -6 5 -5V5Q2 6 0 5Z" fill="#c29553" stroke="#17121a" stroke-width="1.1"/>
+<path d="M.4 1L4.6 -1V4.6H.4Z" fill="#785038"/>
+<path d="M1 -3H4M3 -4V2" fill="none" stroke="#ffe2a0" stroke-width="0.75"/>
+<path d="M1 2V4" fill="none" stroke="#43232a" stroke-width="0.7"/>
+</g>
+<g transform="translate(-16 0) scale(1.0333 0.9)">
+<path d="M0 -4H30V4H0Z" fill="#3b2721" stroke="#17121a" stroke-width="1.5"/>
+<path d="M0 -4l4 8h2l-4 -8ZM6 -4l4 8h2l-4 -8ZM12 -4l4 8h2l-4 -8ZM18 -4l4 8h2l-4 -8ZM24 -4l4 8h2l-4 -8Z" fill="#8c6750"/>
+<path d="M1 0l2 -2.7 2 2.7 -2 2.7ZM7 0l2 -2.7 2 2.7 -2 2.7ZM13 0l2 -2.7 2 2.7 -2 2.7ZM19 0l2 -2.7 2 2.7 -2 2.7ZM25 0l2 -2.7 2 2.7 -2 2.7Z" fill="#c6aa7f" stroke="#17121a" stroke-width="0.65"/>
+<path d="M2 -3.5l-1.4 2M3 3.5l1 -1.5M8 -3.5l-1.4 2M9 3.5l1 -1.5M14 -3.5l-1.4 2M15 3.5l1 -1.5M20 -3.5l-1.4 2M21 3.5l1 -1.5M26 -3.5l-1.4 2M27 3.5l1 -1.5" fill="none" stroke="#b19574" stroke-width="0.5"/>
+</g>
+</g>
+<path d="M-15 3Q-18 8 -14 11T-17 17M-10 3.4Q-11 7 -8 9" fill="none" stroke="#17121a" stroke-width="2.6"/>
+<path d="M-15 3Q-18 8 -14 11T-17 17M-10 3.4Q-11 7 -8 9" fill="none" stroke="#a88362" stroke-width="1.2"/>
+</g>
+<g id="blade">
+<path d="M21 -4.4Q60 -1.5 96 -7L99 -10.4L112 -8.6L104 -4.8L106 -2L97 0L93 -1.8L88 2.4L72 4.4L68 1.4L64 5.2L49 5.6L45 2.4L41 5.6L21 4.4Z" fill="#ae8e78" stroke="#17121a" stroke-width="2"/>
+<path d="M22 -3.4Q60 -.5 96 -6L100 -9L105 -7.4L95 -3Q60 2.8 22 .5Z" fill="#45383a"/>
+<path d="M29 -2.6L39 -1.8L43 .6L36 2.4L31 1ZM55 -2.4L66 -2.6L71 -.6L62 1.8ZM83 -4.2L95 -5.4L91 -1.8L85 -1Z" fill="#8d4326"/>
+<path d="M31 -1.8L37 -1.2L35 .6ZM59 -1.8L65 -1.7L62 .2ZM87 -3.8L92 -4.3L89 -2.4Z" fill="#d07a3d"/>
+<path d="M24 2.6L38 3L40 4.2L24 3.4ZM50 4.2L63 3.6L62 4.4L50 4.8ZM74 3.2L86 1.2L87 1.8L74 3.8Z" fill="#f1dfc0"/>
+<path d="M99 -9L96 -6L98 -4L94 -2M45 2.6L48 .4M68 1.6L66 -.6" fill="none" stroke="#17121a" stroke-width="0.8"/>
+</g>
+<g id="guard">
+<path d="M17 -4.8H24V4.8H17Z" fill="#9a6d45" stroke="#17121a" stroke-width="1.2"/>
+<path d="M18 -3.8H23.3V-2.1999999999999997H18Z" fill="#ffe9ac"/>
+<path d="M18 1.68H23.3V4.10H18Z" fill="#7a4a2c"/>
+<g transform="translate(16 0)">
+<path d="M-2.8 -9Q0 -11 2.8 -9L4 -4L1.4 -2L4 1Q4 6 1 8L-.6 5.6L-3 8Q-5 0 -2.8 -9Z" fill="#6d3d29" stroke="#17121a" stroke-width="1.7"/>
+<path d="M-2 -8Q0 -10 1.6 -8L1 -4L-2.6 -2Z" fill="#b9774a"/>
+<path d="M0 -7L-1.4 -3M1 2L-1 5" fill="none" stroke="#17121a" stroke-width="0.9"/>
+</g>
+</g>
+<g id="blood">
+<path d="M57 3l7 -2 5 1 5 -2 -1 1 10 -2 -3 2 10 -2 -7 3 -9 1 -2 -1 -4 2Z" fill="#75352a"/>
+<path d="M47 5l2 -2 1 2M64 5l3 -3 1 3M85 3l2 -2 2 1" fill="#17121a"/>
+</g>
+</g>
+</svg>

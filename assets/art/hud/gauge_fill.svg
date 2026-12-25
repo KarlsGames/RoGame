@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="20" viewBox="0 0 282 20" stroke-linejoin="round" stroke-linecap="round">
+<!-- 奧義條 -->
+<defs>
+<filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.01 0.12" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.6 0 0 0 0.7 0.6 0 0 0 0.7 0.6 0 0 0 0.7 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset="0.5" stop-color="#f6c453"/><stop offset="1" stop-color="#a86a1c"/></linearGradient>
+</defs>
+<g id="stroke">
+<path d="M2 4L278 1L281 15L3 18Z" fill="url(#g)"/>
+</g>
+<path d="M4 12L254 13L162 16L4 18Z" fill="#af591d"/>
+<path d="M5 5L243 2L75 7ZM214 9L277 3L257 8Z" fill="#fff6b3"/>
+</svg>

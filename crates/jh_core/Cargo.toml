@@ -1,0 +1,14 @@
+[package]
+name = "jh_core"
+description = "Pure data types, seeded RNG, and RON schemas for Jinjo Hyakki. No GPUI / rapier dependency."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+ron.workspace = true
+slotmap.workspace = true
+rand.workspace = true
+rand_chacha.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="58" viewBox="0 0 330 58" stroke-linejoin="round" stroke-linecap="round">
+<!-- 武器牌（_on 是手上那把）：墨底 stroke／金線 edge／繩結 knot -->
+<defs>
+<filter id="paint" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.01 0.06" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.7 0 0 0 0.65 0.7 0 0 0 0.65 0.7 0 0 0 0.65 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<g id="stroke">
+<path d="M4 18L39 5L117 6L108 4L316 8L306 14L327 18L314 25L324 34L302 36L318 44L269 45L287 50L46 53L16 47L5 36L15 32L2 30Z" fill="#1d2233" stroke="#14121a" stroke-width="2"/>
+<path d="M4 33L47 45L306 41L265 48L34 52Z" fill="#14121a" opacity="0.6"/>
+<path d="M34 29l2 -1l-3 1ZM68 25l15 -1l-3 1ZM204 41l5 -1l-3 1ZM231 26l28 -2l-3 1ZM157 24l9 2l-3 1ZM177 11l39 2l-3 1ZM209 15l22 -2l-3 1ZM84 10l17 2l-3 1ZM60 20l9 -2l-3 1ZM220 39l27 1l-3 1ZM191 20l30 2l-3 1ZM203 36l13 0l-3 1ZM129 24l22 -2l-3 1ZM217 42l13 2l-3 1ZM228 32l33 -2l-3 1ZM159 26l7 -2l-3 1ZM30 31l28 2l-3 1ZM200 44l8 -2l-3 1ZM120 15l21 -1l-3 1ZM252 19l37 0l-3 1ZM96 16l23 0l-3 1ZM23 12l40 -1l-3 1ZM19 29l7 -1l-3 1ZM246 34l18 2l-3 1ZM65 11l11 0l-3 1ZM77 33l35 0l-3 1Z" fill="#060812" opacity="0.18"/>
+<path d="M47 34l19 -2l-3 1ZM46 38l6 2l-3 1ZM170 19l30 -2l-3 1ZM81 32l16 2l-3 1ZM168 35l33 0l-3 1ZM19 15l5 -1l-3 1ZM111 41l33 1l-3 1ZM168 38l22 1l-3 1ZM21 23l9 -2l-3 1ZM72 13l37 2l-3 1ZM163 43l44 -2l-3 1ZM74 17l38 1l-3 1ZM162 43l6 -2l-3 1ZM77 16l38 -1l-3 1ZM143 35l38 -1l-3 1ZM87 34l40 -1l-3 1ZM59 29l17 -2l-3 1ZM179 13l45 2l-3 1ZM236 10l18 2l-3 1ZM142 12l41 -2l-3 1ZM206 23l8 0l-3 1ZM142 40l17 1l-3 1ZM46 26l2 -2l-3 1ZM107 22l34 -1l-3 1ZM175 37l13 2l-3 1ZM150 37l6 1l-3 1Z" fill="#fff3c8" opacity="0.105"/>
+</g>
+<g id="edge">
+<path d="M20 13L126 7L78 11ZM45 49Q136 50 309 43L234 49ZM277 11L317 11L297 15Z" fill="#898579"/>
+<path d="M27 9L151 6L49 9ZM179 50L293 45L226 50Z" fill="#c1bdab"/>
+</g>
+<g id="knot">
+<g transform="translate(26 29)">
+<g transform="rotate(0.0 0 0)">
+<path d="M0 0Q-14 -12 0 -17Q14 -12 0 0ZM0 -6Q5 -11 0 -13Q-5 -11 0 -6Z" fill="#898579" stroke="#14121a" stroke-width="1.4"/>
+</g>
+<g transform="rotate(90.0 0 0)">
+<path d="M0 0Q-14 -12 0 -17Q14 -12 0 0ZM0 -6Q5 -11 0 -13Q-5 -11 0 -6Z" fill="#898579" stroke="#14121a" stroke-width="1.4"/>
+</g>
+<g transform="rotate(180.0 0 0)">
+<path d="M0 0Q-14 -12 0 -17Q14 -12 0 0ZM0 -6Q5 -11 0 -13Q-5 -11 0 -6Z" fill="#898579" stroke="#14121a" stroke-width="1.4"/>
+</g>
+<g transform="rotate(270.0 0 0)">
+<path d="M0 0Q-14 -12 0 -17Q14 -12 0 0ZM0 -6Q5 -11 0 -13Q-5 -11 0 -6Z" fill="#898579" stroke="#14121a" stroke-width="1.4"/>
+</g>
+<path d="M-6 0L0 -6L6 0L0 6Z" fill="#c1bdab" stroke="#14121a" stroke-width="2"/>
+</g>
+</g>
+</svg>

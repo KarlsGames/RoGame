@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- 飯糰 -->
+<defs>
+<linearGradient id="cel_f4efe2_ffffff" x1="0" y1=".75" x2="1" y2=".25"><stop offset=".33" stop-color="#807e7f"/><stop offset=".36" stop-color="#f4efe2"/><stop offset=".84" stop-color="#f4efe2"/><stop offset=".87" stop-color="#f9f6ee"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#fff4d8" stop-opacity="0.55"/><stop offset="1" stop-color="#fff4d8" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.1" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08 0.08" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.75 0.5 0 0 0 0.75 0.5 0 0 0 0.75 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="glow" cx="24" cy="24" r="24" fill="url(#gl)"/>
+<g id="onigiri">
+<path d="M5 33L12 18L15 16Q22 0 30 11L35 18L35 21L42 31Q46 40 36 42L12 43Q4 42 5 33" fill="#fff3ce" stroke="#14121a" stroke-width="2.6"/>
+<path d="M7 34L14 18L14 25L18 22L16 35L40 36L36 40L12 42Z" fill="#b7a79a"/>
+<path d="M20 14l2 -2M25 16l2 2M19 21l2 -1M30 22l2 2M12 31l-1 2M36 29l2 3M24 23l1 1" fill="none" stroke="#c8ac81" stroke-width="1.4"/>
+<path d="M15 28L32 27L33 42H15Z" fill="#1d2728" stroke="#14121a" stroke-width="2"/>
+<path d="M17 30L23 29L17 39M24 30L31 29L27 32L25 39Z" fill="#526050"/>
+</g>
+</svg>

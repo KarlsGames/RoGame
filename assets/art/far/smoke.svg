@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="620" viewBox="-40 -80 640 620" stroke-linejoin="round" stroke-linecap="round">
+<!-- 黑煙 -->
+<defs>
+<filter id="paint" x="-22%" y="-22%" width="144%" height="144%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" result="d"/>
+</filter>
+<g id="billow" >
+<path fill="#332a36" d="M-52 30Q-87 19 -72 -17Q-68 -42 -41 -40C-39 -80 11 -72 20 -50Q66 -62 63 -21C102 -8 69 43 39 35Q11 87 -52 30"/>
+<path fill="#61454a" d="M-70 15Q-81 -28 -43 -33Q-26 -34 -21 -12Q-37 -29 -48 -10Q-56 2 -43 9Q-42 -4 -26 0Q-52 13 -27 38Q-61 31 -60 1Z"/>
+<path fill="#211e2a" d="M-21 19Q-1 -16 20 10Q-9 -45 38 -39Q70 -27 45 -10Q79 -24 69 9Q64 30 31 25Q9 63 -21 19"/>
+<path fill="#a4553c" d="M-49 23Q-61 15 -57 -3Q-54 15 -43 15L-31 28Z"/>
+</g>
+</defs>
+<g id="smoke" filter="url(#paint)" opacity=".86">
+<use xlink:href="#billow" transform="translate(351 18) rotate(0) scale(2.3)"/>
+<use xlink:href="#billow" transform="translate(261 127) rotate(23) scale(1.7)"/>
+<use xlink:href="#billow" transform="translate(315 167) rotate(46) scale(1.2)"/>
+<use xlink:href="#billow" transform="translate(216 219) rotate(69) scale(1.36)"/>
+<use xlink:href="#billow" transform="translate(238 272) rotate(92) scale(0.78)"/>
+<use xlink:href="#billow" transform="translate(159 305) rotate(115) scale(0.92)"/>
+<use xlink:href="#billow" transform="translate(137 363) rotate(138) scale(0.68)"/>
+<use xlink:href="#billow" transform="translate(97 392) rotate(161) scale(0.52)"/>
+<use xlink:href="#billow" transform="translate(99 429) rotate(184) scale(0.42)"/>
+<use xlink:href="#billow" transform="translate(70 466) rotate(207) scale(0.24)"/>
+</g>
+
+</svg>

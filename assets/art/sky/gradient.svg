@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2140" height="820" viewBox="0 0 2140 820" stroke-linejoin="round" stroke-linecap="round">
+<!-- 天幕漸層＋橫向暮雲 -->
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171e32"/><stop offset="0.2" stop-color="#303955"/><stop offset="0.36" stop-color="#525573"/><stop offset="0.5" stop-color="#837084"/><stop offset="0.58" stop-color="#99757c"/><stop offset="0.75" stop-color="#6d6080"/><stop offset="1" stop-color="#5f5876"/></linearGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.003 0.02" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.56 0 0 0 0.72 0.56 0 0 0 0.72 0.56 0 0 0 0.72 0 0 0 0 1" result="t"/>
+<feBlend in="SourceGraphic" in2="t" mode="multiply"/>
+<feComposite in2="SourceGraphic" operator="in"/>
+</filter>
+</defs>
+<rect id="sky" width="2140" height="820" fill="url(#g)"/>
+<g id="sc_sky_light">
+<defs>
+<radialGradient id="sc_moonlight"><stop stop-color="#b9cbea" stop-opacity=".42"/><stop offset=".4" stop-color="#7f93c4" stop-opacity=".2"/><stop offset="1" stop-color="#53659a" stop-opacity="0"/></radialGradient>
+<radialGradient id="sc_castle_glow"><stop stop-color="#f08a48" stop-opacity=".6"/><stop offset=".45" stop-color="#b9545a" stop-opacity=".3"/><stop offset="1" stop-color="#74486e" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc_zenith" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#080d1e" stop-opacity=".55"/><stop offset="1" stop-color="#080d1e" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="2140" height="260" fill="url(#sc_zenith)"/>
+<ellipse cx="1376" cy="188" rx="520" ry="300" fill="url(#sc_moonlight)"/>
+<ellipse cx="800" cy="440" rx="620" ry="260" fill="url(#sc_castle_glow)"/>
+<path fill="#1b2342" opacity=".5" d="M0 214C130 190 236 214 338 200C452 184 520 208 640 196C552 224 462 222 380 232C270 246 140 230 0 250ZM1480 262C1600 240 1716 262 1830 246C1944 230 2050 246 2140 236V270C2010 286 1900 272 1770 288C1660 300 1570 280 1480 262Z"/>
+<path fill="#c47a70" opacity=".45" d="M420 356C540 340 640 352 760 344C880 336 1000 350 1120 342C1010 362 900 358 780 366C650 374 530 364 420 356ZM560 398C680 388 800 396 940 388C830 408 690 410 560 398Z"/>
+<path fill="#a9b8dc" opacity=".32" d="M1180 262C1280 250 1370 258 1470 250C1560 243 1640 254 1720 248C1620 266 1520 262 1430 270C1330 278 1250 272 1180 262Z"/>
+</g>
+<g id="streaks">
+<path d="M1100 110C1116.5 109.2 1160.5 104.5 1199 105C1237.5 105.5 1292.5 112.2 1331 113C1369.5 113.8 1413.5 110.5 1430 110L1298 120Z" fill="#2a2c5c" opacity=".35"/>
+<path d="M700 250C721 249.2 777 244.5 826 245C875 245.5 945 252.2 994 253C1043 253.8 1099 250.5 1120 250L952 262Z" fill="#2a2c5c" opacity=".35"/>
+<path d="M1500 330C1523 329.2 1584.3 324.5 1638 325C1691.7 325.5 1768.3 332.2 1822 333C1875.7 333.8 1937 330.5 1960 330L1776 340Z" fill="#2a2c5c" opacity=".35"/>
+<path d="M1180 360C1199 359.2 1249.7 354.5 1294 355C1338.3 355.5 1401.7 362.2 1446 363C1490.3 363.8 1541 360.5 1560 360L1408 369Z" fill="#2a2c5c" opacity=".35"/>
+<path d="M240 300C259 299.2 309.7 294.5 354 295C398.3 295.5 461.7 302.2 506 303C550.3 303.8 601 300.5 620 300L468 312Z" fill="#2a2c5c" opacity=".35"/>
+<path d="M900 420C926 419.2 995.3 414.5 1056 415C1116.7 415.5 1203.3 422.2 1264 423C1324.7 423.8 1394 420.5 1420 420L1212 428Z" fill="#2a2c5c" opacity=".35"/>
+</g>
+</svg>

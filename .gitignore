@@ -1,0 +1,8 @@
+# Cargo build artifacts (workspace-root target dir)
+/target/
+
+# rustfmt / editor backup files
+**/*.rs.bk
+
+# NOTE: Cargo.lock is intentionally NOT ignored — `jinjo-hyakki` is a binary,
+# so the lockfile is committed for reproducible builds (and `cargo deny`).

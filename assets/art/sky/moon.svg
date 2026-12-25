@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="420" viewBox="0 0 420 420" stroke-linejoin="round" stroke-linecap="round">
+<!-- 素白殘月 -->
+<defs>
+<radialGradient id="halo_g"><stop offset="0" stop-color="#e4eaff" stop-opacity=".78"/><stop offset=".45" stop-color="#b4c2f6" stop-opacity=".5"/><stop offset=".75" stop-color="#8b9ae6" stop-opacity=".18"/><stop offset="1" stop-color="#6a7bd0" stop-opacity="0"/></radialGradient><filter id="paint" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="1" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.04 0.04" numOctaves="2" seed="5"/>
+<feColorMatrix values="0.5 0 0 0 0.72 0.5 0 0 0 0.72 0.5 0 0 0 0.72 0 0 0 0 1" result="t"/>
+<feBlend in="d" in2="t" mode="multiply"/>
+<feComposite in2="d" operator="in"/>
+</filter>
+</defs>
+<circle id="halo" cx="210" cy="210" r="205" fill="url(#halo_g)"/>
+<g id="crescent" filter="url(#paint)">
+<path d="M214 108A96 96 0 1 1 112 250A88 88 0 1 0 214 108Z" fill="#f8f4e8" stroke="#cfc8b4" stroke-width="1.5"/>
+<path d="M292 190q8 26 -4 54M268 272q-14 14 -36 18" fill="none" stroke="#c9bfa6" stroke-width="3" opacity=".6"/>
+</g>
+</svg>
