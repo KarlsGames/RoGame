@@ -1,6 +1,10 @@
 # Cargo build artifacts (workspace-root target dir)
 /target/
 
+# Local design references, shared with Orca worktrees by orca.yaml.
+# No trailing slash, so the link in a worktree matches too.
+/targetUI
+
 # rustfmt / editor backup files
 **/*.rs.bk
 

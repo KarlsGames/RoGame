@@ -1,0 +1,6 @@
+# Orca 開新工作區時的專案設定。說明：https://orca.dev/docs/model/orca-yaml
+worktree:
+  # 設計原圖沒進版控，畫圖時要對照。工作區裡是連結，改了會動到主工作區。
+  # 不共用 target：同時編譯會互相等待，也會蓋掉彼此的執行檔。
+  sharedDirectories:
+    - targetUI
